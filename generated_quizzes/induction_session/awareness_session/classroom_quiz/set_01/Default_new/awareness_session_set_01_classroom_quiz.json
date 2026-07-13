@@ -1,0 +1,3282 @@
+[
+  {
+    "question_id": "835684fe-61c5-4811-b090-91253822c12d",
+    "question_key": "understanding_generative_ai_basics_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What distinguishes generative AI from other types of AI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It uses pre-programmed rules to solve problems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It creates new content like text, images, or music",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It focuses only on automating repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is limited to analyzing existing data without generating outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Generative AI is unique because it creates new content, such as text, images, or music, rather than just analyzing or automating tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fe6b9337-9ae4-4874-9aa2-6a59e5dfc4cd",
+    "question_key": "recognizing_ai_progress_over_5_years_q2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How has AI usage changed in the last five years?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI usage has remained consistent over the years",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI models now match or surpass human performance in certain tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI has become less relevant due to slower advancements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI applications are still mostly experimental and rarely used",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Over the last five years, AI has progressed to the point where it matches or surpasses human performance in tasks once thought exclusive to humans.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "00377000-530f-45ca-ada8-68bba8fa6dd5",
+    "question_key": "identifying_global_ai_competitors_q3",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which companies are leading the global AI race?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "OpenAI, Google, Anthropic, and xAI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "IBM, Oracle, Dell, and HP",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tesla, Nvidia, SpaceX, and Intel",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Facebook, Twitter, LinkedIn, and TikTok",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OpenAI, Google, Anthropic, and xAI are key players in the global AI race, releasing powerful AI models regularly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4d37132b-4abe-4819-8321-704aef24d4c7",
+    "question_key": "interpreting_industry_leader_ai_views_q4",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Jensen Huang mean by describing AI as being at its \"iPhone moment\"?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry leader perspectives",
+        "UNDERSTAND",
+        "interpreting_industry_leader_ai_views",
+        "interpreting_industry_leader_ai_views_q4"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI is becoming outdated like older smartphones",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is at a pivotal point, becoming widely accessible and transformative",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI is primarily used for mobile applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI development is slowing down due to technical limitations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Jensen Huang's \"iPhone moment\" analogy highlights that AI is at a transformative stage, becoming widely used and impactful like smartphones once were.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2bbdefa4-3a8a-4fa6-a616-8d0c748700cb",
+    "question_key": "analyzing_ai_impact_on_jobs_q5",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How is AI reshaping the job market?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "ANALYZE",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_q5"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI is eliminating all types of jobs across industries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is automating repetitive tasks but creating demand for AI-related skills",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI is reducing the need for skilled workers in all fields",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is primarily affecting manual labor jobs with minimal impact on tech roles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI is automating repetitive tasks but increasing demand for roles like AI automation strategy, workflow orchestration, and data governance.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7334d623-1fab-412b-b957-1287271e1978",
+    "question_key": "understanding_ai_investment_trends_q6",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why are tech giants investing heavily in AI infrastructure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To reduce their workforce and operational costs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To support the computational demands of advanced AI models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To focus exclusively on consumer electronics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To limit competition in the AI space",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Companies are investing heavily in AI infrastructure to meet the computational demands of advanced AI models like ChatGPT and Gemini.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6dea8dd3-8616-4938-98e1-eb96e5e27545",
+    "question_key": "recognizing_skills_for_ai_era_q7",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Who is most likely to succeed in the AI era?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_q7"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "People who fear and avoid AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "People who use AI occasionally for basic tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "People who understand and build with AI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "People who rely solely on traditional skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Success in the AI era will favor those who understand and build with AI, rather than merely using or avoiding it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "30c852f6-4523-43d7-a995-f47ecab30700",
+    "question_key": "understanding_generative_ai_basics_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a unique capability of generative AI compared to other types of AI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It creates entirely new content like text or images",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It only performs data analysis and predictions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It focuses on automating repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It operates using pre-defined rules and logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Generative AI is unique because it creates new content, such as text or images, rather than just analyzing data or automating tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ec32644f-953a-4407-9248-eaaf8baecd52",
+    "question_key": "understanding_generative_ai_basics_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Generative AI is distinct because it can create \\_\\_\\_\\_\\_\\_\\_ like text, images, or music.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "new content",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "data analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "pre-programmed rules",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Generative AI is distinct because it creates new content, such as text, images, or music, which sets it apart from other AI types.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6bee80a8-6d20-4242-a01d-69390a53a640",
+    "question_key": "understanding_generative_ai_basics_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Generative AI can create entirely new content, such as text, images, or music.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because generative AI is specifically designed to create new content, such as text, images, or music.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2c316fb7-1731-4916-8598-a75bdc319a5e",
+    "question_key": "understanding_generative_ai_basics_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Generative AI is limited to analyzing existing data without generating new outputs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because generative AI is capable of creating new outputs, such as text, images, or music, rather than just analyzing data.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f31d4710-a471-4c10-9ba2-d49ab1526238",
+    "question_key": "understanding_generative_ai_basics_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Generative AI creates new content, such as text or images.\nStatement II: Generative AI is primarily used to automate repetitive tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because generative AI is designed to create new content, not to focus on automating repetitive tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1d70e737-1dbb-4846-9293-cd7ab755d4e8",
+    "question_key": "understanding_generative_ai_basics_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are capabilities of generative AI? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Creating new text or images",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Generating music",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automating repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Analyzing existing data without generating outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Generative AI is capable of creating new content, such as text, images, or music, but it does not focus on automating tasks or just analyzing data.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "602baf97-99fa-41e4-9ee7-cd7f3123376d",
+    "question_key": "understanding_generative_ai_basics_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What can generative AI do?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Create new content like text or images",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generate music or other creative outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Produce entirely original outputs from input data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the options are correct because generative AI can create new content, generate music, and produce original outputs from input data.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "37676eb9-4abb-4831-be0c-2b2f9cf041ac",
+    "question_key": "understanding_generative_ai_basics_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a capability of generative AI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Generative AI Basics",
+        "UNDERSTAND",
+        "understanding_generative_ai_basics",
+        "understanding_generative_ai_basics_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Creating new text or images",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generating music or creative outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Automating repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because generative AI does not focus on automating tasks but on creating new content like text, images, or music.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "84fc1c7f-cf16-4a1b-85f9-98ea07f0b5e4",
+    "question_key": "understanding_generative_ai_basics_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following descriptions with their AI type:\nList I:\nA. Creates new content like text or images\nB. Focuses on automating repetitive tasks\nC. Processes data to provide insights\nList II:\n1. Generative AI\n2. Traditional AI\n3. Analytical AI",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Basics of AI Types",
+        "Understand",
+        "Differentiate between Generative AI, Traditional AI, and data-focused AI types",
+        "understanding_generative_ai_basics_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Generative AI creates new content (A-1), Traditional AI automates tasks (B-2), and Analytical AI processes data for insights (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c14ff13f-edf7-476f-98b5-580eff07b5d9",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key difference in AI capabilities now compared to five years ago?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI now matches or surpasses humans in certain tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI has become less capable in forming clear sentences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI usage has declined significantly over time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI tools are still rarely used in daily life",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI has progressed to the point where it matches or surpasses human performance in tasks once thought exclusive to humans.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "87778081-36f4-4903-bbdf-c20001e6b5f1",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Over the past five years, AI has progressed to the point where it \\_\\_\\_\\_\\_\\_\\_ human performance in certain tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "matches or surpasses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "struggles to match",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "has fallen behind",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "is no longer relevant to",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI now matches or surpasses human performance in tasks once thought exclusive to humans.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2c79c8ea-efde-4f4e-b14f-e0a960b963c2",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI now matches or surpasses human performance in some tasks once thought exclusive to humans.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI has advanced to the point where it matches or surpasses human performance in certain tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "171db3be-6d83-48bf-a683-91b9475e1b52",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI applications are still mostly experimental and rarely used in daily life.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI is now widely used in daily life, and its applications are no longer mostly experimental.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e4a54977-9455-45de-a1c0-03d6f9073104",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: Five years ago, AI models struggled to form clear sentences.\nStatement II: Today, AI matches or surpasses humans in some tasks once thought exclusive to humans.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct; AI struggled five years ago but now matches or surpasses humans in certain tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2ff0b6bb-0dea-486a-874f-de0f6ce70317",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following describe AI advancements over the past five years? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI now matches or surpasses humans in some tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI usage has become common in daily life",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI still struggles to form clear sentences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI applications are mostly experimental",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI now matches or surpasses humans in some tasks and is widely used in daily life, unlike five years ago.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f20f10f0-c44d-49dd-bc16-b614415a67f6",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about AI advancements are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI now matches or surpasses humans in some tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI usage has become common in daily life",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI struggled to form clear sentences five years ago",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the listed statements are correct; they describe how AI has advanced over the past five years.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78d18342-3c61-43c0-8ced-e9c7efbda3a0",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about AI advancements are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI usage has declined significantly over time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI applications are still rarely used in daily life",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI has become less capable in forming clear sentences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the listed statements are correct; AI usage has increased, and its capabilities have significantly improved.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6379ea61-1e84-4cf9-8bc1-ca7b310004c4",
+    "question_key": "recognizing_ai_progress_over_5_years_q2_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following AI characteristics with the correct time period:\nList I: (A) Five years ago, (B) Today\nList II: (1) AI matches or surpasses humans in some tasks, (2) AI struggled to form clear sentences",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction",
+        "Five Years Ago vs Now",
+        "UNDERSTAND",
+        "recognizing_ai_progress_over_5_years",
+        "recognizing_ai_progress_over_5_years_q2_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Five years ago, AI struggled to form clear sentences (A-2), while today, it matches or surpasses humans in some tasks (B-1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "27305702-d5a0-45b6-9fcf-85dd01629fe3",
+    "question_key": "identifying_global_ai_competitors_q3_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these groups includes companies leading the global AI race?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "OpenAI, Google, Anthropic, and xAI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "IBM, Microsoft, Dell, and Oracle",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tesla, SpaceX, Nvidia, and Intel",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Snapchat, Pinterest, Reddit, and TikTok",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OpenAI, Google, Anthropic, and xAI are key players in the global AI race, releasing powerful AI models regularly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "07413634-10b9-4fe8-9dd0-a89ab856d6a2",
+    "question_key": "identifying_global_ai_competitors_q3_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Companies like OpenAI, Google, Anthropic, and \\_\\_\\_\\_\\_\\_\\_ are leading the global AI race.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "xAI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "IBM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Nvidia",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Intel",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "xAI, along with OpenAI, Google, and Anthropic, is a major player in the global AI race.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b69d4e8d-7048-4a8a-9f7d-80c95e461ec7",
+    "question_key": "identifying_global_ai_competitors_q3_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "OpenAI, Google, Anthropic, and xAI are among the companies leading the global AI race.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OpenAI, Google, Anthropic, and xAI are key players in the global AI race, releasing powerful AI models regularly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "113a3cf2-225b-415d-8940-77cc40bc6055",
+    "question_key": "identifying_global_ai_competitors_q3_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "IBM, Oracle, Dell, and HP are the leading companies in the global AI race.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "IBM, Oracle, Dell, and HP are not mentioned as leading companies in the global AI race.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "db931414-9ccd-4815-92d3-54d206297abc",
+    "question_key": "identifying_global_ai_competitors_q3_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: OpenAI, Google, Anthropic, and xAI are leading the global AI race.\nStatement II: IBM and Oracle are key players in the global AI race.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct; OpenAI, Google, Anthropic, and xAI are leading the global AI race, while IBM and Oracle are not mentioned as key players.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "872ea56e-502b-48e5-b9ab-e08400f034a2",
+    "question_key": "identifying_global_ai_competitors_q3_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select all companies that are leading the global AI race.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "OpenAI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Google",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Anthropic",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "IBM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "xAI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OpenAI, Google, Anthropic, and xAI are the companies leading the global AI race, while IBM is not mentioned as a key player.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "961255ea-24bf-435e-9d0f-87ba4f0e17eb",
+    "question_key": "identifying_global_ai_competitors_q3_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these companies are leading the global AI race?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "OpenAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Google",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Anthropic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "xAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OpenAI, Google, Anthropic, and xAI are all leading the global AI race, making \"All of the given options\" correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4adb3c79-2f38-45f2-8bf3-6d6e215835f3",
+    "question_key": "identifying_global_ai_competitors_q3_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these companies are leading the global AI race?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Competitors in the AI space",
+        "REMEMBER",
+        "identifying_global_ai_competitors",
+        "identifying_global_ai_competitors_q3_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "IBM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Oracle",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Dell",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "HP",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the listed companies (IBM, Oracle, Dell, HP) are mentioned as leading the global AI race.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5a7f9ef5-16fe-48d8-a320-a994134bfdf8",
+    "question_key": "identifying_global_ai_competitors_q3_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the companies in List I with their roles in the global AI race in List II.\nList I:\nA. OpenAI\nB. Google\nC. Anthropic\nD. xAI\nList II:\n1. Developing cutting-edge AI models\n2. Not a major player in the AI race",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Key Players in AI Development",
+        "Understand",
+        "Identify the major companies leading the global AI race",
+        "identifying_global_ai_competitors_q3_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-1, C-1, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-1, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-1, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-1, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OpenAI, Google, Anthropic, and xAI are all actively developing cutting-edge AI models, placing them as leaders in the global AI race (A-1, B-1, C-1, D-1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "974552e3-0677-4e04-90f8-ba0672f51e76",
+    "question_key": "interpreting_industry_leader_ai_views_q4_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Jensen Huang's \"iPhone moment\" analogy suggest about AI's current stage?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry leader perspectives",
+        "UNDERSTAND",
+        "interpreting_industry_leader_ai_views",
+        "interpreting_industry_leader_ai_views_q4_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI is becoming a widely adopted and transformative technology",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI is primarily used for communication and entertainment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is becoming outdated like older technology",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is slowing down in its development and adoption",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because Jensen Huang's \"iPhone moment\" analogy highlights AI's transformative stage, becoming widely adopted and impactful like smartphones once were.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9a8ae38-2168-4b3f-a227-04baaa9cdac8",
+    "question_key": "interpreting_industry_leader_ai_views_q4_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Jensen Huang's \"iPhone moment\" analogy implies that AI is at a pivotal stage, becoming \\_\\_\\_\\_\\_\\_\\_ and transformative.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry leader perspectives",
+        "UNDERSTAND",
+        "interpreting_industry_leader_ai_views",
+        "interpreting_industry_leader_ai_views_q4_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "widely accessible",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "outdated technology",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "primarily mobile-focused",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "technically limited",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because the analogy emphasizes AI's pivotal stage of becoming widely accessible and transformative, similar to the rise of smartphones.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78975542-e15f-4e90-91c0-cb3ae74bbce0",
+    "question_key": "interpreting_industry_leader_ai_views_q4_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Jensen Huang's \"iPhone moment\" analogy suggests that AI is at a transformative stage, becoming widely adopted and impactful.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry leader perspectives",
+        "UNDERSTAND",
+        "interpreting_industry_leader_ai_views",
+        "interpreting_industry_leader_ai_views_q4_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is True because the analogy highlights AI's transformative stage, similar to the widespread adoption and impact of smartphones.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b9b702cc-e972-42c0-9902-623406d89b49",
+    "question_key": "interpreting_industry_leader_ai_views_q4_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Jensen Huang's \"iPhone moment\" analogy suggests that AI is becoming outdated and losing relevance.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry leader perspectives",
+        "UNDERSTAND",
+        "interpreting_industry_leader_ai_views",
+        "interpreting_industry_leader_ai_views_q4_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is False because the analogy emphasizes AI's transformative stage, becoming widely adopted and impactful, not outdated.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bb8b7617-ca58-498c-aa4d-929fd4917c98",
+    "question_key": "interpreting_industry_leader_ai_views_q4_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: Jensen Huang's \"iPhone moment\" analogy highlights AI's transformative stage.\nStatement II: The analogy suggests AI is becoming outdated and less impactful.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry leader perspectives",
+        "UNDERSTAND",
+        "interpreting_industry_leader_ai_views",
+        "interpreting_industry_leader_ai_views_q4_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because Statement I is true, emphasizing AI's transformative stage, while Statement II is false as it misinterprets the analogy.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "819677e6-e0a1-403a-bade-88ed7d6b9ed5",
+    "question_key": "interpreting_industry_leader_ai_views_q4_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select all correct interpretations of Jensen Huang's \"iPhone moment\" analogy.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry Leader Perspectives",
+        "Analyze",
+        "Understand the implications of AI's current transformative stage",
+        "interpreting_industry_leader_ai_views_q4_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI is at a pivotal stage of widespread adoption",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI is becoming a widely adopted and transformative technology",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI is primarily focused on mobile applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is becoming outdated and less relevant",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The analogy emphasizes AI's pivotal stage of widespread adoption and its transformative potential, similar to the rise of smartphones.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8540254d-0154-459f-bdfe-1f1f36a740ef",
+    "question_key": "interpreting_industry_leader_ai_views_q4_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Jensen Huang's \"iPhone moment\" analogy suggest about AI's current stage?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry Leader Perspectives",
+        "Analyze",
+        "Understand the implications of AI's current transformative stage",
+        "interpreting_industry_leader_ai_views_q4_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI is becoming a widely adopted technology",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is at a transformative stage in its development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is creating significant societal impact",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is becoming a widely adopted and transformative technology",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The analogy highlights AI's transformative stage and widespread adoption, similar to the impact of smartphones.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "079299b6-fbaf-4a6a-841a-5479c645f168",
+    "question_key": "interpreting_industry_leader_ai_views_q4_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Jensen Huang's \"iPhone moment\" analogy suggest about AI's current stage?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry leader perspectives",
+        "UNDERSTAND",
+        "interpreting_industry_leader_ai_views",
+        "interpreting_industry_leader_ai_views_q4_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI is becoming outdated like older technology",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is primarily focused on mobile applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI is slowing down in its development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_4 because none of the listed interpretations align with the analogy, which emphasizes AI's transformative stage and widespread adoption.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f2d9f98b-3049-489f-ab26-236203520abb",
+    "question_key": "interpreting_industry_leader_ai_views_q4_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following statements about AI with their corresponding interpretations.\nList I:\nA. \"iPhone moment\" analogy\nB. AI's transformative stage\nC. Widespread adoption\nList II:\n1. Becoming widely used and impactful\n2. Pivotal stage of development\n3. Comparison to a revolutionary technology",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry leader perspectives",
+        "UNDERSTAND",
+        "interpreting_industry_leader_ai_views",
+        "interpreting_industry_leader_ai_views_q4_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because the \"iPhone moment\" analogy compares AI to a revolutionary technology (A-3), highlights its pivotal stage (B-2), and emphasizes its widespread adoption (C-1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a6bb2e18-c4ab-40e7-b98d-6372c4c0d886",
+    "question_key": "analyzing_ai_impact_on_jobs_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What types of roles are becoming more valuable due to AI advancements?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Roles in AI automation strategy and data governance",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Entry-level and repetitive task roles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Manual labor and physical task roles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Non-technical roles unrelated to AI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Roles in AI automation strategy and data governance are in demand as AI automates repetitive tasks and reshapes the job market.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9095d4c-cc1c-478d-8e02-0224602563f1",
+    "question_key": "analyzing_ai_impact_on_jobs_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "AI is automating repetitive tasks but increasing demand for \\_\\_\\_\\_\\_\\_\\_ roles.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI-related",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "manual labor",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "repetitive task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "non-technical",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI-related roles are in demand as AI automates repetitive tasks and reshapes the job market.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "816d7c07-a622-4ab4-bf6c-50d685506faa",
+    "question_key": "analyzing_ai_impact_on_jobs_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI is creating demand for people who can build and direct AI systems.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI is creating demand for people who can build and direct AI systems, as stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b9cbe769-5f9a-41c8-afa1-5d1a48edcf13",
+    "question_key": "analyzing_ai_impact_on_jobs_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI is reducing demand for skilled workers in AI-related fields.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI is increasing, not reducing, demand for skilled workers in AI-related fields like automation strategy and data governance.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8056b7e6-3337-454e-b561-5ee514abb0fe",
+    "question_key": "analyzing_ai_impact_on_jobs_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: AI is automating repetitive and entry-level tasks.\nStatement II: AI is creating demand for roles in AI automation strategy and workflow orchestration.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both Statement I and Statement II are correct as AI automates repetitive tasks and increases demand for AI-related roles.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "355ca6c6-95b1-413a-ab2c-1eb3897cde35",
+    "question_key": "analyzing_ai_impact_on_jobs_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are impacts of AI on the job market? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automation of repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Increased demand for AI-related skills",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reduction in entry-level roles",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Elimination of all skilled jobs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI automates repetitive tasks, increases demand for AI-related skills, and reduces entry-level roles, but does not eliminate all skilled jobs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7e71ad5a-ee26-4943-8f2b-fd03fffa5dbd",
+    "question_key": "analyzing_ai_impact_on_jobs_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How is AI reshaping the job market?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Automating repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Creating demand for AI-related roles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing entry-level positions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI reshapes the job market by automating repetitive tasks, creating demand for AI-related roles, and reducing entry-level positions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1bf93c0a-4ebb-4564-9282-c16585114a0c",
+    "question_key": "analyzing_ai_impact_on_jobs_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a way AI is reshaping the job market?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Increasing repetitive manual labor roles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Eliminating demand for skilled workers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing investments in AI infrastructure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct as AI does not increase repetitive manual labor roles, eliminate skilled worker demand, or reduce AI investments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9dd24a6e-c498-4ebe-a9af-c2e99d82dd48",
+    "question_key": "analyzing_ai_impact_on_jobs_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following impacts of AI on the job market.\nList I:\nA. Automation of repetitive tasks\nB. Demand for AI-related skills\nC. Reduction in entry-level roles\nList II:\n1. Increasing need for workflow orchestration\n2. Eliminating repetitive manual processes\n3. Fewer positions requiring basic skills",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI's impact on employment",
+        "UNDERSTAND",
+        "analyzing_ai_impact_on_jobs",
+        "analyzing_ai_impact_on_jobs_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Automation eliminates repetitive tasks (A-2), AI skills are needed for workflow orchestration (B-1), and entry-level roles are reduced (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "72c6fc4a-8a92-47a4-b77b-327c8336bb33",
+    "question_key": "understanding_ai_investment_trends_q6_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary reason tech companies are heavily investing in AI infrastructure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To handle the high computational needs of advanced AI systems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To reduce their dependency on cloud services",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To expand into non-technology industries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To create AI models for entertainment purposes only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Companies are investing in AI infrastructure to handle the high computational needs of advanced AI systems like ChatGPT and Gemini.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b458d2f8-3812-42f8-9008-aea67a652ba5",
+    "question_key": "understanding_ai_investment_trends_q6_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Tech giants are investing heavily in AI infrastructure to meet the \\_\\_\\_\\_\\_\\_\\_ of advanced AI models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "computational demands",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "marketing needs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "entertainment goals",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "workforce reductions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Companies are investing heavily in AI infrastructure to meet the computational demands of advanced AI models like ChatGPT and Gemini.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cb1fdd25-d9f8-40b5-a56e-df74e3bda605",
+    "question_key": "understanding_ai_investment_trends_q6_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Tech giants are investing heavily in AI infrastructure to support the computational needs of advanced AI systems.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because companies are investing heavily in AI infrastructure to support the computational needs of advanced AI systems like ChatGPT and Gemini.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a8bfcc8-dc1b-4617-a1ce-d8c73d883ea4",
+    "question_key": "understanding_ai_investment_trends_q6_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Tech companies are investing in AI infrastructure to focus exclusively on consumer electronics.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because companies are investing in AI infrastructure to meet the computational demands of advanced AI models, not to focus exclusively on consumer electronics.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4ab799c7-e628-4a7a-98b5-2151cd621889",
+    "question_key": "understanding_ai_investment_trends_q6_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: AI infrastructure investments are driven by the need for powerful GPUs and data centers.\nStatement II: Companies are reducing investments in AI due to high operational costs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because companies are investing in AI infrastructure to meet computational demands, while Statement II is incorrect as investments are increasing, not decreasing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ee2a4e47-6271-4882-811c-aa2e48575d92",
+    "question_key": "understanding_ai_investment_trends_q6_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why are tech companies investing heavily in AI infrastructure? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To meet the computational needs of advanced AI models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To support AI research and development",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To build large-scale data centers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To reduce their focus on cloud infrastructure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Companies are investing to meet computational needs, support AI R&D, and build data centers, but not to reduce focus on cloud infrastructure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "51e44797-f663-4417-bece-9809dfa740c7",
+    "question_key": "understanding_ai_investment_trends_q6_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why are tech companies making massive investments in AI infrastructure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To meet the computational demands of AI models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To build advanced AI research facilities",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To develop large-scale data centers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the given options are correct as companies are investing in AI infrastructure for computational demands, research facilities, and data centers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "23b182c1-4e5d-44da-95d1-7cf9a852f708",
+    "question_key": "understanding_ai_investment_trends_q6_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is not a reason for tech companies to invest in AI infrastructure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To reduce their reliance on advanced computing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To focus exclusively on consumer electronics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To limit AI research and development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because companies invest in AI infrastructure to enhance computational power, not for the reasons listed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "081da732-261c-491c-bd29-0b9676b921a4",
+    "question_key": "understanding_ai_investment_trends_q6_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following companies with their AI infrastructure focus areas:\nList I: (A) Amazon, (B) Microsoft, (C) Google\nList II: (1) Cloud & AI initiatives, (2) AWS & global cloud infrastructure, (3) Gemini & Google Cloud",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "AI investment trends",
+        "UNDERSTAND",
+        "understanding_ai_investment_trends",
+        "understanding_ai_investment_trends_q6_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Amazon focuses on AWS and global cloud infrastructure, Microsoft on Cloud & AI initiatives, and Google on Gemini & Google Cloud.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "32c514a7-a3b5-43b3-a2a9-eb70af6925eb",
+    "question_key": "recognizing_skills_for_ai_era_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What characteristic will help individuals thrive in the AI era?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Fear of AI and reliance on traditional methods",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Occasional use of AI for repetitive tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Understanding and building with AI technologies",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Avoiding AI and focusing on manual processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "People who understand and build with AI technologies are most likely to succeed in the AI era.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "79447fcd-8bdb-4262-84dc-4b0ec1bac929",
+    "question_key": "recognizing_skills_for_ai_era_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "Success in the AI era will favor those who \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "avoid AI and focus on manual skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "understand and build with AI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "use AI occasionally for simple tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "rely solely on traditional methods",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Success in the AI era will favor those who understand and build with AI, as stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "74135592-098c-46ec-99b9-ea8dbf370652",
+    "question_key": "recognizing_skills_for_ai_era_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "People who understand and build with AI are more likely to succeed in the AI era.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Understanding and building with AI is highlighted as the key to success in the AI era.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "94b021b4-fc94-4a56-8fb7-3ddac340af05",
+    "question_key": "recognizing_skills_for_ai_era_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Avoiding AI and relying on traditional skills will lead to success in the AI era.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material emphasizes that success will come to those who understand and build with AI, not those who avoid it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0343d913-cb38-4b52-a5e0-018ab06498b1",
+    "question_key": "recognizing_skills_for_ai_era_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: People who understand and build with AI are likely to succeed in the AI era.\nStatement II: Relying solely on traditional skills will ensure success in the AI era.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct as the material highlights understanding and building with AI as key to success. Statement II is incorrect as traditional skills alone are insufficient.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5cd272f8-8504-4417-baad-f4da3be2bff4",
+    "question_key": "recognizing_skills_for_ai_era_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are important for success in the AI era? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Understanding AI technologies",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Building with AI tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Avoiding AI and focusing on manual skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Relying solely on traditional methods",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Success in the AI era requires understanding and building with AI, as emphasized in the material. Avoidance or reliance on traditional methods is not sufficient.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2ebfda44-9069-4d3b-ac00-da8f674473a3",
+    "question_key": "recognizing_skills_for_ai_era_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What traits are essential for thriving in the AI era?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Understanding AI technologies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Building with AI tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adapting to AI-driven workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All listed traits — understanding AI, building with it, and adapting to AI workflows — are essential for success in the AI era.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cd5b848e-8eb0-4c7f-b398-14a8620ee153",
+    "question_key": "recognizing_skills_for_ai_era_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of these approaches will guarantee success in the AI era?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Avoiding AI and focusing on manual skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Relying solely on traditional methods",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Using AI occasionally for simple tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the listed approaches guarantee success; the material emphasizes understanding and building with AI as key.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "188521bb-1285-426d-b02e-99c23787cbb6",
+    "question_key": "recognizing_skills_for_ai_era_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following traits with their likelihood of success in the AI era.\nList I: Traits\nA. Understanding AI\nB. Avoiding AI\nC. Building with AI\nD. Relying on traditional skills\nList II: Likelihood of Success\n1. High\n2. Low\n3. High\n4. Low",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market Is Shifting",
+        "Skills for the AI era",
+        "APPLY",
+        "recognizing_skills_for_ai_era",
+        "recognizing_skills_for_ai_era_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-4, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-4, C-3, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Understanding and building with AI (A and C) are linked to high success, while avoiding AI and relying on traditional skills (B and D) lead to low success.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

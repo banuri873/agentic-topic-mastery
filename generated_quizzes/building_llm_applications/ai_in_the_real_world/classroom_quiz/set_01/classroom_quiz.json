@@ -1,0 +1,2087 @@
+[
+  {
+    "question_id": "80145c4a-65df-4d2f-8212-2f4f497461a0",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Amazon Q solves the problem of finding answers within AWS documentation by implementing which type of system architecture?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A real-time web crawler that indexes all AWS pages every minute",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An enterprise-scale RAG system trained on 17 years of AWS content, built on Amazon Bedrock with multiple foundation models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A distributed database that stores all AWS documentation in plain text format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A rule-based system that matches user queries to predefined answer templates",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Amazon Q is explicitly described as an enterprise-scale RAG system built on Amazon Bedrock using multiple foundation models to retrieve from documentation, blogs, and support articles—the same RAG architecture taught in the course but at larger scale.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "44347f68-22a5-4b90-a3e5-cf7a8bb68f9b",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a real-world application of RAG systems?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Amazon Rufus, a shopping assistant trained on product catalogs and reviews",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Perplexity, an answer engine using Vespa.ai for its vector store, serving 22 million users with hybrid retrieval and semantic search",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "ChatGPT's ability to identify rare diseases from symptom descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Claude Web Search, which calls a `web_search()` tool to return results with citations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Perplexity is explicitly described in the material as a RAG application using Vespa.ai for its vector store with hybrid retrieval and semantic search, serving 22 million users and handling 780 million monthly queries. OPTION_1 (Rufus) is mentioned as a real-world case but is not explicitly described as a RAG system in the material. OPTION_3 describes disease identification, which is LLM pattern recognition, not RAG. OPTION_4 describes tool calling, not RAG.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "87006b9c-15b6-4ecc-b5bd-62e7a06f7a3c",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When a user asks Claude \"What's the weather today?\" and Claude returns results with citations, which mechanism enables Claude to access current weather data?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Pre-trained knowledge of all historical weather patterns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tool calling, where Claude invokes a web_search() function to retrieve real-time data",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Direct connection to satellite imagery processing systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomous decision-making that generates weather predictions without external data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Claude uses tool calling to invoke the web_search() function, which retrieves external data and returns results with citations—this is the tool calling mechanism that enables LLMs to access real-time information beyond their training data.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "545cbaeb-19bc-4eab-8a22-e11523e3cd84",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the core architecture that enables ChatGPT agents to autonomously browse websites, fill forms, book reservations, and order food?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A rule-based system with hardcoded instructions for each task type",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLM + Tools + Autonomous Decision Making",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Pre-programmed workflows that execute without any AI involvement",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Real-time human operators controlling each agent action remotely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Agents are defined as the combination of LLM + Tools + Autonomous Decision Making, which is the same architecture taught in the course and enables agents to take independent actions like browsing, filling forms, and making reservations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aa660936-16cb-4088-a079-5d26cf4b82dc",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following demonstrates AI solving a real-world problem by achieving measurable business impact?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Zomato's agent handling order issues and achieving 2x customer satisfaction and 75% faster responses while processing over 1000 messages per minute",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A theoretical AI system designed to optimize restaurant operations but not yet deployed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ChatGPT identifying a rare disease in a single case study without follow-up validation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An AI model trained on historical data but never tested in production environments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Zomato's agent demonstrates AI solving real-world problems with measurable impact—2x customer satisfaction improvement, 75% faster responses, and processing 1000+ messages per minute—showing concrete business value in production.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4c58f40c-280f-4b97-909a-a216a297cbab",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary technical foundation that Amazon Q uses to retrieve answers from AWS documentation at enterprise scale?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Amazon Bedrock with multiple foundation models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A keyword-matching algorithm applied to plain text files",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Manual curation by AWS support engineers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A web crawler that refreshes documentation every 24 hours",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly states that Amazon Q is built on Amazon Bedrock and uses multiple foundation models to retrieve from documentation, blogs, and support articles—this is the enterprise-scale RAG architecture that solves the problem of finding answers within over 100,000 pages of AWS documentation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d971dd1a-e89d-4d52-8ba1-ada81710aaed",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Amazon Q is an \\_\\_\\_\\_\\_\\_\\_ system trained on 17 years of AWS content that provides complete answers with code examples, best practices, and source links.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "enterprise-scale RAG",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "real-time web crawler",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "rule-based template matching",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "distributed database storage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material describes Amazon Q as an enterprise-scale RAG system trained on 17 years of AWS content, built on Amazon Bedrock with multiple foundation models—exactly the same RAG architecture taught in the course but at larger scale.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7392f6ed-e594-4fa7-a499-6b4cc59a8f11",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Amazon Q solves the problem of lengthy documentation search times by implementing an enterprise-scale RAG system built on Amazon Bedrock.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material states that AWS has over 100,000 pages of documentation where finding exact answers can take 30+ minutes, and Amazon Q solves this by providing complete answers with code examples and best practices using an enterprise-scale RAG system built on Amazon Bedrock with multiple foundation models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "363e2071-2660-4efd-9a76-4fcd4776783d",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Amazon Q uses a rule-based system with predefined answer templates to retrieve information from AWS documentation.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The reading material explicitly describes Amazon Q as an enterprise-scale RAG system built on Amazon Bedrock using multiple foundation models, not a rule-based system with predefined templates. RAG systems use retrieval and generation from training data, not template matching.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0b9c85e3-327e-492f-b6bb-3ac3bb84737c",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Amazon Q retrieves answers from documentation, blogs, and support articles using a RAG architecture. Statement II: Amazon Q is built on Amazon Bedrock and uses multiple foundation models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are explicitly supported by the reading material. Statement I is correct because Amazon Q retrieves from docs, blogs, and support articles using RAG. Statement II is correct because Amazon Q is built on Amazon Bedrock and uses multiple foundation models. Both statements together fully describe the enterprise-scale RAG system architecture.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6780a26b-49ea-4887-8859-e492c640b669",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are components or characteristics of Amazon Q's enterprise-scale RAG system? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Built on Amazon Bedrock",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Trained on 17 years of AWS content",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Uses multiple foundation models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Operates as a rule-based template system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. The reading material explicitly states that Amazon Q is built on Amazon Bedrock, trained on 17 years of AWS content, and uses multiple foundation models. OPTION_4 is incorrect because Amazon Q is a RAG system, not a rule-based template system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc56e849-7bc4-4c39-9922-dae52536a315",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describes how Amazon Q functions as an enterprise-scale system?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides complete answers with code examples and best practices from AWS documentation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is built on Amazon Bedrock and uses multiple foundation models for retrieval",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It retrieves information from documentation, blogs, and support articles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are explicitly supported by the reading material. Amazon Q provides complete answers with code examples and best practices; it is built on Amazon Bedrock using multiple foundation models; and it retrieves from docs, blogs, and support articles. Together, these describe the complete enterprise-scale RAG system architecture.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "59514fa5-44e6-4203-90e6-6b1e45f83b0a",
+    "question_key": "Q002_ENTERPRISE_RAG_SCALE_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a method that Amazon Q uses to solve documentation search problems?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Enterprise-Scale RAG Systems",
+        "UNDERSTAND",
+        "enterprise_scale_rag_systems",
+        "Q002_ENTERPRISE_RAG_SCALE_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Indexing all AWS pages with a real-time web crawler every minute",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Storing all documentation in plain text format within a distributed database",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Matching user queries to predefined answer templates using rule-based logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the first three options accurately describe how Amazon Q works. The reading material states that Amazon Q is an enterprise-scale RAG system built on Amazon Bedrock using multiple foundation models—not a web crawler, plain text database, or rule-based template system. All three options are incorrect, making \"None of the given options\" the correct answer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd5fc1b1-5bd3-42f0-b4f4-8c65919f3ffa",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Amazon Q is described as an enterprise-scale RAG system. What is its primary function?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Providing complete answers from AWS documentation with code examples and source links",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Identifying rare diseases by analyzing patient symptoms and medical records",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomously browsing websites and filling forms without user intervention",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Processing customer service requests for food delivery and order cancellations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states that Amazon Q solves the problem of AWS's 100,000+ pages of documentation by giving complete answers with code examples, best practices, and source links. It is built on Amazon Bedrock and uses multiple foundation models. OPTION_2 describes LLM pattern recognition, not RAG. OPTION_3 describes agent capabilities. OPTION_4 describes customer service agents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "479937a5-b7a0-4ce0-b1b3-781090cb2a83",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_ is an answer engine that uses Vespa.ai for its vector store and serves 22 million users with hybrid retrieval and semantic search.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Perplexity",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Amazon Rufus",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Amazon Q",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Claude Web Search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly identifies Perplexity as an answer engine using Vespa.ai for its vector store, serving 22 million users and handling 780 million monthly queries using hybrid retrieval and semantic search. The other options are different AI systems not described with these specific characteristics.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7593791d-bbb1-4c70-af00-4bb3f59ca2ef",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Amazon Rufus is a real-world RAG application that uses a product catalog and reviews as its knowledge source.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material describes Amazon Rufus as a shopping assistant trained on the product catalog and reviews, which is a real-world RAG application. It processes data using over 80,000 Trainium/Inferentia chips.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0bf35b0-c91f-46d2-b4d3-7b66ad4a1c3e",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "ChatGPT's ability to identify rare diseases from symptom descriptions is an example of a RAG system.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The material explicitly states that ChatGPT's disease identification relies on LLM pattern recognition from training data, not RAG. The reading material distinguishes this as a different concept from RAG systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0133a7be-3d90-4da1-8805-bf434eeb510e",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Perplexity handles 780 million monthly queries using hybrid retrieval and semantic search. Statement II: Amazon Q reduces documentation lookup time from 30+ minutes to instant answers with code examples.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are supported by the material. Statement I is explicitly stated: Perplexity handles 780 million monthly queries using hybrid retrieval and semantic search. Statement II is also explicitly stated: Amazon Q solves the problem of AWS's 100,000+ pages of documentation (which takes 30+ minutes to search) by giving complete answers with code examples and best practices.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fea43136-b27a-4add-b8d5-58f827bff845",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are real-world applications of RAG systems mentioned in the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Amazon Rufus, a shopping assistant trained on product catalogs and reviews",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Perplexity, an answer engine using Vespa.ai for hybrid retrieval and semantic search",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Amazon Q, an enterprise system providing answers from AWS documentation with code examples",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "ChatGPT's disease identification from symptom descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. All three are explicitly described as RAG applications in the material. Amazon Rufus is a shopping assistant trained on product catalogs and reviews. Perplexity is an answer engine using Vespa.ai. Amazon Q is an enterprise-scale RAG system built on Amazon Bedrock. OPTION_4 is incorrect because ChatGPT's disease identification is described as LLM pattern recognition, not RAG.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d2ccd02e-b394-40e6-a4ce-2359e370cbb7",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are correctly described in the material as real-world RAG applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Amazon Rufus uses product catalogs and reviews as its knowledge source",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Perplexity serves 22 million users with 780 million monthly queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Amazon Q retrieves from documentation, blogs, and support articles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are explicitly supported by the material. OPTION_1 is correct: Amazon Rufus is trained on product catalogs and reviews. OPTION_2 is correct: Perplexity serves 22 million users and handles 780 million monthly queries. OPTION_3 is correct: Amazon Q retrieves from docs, blogs, and support articles. Therefore, all of the given options are accurate descriptions of real-world RAG applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ca6dbf57-9825-410f-aea0-2c4c002f0b31",
+    "question_key": "Q003_RAG_REAL_WORLD_APPS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is described in the material as a RAG system?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "RAG Systems in Production",
+        "UNDERSTAND",
+        "identify_rag_production_examples",
+        "Q003_RAG_REAL_WORLD_APPS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Zomato's agent system for handling order issues and refunds",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Claude Web Search calling a web_search() tool to return results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ChatGPT identifying rare diseases through pattern recognition",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the given options describe RAG systems. OPTION_1 describes an agent system for customer service. OPTION_2 describes tool calling, not RAG. OPTION_3 describes LLM pattern recognition, not RAG. The material explicitly distinguishes these as different AI concepts from RAG systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c5007a34-8531-44e1-babf-0992f9cefd7b",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When Google Gemini is asked about current stock prices, how does it retrieve real-time financial data to display to the user?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "By calling the Google Finance API through tool calling",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "By relying solely on historical stock data in its training set",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By generating predictions based on pattern recognition alone",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By connecting directly to stock exchange servers without intermediaries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Gemini uses tool calling to invoke the Google Finance API, which retrieves real-time stock price data—this is the tool calling mechanism that enables LLMs to access current external information beyond their training data.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f121dc1-9d56-4f34-865b-92137f12e53f",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When ChatGPT is asked for news, it uses \\_\\_\\_\\_\\_\\_\\_ to fetch the latest articles from the web and return them with citations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "tool calling via browse_web() function",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "pre-trained knowledge of all recent events",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "autonomous decision-making without external access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "direct satellite imagery analysis systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. ChatGPT uses tool calling via the browse_web() function to retrieve current news articles—this mechanism allows the LLM to access real-time external data beyond its training data.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1e9b427f-6962-45ba-b041-0587e2015c32",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Tool calling enables AI assistants like Claude and ChatGPT to invoke external functions and retrieve real-time data that is not available in their training data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly describes tool calling as the mechanism that enables Claude to invoke web_search() and ChatGPT to invoke browse_web() to retrieve real-time external data with citations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c8e3d6ce-4c98-4c4f-b986-d14a23bb274a",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI assistants access real-time information like weather and stock prices solely from their pre-trained knowledge without using any external tools or functions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The material demonstrates that Claude, ChatGPT, and Gemini use tool calling to invoke external functions (web_search(), browse_web(), Google Finance API) to retrieve real-time data—they do not rely solely on pre-trained knowledge.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5cf51548-78f8-41b6-97d5-3a464f9d12ee",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Tool calling allows LLMs to invoke external functions and retrieve real-time data beyond their training data. Statement II: Claude uses tool calling to invoke web_search() when asked \"What's the weather today?\" and returns results with citations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are supported by the material. Statement I correctly describes tool calling as the mechanism for accessing external real-time data. Statement II is explicitly confirmed in the reading material as an example of Claude's tool calling implementation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0bb2319f-87e7-4c7d-aa15-63fb40199d7e",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are examples of AI assistants using tool calling to access external data? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Claude invoking web_search() to retrieve weather information with citations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Google Gemini calling the Google Finance API for real-time stock prices",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "ChatGPT calling browse_web() to fetch the latest news articles",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI systems generating weather predictions from pre-trained patterns only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. All three are explicitly described in the material as examples of tool calling. OPTION_4 is incorrect because it describes relying solely on pre-trained knowledge without using external tools, which is not how these AI systems access real-time data.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "05788b40-6b87-47bb-86ff-3e877cf30841",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how AI assistants access real-time external data?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Claude uses tool calling to invoke web_search() for weather queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ChatGPT uses tool calling to invoke browse_web() for news queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Gemini uses tool calling to invoke Google Finance API for stock prices",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three preceding options are explicitly supported by the material as examples of tool calling mechanisms that enable AI assistants to retrieve real-time external data with citations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "adfad45f-03b8-4e1f-9647-f533bfe284a7",
+    "question_key": "Q004_TOOL_CALLING_EXTERNAL_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a mechanism that AI assistants use to access real-time external data?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "Tool Calling for External Data Access",
+        "UNDERSTAND",
+        "tool_calling_for_external_data",
+        "Q004_TOOL_CALLING_EXTERNAL_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Satellite imagery processing without external function calls",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomous weather prediction from historical patterns alone",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Direct connection to user devices without intermediary APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the preceding options describe actual mechanisms for accessing real-time external data. The correct mechanism is tool calling, which invokes external functions like web_search(), browse_web(), or APIs—none of which are represented in options 1-3.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9daf4a21-a3cc-42d3-a071-ff27013c4727",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes how ChatGPT agents are able to autonomously perform tasks like browsing websites, filling forms, and booking reservations?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They combine an LLM with tools and autonomous decision-making capabilities",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They rely entirely on pre-written scripts that execute without AI involvement",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They require human operators to manually control each action in real-time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They use only pattern matching from historical user data without reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because agents are defined as the combination of LLM + Tools + Autonomous Decision Making, enabling them to independently browse, fill forms, and make reservations without human intervention or pre-programmed workflows.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e77e0af1-3bd2-4302-8931-d1ad7dfbe009",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The architecture that powers ChatGPT agents combines an LLM, tools, and \\_\\_\\_\\_\\_\\_\\_ to enable autonomous task execution like ordering food and booking reservations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Autonomous Decision Making",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Real-time human supervision",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hardcoded rule systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Pre-recorded user instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The blank should be filled with \"Autonomous Decision Making\" because agents are defined as LLM + Tools + Autonomous Decision Making, which allows them to make independent choices and execute tasks without human control.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "26832d40-214d-401d-b39d-b560022dcc24",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "ChatGPT agents can autonomously browse websites, fill forms, book reservations, and order food because they combine LLM capabilities with tools and autonomous decision-making.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The statement is true according to the material, which explicitly defines agents as LLM + Tools + Autonomous Decision Making and describes how this architecture enables them to perform autonomous actions like browsing, filling forms, and making reservations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aebd46df-9a83-4ca4-9d58-16d83290504a",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "ChatGPT agents rely on hardcoded instructions and real-time human operators to control each action when browsing websites, filling forms, and ordering food.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The statement is false because agents are defined as LLM + Tools + Autonomous Decision Making, which enables them to operate independently without hardcoded instructions or human operators controlling each action.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bc44f17f-9e87-40db-99be-a07aa83a2ff4",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Agents require real-time human operators to control each action they perform. Statement II: Agents are built on the architecture of LLM + Tools + Autonomous Decision Making.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Statement II is true because the material explicitly defines agents as LLM + Tools + Autonomous Decision Making. Statement I is false because agents operate autonomously without requiring human operators to control each action.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d235a8a7-bd84-4190-a0b6-172cb8657625",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are components of the agent architecture that enable autonomous task execution? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Large Language Model (LLM)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools for task execution",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Autonomous Decision Making capability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Real-time human supervision",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct. The material defines agents as the combination of LLM + Tools + Autonomous Decision Making. OPTION_4 is incorrect because agents operate autonomously without requiring human supervision.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d75bd205-897b-495f-9111-34368d0862c4",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describes aspects of how AI agents function in real-world applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents can browse websites and fill forms autonomously",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents combine LLM capabilities with tools and autonomous decision-making",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents like those used by Zomato handle order issues and achieve faster responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are supported by the material. OPTION_1 is true as agents can perform these tasks autonomously. OPTION_2 is true as it defines the agent architecture. OPTION_3 is true as the material mentions Zomato's agent achieving 2x customer satisfaction and 75% faster responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "84f8c6be-c70c-4cb5-9e4a-9ec0e00939b6",
+    "question_key": "Q005_AGENTS_AUTONOMOUS_DECISION_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the core architecture of ChatGPT agents?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Agents and Autonomous Decision-Making",
+        "UNDERSTAND",
+        "ai_agents_autonomous_decision_making",
+        "Q005_AGENTS_AUTONOMOUS_DECISION_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents use only hardcoded rules without any AI involvement",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents require human operators to manually control every action",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents execute pre-programmed workflows that cannot adapt to new situations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three options are incorrect descriptions of agent architecture. The material states that agents are LLM + Tools + Autonomous Decision Making, which contradicts all three distractors that describe rigid, non-adaptive, or human-dependent systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f5660ac-9e5f-4f78-8516-3fe52496e678",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which example best illustrates AI delivering measurable business value in a production environment?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Swiggy's multi-agent system processing millions of daily queries for order tracking and complaints",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "ChatGPT suggesting tethered cord syndrome in one patient case without clinical validation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An AI model trained on restaurant data but never deployed to real customers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A theoretical system designed to optimize delivery logistics but still in development phase",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 demonstrates AI solving real-world problems with measurable impact—Swiggy's multi-agent system actively processes millions of daily queries in production, showing concrete business value. The other options lack either deployment, scale, or measurable business outcomes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cf7fce8e-118f-4693-bf7b-3ffb73b83c0a",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Perplexity serves \\_\\_\\_\\_\\_\\_ million users and handles 780 million monthly queries using hybrid retrieval and semantic search, demonstrating RAG at real-world scale",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "22",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "17",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "80,000",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "1000",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct—the reading material explicitly states that Perplexity serves 22 million users. The other numbers refer to different metrics: 17 is AWS years of content, 80,000 is Rufus chips, and 1000 is Zomato messages per minute.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4e3f38f2-7e61-4097-b297-07650e1d5ba9",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Amazon Q is an enterprise-scale RAG system built on Amazon Bedrock that retrieves answers from AWS documentation, blogs, and support articles",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct—the reading material confirms that Amazon Q is an enterprise-scale RAG system built on Amazon Bedrock that retrieves from docs, blogs, and support articles to answer questions about AWS's 100,000+ pages of documentation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "03bee251-223e-47e6-82f7-690a44273ad8",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "ChatGPT's diagnosis of tethered cord syndrome in Alex's case was immediately confirmed by all 17 doctors who had previously examined him",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct—the reading material states that 17 doctors could not figure out Alex's condition over 3 years. It was a neurosurgeon (not the previous doctors) who confirmed ChatGPT's suggestion of tethered cord syndrome after the mother consulted the AI.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "07029f73-f8fc-44cb-b4a4-97ef35a15e0b",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Tool calling allows AI systems like Claude and Gemini to autonomously fetch real-time data by calling external APIs and functions. Statement II: Agents can browse websites, fill forms, book reservations, and order food autonomously using LLM decision-making combined with tools",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct—both statements are supported by the reading material. Statement I is demonstrated by Claude Web Search, Google Gemini calling Finance API, and ChatGPT calling browse_web(). Statement II is explicitly defined in the material as what agents do: LLM + Tools + Autonomous Decision Making.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d49f3b08-d74a-4eef-8e31-8bde180e7d70",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following represent real-world AI applications with measurable business impact? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Zomato agent achieving 2x customer satisfaction and 75% faster responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Amazon Rufus shopping assistant using over 80,000 Trainium/Inferentia chips",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Perplexity serving 22 million users with 780 million monthly queries",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A prototype AI system still undergoing internal testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct—all are deployed, production-scale AI systems with measurable impact. Zomato shows customer satisfaction metrics, Rufus demonstrates infrastructure scale, and Perplexity shows user and query volume. OPTION_4 is incorrect because a prototype in testing lacks production deployment and measurable business impact.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4488bf09-8a05-4e4c-b8ff-82ebb725e3ad",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are examples of AI solving real-world problems in production environments?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Amazon Q providing answers from 100,000+ AWS documentation pages with source links",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Zomato's agent handling order issues and achieving 2x customer satisfaction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Perplexity serving 22 million users with hybrid retrieval and semantic search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct—all three options represent deployed, production-scale AI systems delivering measurable business value. Amazon Q solves documentation search at enterprise scale, Zomato demonstrates customer satisfaction improvements, and Perplexity shows massive user adoption and query volume.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d1dfc9d6-ba68-4dd7-934c-16959beb1366",
+    "question_key": "Q006_AI_REAL_WORLD_PROBLEMS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following represents a real-world AI application with measurable business impact?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI In The Real World",
+        "AI Solving Real-World Problems",
+        "UNDERSTAND",
+        "ai_solving_real_world_problems",
+        "Q006_AI_REAL_WORLD_PROBLEMS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "An AI system that exists only in academic research papers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A theoretical model designed but never implemented in production",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A prototype tested internally but not deployed to real users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct—none of the other options represent real-world AI applications with measurable business impact. All three describe systems that lack production deployment, user scale, or quantifiable business outcomes. Real-world impact requires active deployment with measurable metrics, as demonstrated by Zomato, Amazon Q, and Perplexity in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

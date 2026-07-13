@@ -1,0 +1,3810 @@
+[
+  {
+    "question_id": "342bf2e0-d001-42c1-b6fc-6c4d9cd27303",
+    "question_key": "Q001_COLAB_SETUP",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When setting up Google Colab for LangChain development, what is the purpose of creating a new notebook after opening Google Colab?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Setting Up Environment",
+        "UNDERSTAND",
+        "understand_colab_setup_purpose",
+        "Q001_COLAB_SETUP"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To automatically install all LangChain packages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To provide a workspace where you can write and execute LangChain code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To generate an API key for model authentication",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To configure security settings for Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because creating a new notebook provides the workspace environment where you can write, test, and execute LangChain code. The material lists this as the second foundational step after opening Google Colab.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "37b6e395-d368-467e-9a26-c94ba7061e9f",
+    "question_key": "Q002_INSTALL_PACKAGES",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of the `-U` flag when installing an LLM provider package in Google Colab?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Installing Required Packages",
+        "UNDERSTAND",
+        "understand_package_installation_flags",
+        "Q002_INSTALL_PACKAGES"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To uninstall the previous version before installing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To upgrade to the latest version of the package",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To unlock premium features of the provider package",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To enable universal compatibility across all providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the `-U` flag in pip commands stands for upgrade, ensuring you install the latest version of the LangChain provider package. The material shows this flag in the general syntax `!pip install -U langchain-[provider-name]`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "274b22cc-db7a-4725-8db9-5ffbabe767fe",
+    "question_key": "Q003_SECURE_API_KEYS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which method is used to securely retrieve an API key stored in Google Colab Secrets?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Securing the Gemini API Key",
+        "UNDERSTAND",
+        "securing_api_keys_with_colab_secrets",
+        "Q003_SECURE_API_KEYS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "os.environ.get('GEMINI_API_KEY')",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "userdata.get('GEMINI_API_KEY')",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "colab.secrets.retrieve('GEMINI_API_KEY')",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "google.secrets.load('GEMINI_API_KEY')",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material demonstrates that `userdata.get()` from the `google.colab` module is the correct method to securely retrieve API keys stored in Colab Secrets.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "27a8a132-4af7-485c-bd50-90a191f9071c",
+    "question_key": "Q004_INIT_CHAT_MODEL",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary advantage of using LangChain's `init_chat_model()` function when working with different LLM providers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Configure the Gemini Model",
+        "UNDERSTAND",
+        "understand_init_chat_model_benefit",
+        "Q004_INIT_CHAT_MODEL"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It automatically selects the best model based on your input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides a unified interface to initialize models from 100+ provider integrations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for API keys when calling models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It caches model responses to reduce API costs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the material states that LangChain's standard model interfaces give access to 100+ provider integrations, making it easy to experiment with and switch between models. The `init_chat_model()` function enables this unified approach.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f33d396c-3483-48cd-8354-c1cdeac9e663",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When you pass a message list containing both a `SystemMessage` and a `HumanMessage` to a LangChain chat model, what does the model use to structure its response?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Making Request to the Model",
+        "UNDERSTAND",
+        "understand_message_role_structure",
+        "Q005_INVOKE_SINGLE_MESSAGE"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only the content from the HumanMessage, ignoring the SystemMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both the SystemMessage role definition and the HumanMessage content to generate a contextually appropriate response",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The metadata fields from both messages to determine response format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The SystemMessage content as the primary query and HumanMessage as a fallback",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the material explains that messages contain a role (which identifies the message type) and content. The SystemMessage defines the model's behavior or role, while the HumanMessage represents the user's input. Together, they structure how the model processes and responds to the request.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7421a38e-4ccb-45bf-bd95-bc98e50c922a",
+    "question_key": "Q006_MESSAGE_STRUCTURE",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are components that a message object contains in LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Message Structure and Components",
+        "UNDERSTAND",
+        "understanding_message_structure_and_components",
+        "Q006_MESSAGE_STRUCTURE"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Role, Content, and Metadata",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Role, Content, and Timestamp",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Type, Message, and Author",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Role, Text, and Provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly defines that messages are objects containing Role (identifies the message type), Content (represents the actual content), and Metadata (optional fields such as response information, message IDs, and token usage).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9353e253-153c-47a9-b7c1-b7d680ecf954",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of a SystemMessage in LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "creating_system_and_human_messages",
+        "Q007_SYSTEM_HUMAN_MESSAGES"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To store metadata about the conversation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To define the behavior or role of the model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To represent the user's input or question",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To handle errors and exceptions from the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material states that the SystemMessage is used to define the behavior or role of the model, as demonstrated by the example `SystemMessage(\"You are a helpful assistant.\")`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "98ea9a3a-4701-484e-abb4-21c406a9f7d3",
+    "question_key": "Q008_MESSAGE_LIST",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How are SystemMessage and HumanMessage objects passed to a chat model in LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Storing Messages in a List",
+        "UNDERSTAND",
+        "passing_message_list_to_model",
+        "Q008_MESSAGE_LIST"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "By passing them as separate parameters to invoke()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By storing them in a list and passing the list to invoke()",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "By concatenating them into a single string",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By passing them as keyword arguments to the model initialization",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material demonstrates that SystemMessage and HumanMessage objects are stored in a list (`messages = [system_msg, human_msg]`) and then passed to `model.invoke(messages)`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "928479c8-9869-4230-806d-2ff1bc78719f",
+    "question_key": "Q009_MULTIPLE_PROVIDERS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following provider packages enables LangChain to communicate with LLMs hosted on Groq?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Multiple LLM Providers",
+        "UNDERSTAND",
+        "integrating_multiple_llm_providers",
+        "Q009_MULTIPLE_PROVIDERS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "langchain-google-genai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-groq",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-openai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-llm-providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly states that the `langchain-groq` package is required to enable LangChain to communicate with LLMs present in Groq and provides the necessary functionality to call models present in Groq using LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "57bc6e20-5b99-4c16-9119-b266d06c18fa",
+    "question_key": "Q001_COLAB_SETUP_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the process of setting up Google Colab for LangChain development, what is the primary function of the new notebook you create?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Setting Up Environment",
+        "UNDERSTAND",
+        "understand_colab_setup_purpose",
+        "Q001_COLAB_SETUP_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It serves as an executable environment for writing and testing LangChain code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically configures all API keys for different model providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It downloads and installs LangChain packages without manual commands",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It creates a backup of your Google account security settings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the new notebook provides the workspace where you write, test, and execute LangChain code. The material identifies creating a new notebook as a foundational setup step that enables code development.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a166692f-2f8e-467d-be6e-1982c232c50a",
+    "question_key": "Q001_COLAB_SETUP_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "To set up a workspace for writing and executing LangChain code in Google Colab, you must \\_\\_\\_\\_\\_\\_\\_ after opening the platform.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Google Colab Setup",
+        "Remember",
+        "Understand the foundational steps required to initialize a Google Colab environment for LangChain development",
+        "Q001_COLAB_SETUP_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "create a new notebook",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "install the langchain-google-genai package",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "secure your Gemini API key",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "import the init_chat_model function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because creating a new notebook is the second foundational step listed in the material, immediately after opening Google Colab. It provides the workspace needed for writing and executing LangChain code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c0b14a05-a9e2-427b-9eb9-e90d69cbe8b8",
+    "question_key": "Q001_COLAB_SETUP_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Creating a new notebook in Google Colab provides the workspace environment where you can write, test, and execute LangChain code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Setting Up Environment",
+        "UNDERSTAND",
+        "understand_colab_setup_purpose",
+        "Q001_COLAB_SETUP_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly identifies creating a new notebook as the second step in setting up Google Colab, and it serves as the workspace for writing and executing LangChain code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "efd6d095-e1a8-49d2-bb24-9ac793e1b957",
+    "question_key": "Q001_COLAB_SETUP_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Creating a new notebook in Google Colab automatically installs all required LangChain packages for you.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Setting Up Environment",
+        "UNDERSTAND",
+        "understand_colab_setup_purpose",
+        "Q001_COLAB_SETUP_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the material shows that package installation requires manual execution of pip install commands; creating a notebook does not automatically install packages.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "236a5916-5c6e-421c-a65c-1da2ae4df3e7",
+    "question_key": "Q001_COLAB_SETUP_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Opening Google Colab is the first step in setting up the environment for LangChain development. Statement II: Creating a new notebook provides the workspace where you can write and execute LangChain code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Setting Up Environment",
+        "UNDERSTAND",
+        "understand_colab_setup_purpose",
+        "Q001_COLAB_SETUP_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are supported by the material. Statement I is correct as opening Google Colab is listed as the first step, and Statement II is correct as creating a new notebook is the second step that provides the workspace for writing and executing code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "76727b88-5ea8-4af4-b97b-529d3483f6e2",
+    "question_key": "Q001_COLAB_SETUP_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are necessary steps when setting up Google Colab for LangChain development? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Setting Up Environment",
+        "UNDERSTAND",
+        "understand_colab_setup_purpose",
+        "Q001_COLAB_SETUP_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Opening Google Colab",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Creating a new notebook",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Ensuring you have a Google account",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automatically generating API keys",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because the material explicitly lists opening Google Colab, creating a new notebook, and having a Google account as required setup steps. OPTION_4 is incorrect because API keys are not automatically generated; they must be obtained from provider consoles and secured separately.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7f7bf6ec-8bb4-4888-b69a-ca00e0705157",
+    "question_key": "Q001_COLAB_SETUP_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are correct statements about the initial setup steps for Google Colab in LangChain development?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Setting Up Environment",
+        "UNDERSTAND",
+        "understand_colab_setup_purpose",
+        "Q001_COLAB_SETUP_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "You must have a Google account to use Google Colab",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Creating a new notebook provides a workspace for writing code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Opening Google Colab is the first step in the setup process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three statements are explicitly supported by the material. The material notes the requirement for a Google account, identifies creating a new notebook as providing the workspace, and lists opening Google Colab as the first foundational step.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "257c51af-b27c-47f7-86c3-c2337b96559d",
+    "question_key": "Q001_COLAB_SETUP_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes why creating a new notebook is the second step in Google Colab setup for LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Google Colab Setup",
+        "Understand",
+        "Understand the purpose of creating a new notebook in the LangChain development workflow",
+        "Q001_COLAB_SETUP_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides a workspace where you can write and execute LangChain code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically installs all required LangChain packages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It generates API keys for all supported model providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly states that creating a new notebook provides a workspace for writing and executing LangChain code. This is the primary purpose of the notebook creation step.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "77a89367-51a5-455b-8fb7-35a623f0cdbb",
+    "question_key": "Q001_COLAB_SETUP_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each setup step with its description. A. Open Google Colab — 1. First step in the setup process for LangChain development. B. Create a new notebook — 2. Provides a workspace where you can write and execute LangChain code. C. Ensure you have a Google account — 3. Required prerequisite for accessing Google Colab.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Google Colab Setup",
+        "Understand",
+        "Identify the correct sequence and purpose of each setup step for LangChain in Google Colab",
+        "Q001_COLAB_SETUP_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Opening Google Colab is the first step (A-1), creating a new notebook provides the workspace (B-2), and having a Google account is the required prerequisite (C-3), as stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e48c99ae-7a4e-4b79-8a20-c9866b988603",
+    "question_key": "Q002_INSTALL_PACKAGES_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When installing a LangChain provider package using pip in Google Colab, what does the `-U` flag ensure?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Installing Required Packages",
+        "UNDERSTAND",
+        "understand_package_installation_flags",
+        "Q002_INSTALL_PACKAGES_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The package is installed with universal provider support",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The latest version of the package is installed or updated",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Previous versions are completely removed from the system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The package installation is restricted to free tier only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the `-U` flag stands for upgrade, which ensures the latest version of the LangChain provider package is installed. The material demonstrates this in the general syntax `!pip install -U langchain-[provider-name]`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "90b4833c-051d-4745-a48b-0ad1f4d68312",
+    "question_key": "Q002_INSTALL_PACKAGES_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "To install an LLM provider package using the general syntax `!pip install -U langchain-[provider-name]`, the \\_\\_\\_\\_\\_\\_\\_ should be replaced with the specific provider identifier like google-genai, groq, or openai.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Package Installation",
+        "Understand",
+        "Understand how to use the general pip install syntax to install LangChain provider packages",
+        "Q002_INSTALL_PACKAGES_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "provider-name placeholder",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "model-name placeholder",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "api-key placeholder",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "colab-secret placeholder",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly shows the general syntax as `!pip install -U langchain-[provider-name]`, where [provider-name] is replaced with the specific provider like google-genai, groq, or openai.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "49c1d4d1-5767-4456-8b87-12b3bd13560c",
+    "question_key": "Q002_INSTALL_PACKAGES_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The `-U` flag in pip install commands upgrades a package to its latest version.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Installing Required Packages",
+        "UNDERSTAND",
+        "understand_package_installation_flags",
+        "Q002_INSTALL_PACKAGES_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the `-U` flag stands for upgrade, which ensures the latest version of the package is installed. The material shows this flag in the syntax `!pip install -U langchain-[provider-name]`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9b724afd-1537-407c-ab23-ff4f23a9d25b",
+    "question_key": "Q002_INSTALL_PACKAGES_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The `-U` flag in pip install commands is used to unlock premium features of LLM provider packages.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Installing Required Packages",
+        "UNDERSTAND",
+        "understand_package_installation_flags",
+        "Q002_INSTALL_PACKAGES_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the `-U` flag stands for upgrade and is used to install the latest version of a package, not to unlock premium features. The material shows the flag's purpose in the general syntax `!pip install -U langchain-[provider-name]`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3dbfe8e4-f61f-492c-aff6-b762c3cfbb5a",
+    "question_key": "Q002_INSTALL_PACKAGES_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The `-U` flag in pip install commands stands for upgrade and installs the latest version of the package. Statement II: The `-U` flag enables universal compatibility across all LLM providers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Package Installation",
+        "Understand",
+        "Distinguish between the actual function of the `-U` flag and incorrect assumptions about its purpose",
+        "Q002_INSTALL_PACKAGES_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both statements are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither statement is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true—the `-U` flag stands for upgrade and installs the latest version, as shown in the material's syntax `!pip install -U langchain-[provider-name]`. Statement II is false because the `-U` flag upgrades the package version; universal compatibility is not its purpose.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cc19a346-666a-4c70-9c51-9144e9ddf153",
+    "question_key": "Q002_INSTALL_PACKAGES_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about the `-U` flag in pip install commands are correct? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Package Installation",
+        "Understand",
+        "Understand the function and application of the `-U` flag in package installation",
+        "Q002_INSTALL_PACKAGES_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It upgrades the package to the latest available version",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is used in the general syntax for installing LLM provider packages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It ensures you have the most recent features and fixes",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It removes all previous versions before installing the new one",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct. The material shows the `-U` flag in the syntax `!pip install -U langchain-[provider-name]`, and the flag stands for upgrade, which installs the latest version with current features and fixes. OPTION_4 is incorrect because the `-U` flag upgrades the package but does not necessarily remove all previous versions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cf10d8cd-e53e-49f9-a17e-2041b42aed25",
+    "question_key": "Q002_INSTALL_PACKAGES_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are accurate descriptions of the `-U` flag in pip install commands?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Package Installation",
+        "Understand",
+        "Understand the function and application of the `-U` flag in package installation",
+        "Q002_INSTALL_PACKAGES_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It stands for upgrade and installs the latest version of the package",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is part of the general syntax for installing LLM provider packages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It ensures the package is updated to the most recent release with current features",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three preceding options are accurate. The material demonstrates the `-U` flag in the syntax `!pip install -U langchain-[provider-name]`, and the flag stands for upgrade, ensuring the latest version is installed with all current updates and features.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c51c6eb7-4467-4719-9414-951fbf676ab7",
+    "question_key": "Q002_INSTALL_PACKAGES_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the context of `!pip install -U langchain-[provider-name]`, what is the primary function of the `-U` flag?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Package Installation",
+        "Understand",
+        "Understand the function of the `-U` flag in the package installation syntax",
+        "Q002_INSTALL_PACKAGES_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It restricts the package to work only with specific providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires manual configuration of the API key before installation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It upgrades the package to the latest available version",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. The material shows the `-U` flag stands for upgrade and is used in the syntax `!pip install -U langchain-[provider-name]` to install the latest version of the package. OPTIONS 1 and 2 are false and do not describe the `-U` flag's function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "523bba36-da33-4539-8adb-eb9d0e5a9df8",
+    "question_key": "Q002_INSTALL_PACKAGES_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each pip install syntax component with its purpose. A. `-U` flag — 1. Specifies which LLM provider to install (e.g., google-genai, groq). B. `langchain-` prefix — 2. Indicates the package belongs to the LangChain ecosystem. C. `[provider-name]` — 3. Ensures the latest version of the package is installed.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Package Installation",
+        "Understand",
+        "Understand the role of each component in the LangChain provider package installation syntax",
+        "Q002_INSTALL_PACKAGES_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The `-U` flag ensures the latest version is installed (A-3), the `langchain-` prefix indicates the package belongs to LangChain (B-2), and `[provider-name]` specifies which provider like google-genai or groq (C-1), as shown in the syntax `!pip install -U langchain-[provider-name]`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "74e67e5e-3389-49e8-86df-6a26ce7f9be9",
+    "question_key": "Q003_SECURE_API_KEYS_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the following code snippet accomplish? `from google.colab import userdata` followed by `api_key = userdata.get('GEMINI_API_KEY')`",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "API Key Security",
+        "Understand",
+        "Understand how to securely retrieve API keys from Google Colab Secrets",
+        "Q003_SECURE_API_KEYS_co"
+      ],
+      "multimedia": [],
+      "code": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "It securely retrieves the Gemini API key stored in Google Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It generates a new Gemini API key for use in Google Colab",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It encrypts the Gemini API key before storing it in Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It validates whether the Gemini API key is correctly formatted",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material demonstrates that `userdata.get('GEMINI_API_KEY')` is used to securely retrieve an API key that has been previously stored in Google Colab Secrets. This is the secure method for accessing sensitive credentials in Colab environments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "36042d89-7e0a-4a4a-a6e7-4628cd142dda",
+    "question_key": "Q003_SECURE_API_KEYS_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "True or False: The method `userdata.get('GEMINI_API_KEY')` from the `google.colab` module is the correct and secure way to retrieve API keys stored in Google Colab Secrets.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "API Key Security",
+        "Understand",
+        "Understand the correct method for securely retrieving API keys in Google Colab",
+        "Q003_SECURE_API_KEYS_cotf"
+      ],
+      "multimedia": [],
+      "code": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct. According to the material, `userdata.get()` from the `google.colab` module is the correct and secure method to retrieve API keys stored in Colab Secrets, as explicitly demonstrated in the \"Securing the Gemini API Key\" section.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c76456d3-5723-4fbf-b71f-7894f271c244",
+    "question_key": "Q003_SECURE_API_KEYS_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the security issue in the following code? Using `os.environ.get('GEMINI_API_KEY')` instead of `userdata.get('GEMINI_API_KEY')` from the `google.colab` module.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "API Key Security",
+        "Understand",
+        "Understand the difference between secure and insecure API key retrieval methods",
+        "Q003_SECURE_API_KEYS_cerr"
+      ],
+      "multimedia": [],
+      "code": "import os\napi_key = os.environ.get('GEMINI_API_KEY')\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "Using `os.environ.get()` bypasses the secure Colab Secrets mechanism",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The `init_chat_model()` function requires a different parameter name for the API key",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model name should be \"gemini-2.5-flash\" instead of \"google_genai:gemini-2.5-flash\"",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The `os` module cannot be used in Google Colab environments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states that `userdata.get()` from `google.colab` is the correct method to securely retrieve API keys from Colab Secrets. Using `os.environ.get()` bypasses this secure mechanism and violates the learning outcome of securing API keys properly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9bb0465e-8bee-491c-81c4-4389d6ef727b",
+    "question_key": "Q003_SECURE_API_KEYS_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the minimal fix needed to securely retrieve the API key? Replace `import os` and `os.environ.get('GEMINI_API_KEY')` with the correct secure method.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "API Key Security",
+        "Apply",
+        "Apply the correct secure method for retrieving API keys from Google Colab Secrets",
+        "Q003_SECURE_API_KEYS_cfix"
+      ],
+      "multimedia": [],
+      "code": "import os\napi_key = os.environ.get('GEMINI_API_KEY')",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "Replace with `from google.colab import userdata` and `userdata.get('GEMINI_API_KEY')`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Add `from google.colab import userdata` before the `os.environ.get()` call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Change `os.environ.get()` to `os.secrets.get()`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Replace `'GEMINI_API_KEY'` with `'COLAB_GEMINI_API_KEY'`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the material, the secure method to retrieve API keys from Colab Secrets is `userdata.get()` from the `google.colab` module. This minimal fix replaces the insecure `os.environ.get()` approach with the correct method demonstrated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "945ffa6d-be66-4d7c-8217-066c62455a27",
+    "question_key": "Q003_SECURE_API_KEYS_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of the code `from google.colab import userdata` followed by `api_key = userdata.get('GEMINI_API_KEY')`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "API Key Security",
+        "Understand",
+        "Understand the purpose of secure API key retrieval in Google Colab",
+        "Q003_SECURE_API_KEYS_cfun"
+      ],
+      "multimedia": [],
+      "code": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "To securely retrieve the Gemini API key stored in Google Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To generate a new Gemini API key for use in Google Colab",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To encrypt the Gemini API key before storing it in Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To validate whether the Gemini API key is correctly formatted",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material demonstrates that `userdata.get('GEMINI_API_KEY')` is used to securely retrieve an API key that has been previously stored in Google Colab Secrets. This is the secure method for accessing sensitive credentials in Colab environments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cbfdbe73-64a6-4b54-99e3-f94719ed6f98",
+    "question_key": "Q003_SECURE_API_KEYS_ctxt",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "question": {
+      "content": "What is the output of the following code? `from google.colab import userdata` followed by `api_key = userdata.get('GEMINI_API_KEY')` followed by `print(\"API key retrieved:\", api_key is not None)`",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "API Key Security",
+        "Understand",
+        "Understand how to verify that an API key has been successfully retrieved from Colab Secrets",
+        "Q003_SECURE_API_KEYS_ctxt"
+      ],
+      "multimedia": [],
+      "code": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nprint(\"API key retrieved:\", api_key is not None)",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "API key retrieved: True",
+    "explanation_for_answer": {
+      "content": "The `userdata.get('GEMINI_API_KEY')` method retrieves the API key from Colab Secrets and returns it as a string (not None). The expression `api_key is not None` evaluates to True, which is then printed along with the string \"API key retrieved:\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6a8309fc-48ec-4ce8-914f-a36158506316",
+    "question_key": "Q003_SECURE_API_KEYS_cfib",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FIB_CODING",
+    "question": {
+      "content": "Fill in the blank to securely retrieve the Gemini API key from Google Colab Secrets: `from google.colab import userdata` followed by `api_key = \\_\\_\\_\\_\\_\\_\\_`",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "API Key Security",
+        "Apply",
+        "Apply the correct syntax for securely retrieving API keys from Google Colab Secrets",
+        "Q003_SECURE_API_KEYS_cfib"
+      ],
+      "multimedia": [],
+      "code": "from google.colab import userdata\napi_key = <InlineBlank>userdata.get('GEMINI_API_KEY')</InlineBlank>\nprint(\"Key retrieved successfully\")",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "Key retrieved successfully",
+    "explanation_for_answer": {
+      "content": "The correct method to securely retrieve an API key from Google Colab Secrets is `userdata.get('GEMINI_API_KEY')`. This is the exact syntax demonstrated in the material for accessing stored secrets in Colab environments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7aef153e-b2d1-4d07-8445-16070f0626b0",
+    "question_key": "Q004_INIT_CHAT_MODEL_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the following code accomplish? Creating a list of provider identifiers and iterating through them to print each one with the prefix \"Provider: \".",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Chat Model Initialization",
+        "Understand",
+        "Understand the unified provider identifier format used by init_chat_model",
+        "Q004_INIT_CHAT_MODEL_co"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nprovider_list = [\"google_genai:gemini-2.5-flash\", \"groq:llama-3.3-70b-versatile\", \"openai:gpt-4.1\"]\nfor provider in provider_list:\n    print(f\"Provider: {provider}\")",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "It demonstrates the unified \"provider:model\" format that init_chat_model accepts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It initializes all three models simultaneously from different providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It retrieves API keys for each provider from Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It validates whether each provider is supported by LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The code displays the unified provider identifier format that init_chat_model requires: \"provider_name:model-name\" (e.g., \"google_genai:gemini-2.5-flash\"). This demonstrates how LangChain supports multiple provider integrations with a consistent interface.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "35b70b4a-4fa5-4179-9700-14b1855f09e6",
+    "question_key": "Q004_INIT_CHAT_MODEL_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "True or False: The init_chat_model function accepts the provider and model identifier as a single string in the format \"provider_name:model-name\" (e.g., \"google_genai:gemini-2.5-flash\").",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Chat Model Initialization",
+        "Understand",
+        "Understand the unified interface format required by init_chat_model",
+        "Q004_INIT_CHAT_MODEL_cotf"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct. The code demonstrates that init_chat_model accepts the provider and model identifier as a single string in the format \"provider_name:model-name\" (e.g., \"google_genai:gemini-2.5-flash\"), along with the api_key parameter. This unified interface is the primary advantage of using init_chat_model across 100+ provider integrations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78309843-f944-4d1d-8ee9-1060eb46b377",
+    "question_key": "Q004_INIT_CHAT_MODEL_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the error in the following code? `model = init_chat_model(\"groq-llama-3.3-70b-versatile\", api_key=api_key,)`",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Chat Model Initialization",
+        "Understand",
+        "Identify and correct the provider identifier format error",
+        "Q004_INIT_CHAT_MODEL_cerr"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom google.colab import userdata\napi_key = userdata.get('GROQ_API_KEY')\nmodel = init_chat_model(\n    \"groq-llama-3.3-70b-versatile\",\n    api_key=api_key,\n)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "The provider and model name should be separated by a colon (:), not a hyphen (-)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The api_key parameter is missing from the function call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The userdata.get() function cannot retrieve GROQ_API_KEY",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The init_chat_model function does not support Groq models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the reading material, the correct format is \"provider_name:model-name\" (e.g., \"groq:llama-3.3-70b-versatile\"), not \"groq-llama-3.3-70b-versatile\". The colon separator is required for init_chat_model to properly parse and initialize the model from the specified provider.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "af07c601-df88-434a-a3e7-5c9a7df34831",
+    "question_key": "Q004_INIT_CHAT_MODEL_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the minimal fix needed to make the following code correctly initialize a model? `model = init_chat_model(\"openai_gpt-4.1\", api_key=api_key,)`",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Chat Model Initialization",
+        "Apply",
+        "Apply the correct provider identifier format for init_chat_model",
+        "Q004_INIT_CHAT_MODEL_cfix"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom google.colab import userdata\napi_key = userdata.get('OPENAI_API_KEY')\nmodel = init_chat_model(\n    \"openai_gpt-4.1\",\n    api_key=api_key,\n)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "Change \"openai_gpt-4.1\" to \"openai:gpt-4.1\"",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Change api_key parameter to api_secret",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Add a second parameter specifying the model name separately",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Change init_chat_model to init_openai_model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The minimal fix is to replace the underscore with a colon in the provider-model identifier. According to the reading material, the correct format for init_chat_model is \"provider_name:model-name\" (e.g., \"openai:gpt-4.1\"). This unified interface format is what allows init_chat_model to work across 100+ provider integrations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5ed9a148-dfcb-4c88-ac00-9602f09df647",
+    "question_key": "Q004_INIT_CHAT_MODEL_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of the following code? Initializing a Gemini model, creating system and human messages, storing them in a list, and invoking the model with those messages.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Chat Model Initialization",
+        "Understand",
+        "Understand the complete workflow of initializing and invoking a chat model with structured messages",
+        "Q004_INIT_CHAT_MODEL_cfun"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "To demonstrate how to store system and human messages in a list",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To show how init_chat_model provides a unified interface to initialize the Gemini model and send structured messages to it",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To explain how to retrieve API keys from Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To illustrate the difference between SystemMessage and HumanMessage objects",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The snippet demonstrates the complete workflow of using init_chat_model to initialize a Gemini model with a unified interface (using the \"google_genai:gemini-2.5-flash\" format), then invoking it with structured system and human messages. This exemplifies how init_chat_model enables easy initialization and interaction with models from different providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "833495d9-085f-463b-8a03-36542e27d82f",
+    "question_key": "Q004_INIT_CHAT_MODEL_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the conditional logic in the following code accomplish? Checking if a selected provider exists in a providers dictionary before retrieving its provider-model identifier string.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Chat Model Initialization",
+        "Understand",
+        "Understand how to validate provider selection before use",
+        "Q004_INIT_CHAT_MODEL_clogic"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom google.colab import userdata\nproviders = {\n    \"gemini\": \"google_genai:gemini-2.5-flash\",\n    \"groq\": \"groq:llama-3.3-70b-versatile\",\n    \"openai\": \"openai:gpt-4.1\"\n}\nselected_provider = \"groq\"\nif selected_provider in providers:\n    provider_string = providers[selected_provider]\n    print(f\"Selected: {provider_string}\")\nelse:\n    print(\"Provider not found\")",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "It verifies that the selected provider exists in the providers dictionary before attempting to use it",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically initializes all available models from the providers dictionary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It converts the provider name to lowercase for case-insensitive matching",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It retrieves the API key for the selected provider from Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The conditional checks if the selected_provider key exists in the providers dictionary. If it does, it retrieves the corresponding provider-model identifier string and prints it. This logic ensures that only valid provider identifiers are accessed, demonstrating safe handling of the unified interface that init_chat_model supports across multiple providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "759224d3-372e-4fb8-a588-cd6471e57ccf",
+    "question_key": "Q004_INIT_CHAT_MODEL_ctxt",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "question": {
+      "content": "What is the output of the following code? Iterating through provider identifier strings, splitting each on the colon separator, and printing the provider name and model name separately.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Chat Model Initialization",
+        "Understand",
+        "Understand the structure of the unified provider identifier format",
+        "Q004_INIT_CHAT_MODEL_ctxt"
+      ],
+      "multimedia": [],
+      "code": "provider_formats = [\n    \"google_genai:gemini-2.5-flash\",\n    \"groq:llama-3.3-70b-versatile\",\n    \"openai:gpt-4.1\"\n]\nfor provider in provider_formats:\n    parts = provider.split(\":\")\n    print(f\"{parts[0]} -> {parts[1]}\")",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "google_genai -> gemini-2.5-flash\ngroq -> llama-3.3-70b-versatile\nopenai -> gpt-4.1",
+    "explanation_for_answer": {
+      "content": "The code iterates through each provider identifier string in the format \"provider_name:model-name\" that init_chat_model accepts. For each string, it splits on the colon separator and prints the provider name and model name separately. This demonstrates the unified format that init_chat_model uses to initialize models from different providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "88d9c7bb-7e58-4cc0-a06a-cab0c3a4b94e",
+    "question_key": "Q004_INIT_CHAT_MODEL_cfib",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FIB_CODING",
+    "question": {
+      "content": "Fill in the blank to correctly initialize a chat model using init_chat_model with the Groq provider in the unified format that init_chat_model supports.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Chat Model Initialization",
+        "Apply",
+        "Apply the correct unified provider identifier format for init_chat_model",
+        "Q004_INIT_CHAT_MODEL_cfib"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom google.colab import userdata\napi_key = userdata.get('GROQ_API_KEY')\nmodel = init_chat_model(\n    <InlineBlank>groq:llama-3.3-70b-versatile</InlineBlank>,\n    api_key=api_key,\n)\nprint(\"Model initialized successfully\")",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "Model initialized successfully",
+    "explanation_for_answer": {
+      "content": "The blank should be filled with \"groq:llama-3.3-70b-versatile\", which follows the unified provider-model identifier format that init_chat_model requires. This format (provider_name:model-name) is the key advantage of init_chat_model, as it provides a consistent interface across 100+ provider integrations, allowing easy switching between providers like Gemini, Groq, and OpenAI.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "26f3209f-7501-4b52-870f-615ff437055b",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the output of the following code? Creating SystemMessage and HumanMessage objects, storing them in a list, and printing the role (type) and content of each message.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Messages and Invocation",
+        "Understand",
+        "Understand message structure components and how to access them",
+        "Q005_INVOKE_SINGLE_MESSAGE_co"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(f\"System role: {system_msg.type}\")\nprint(f\"Human role: {human_msg.type}\")\nprint(f\"Message count: {len(messages)}\")",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "System role: system, Human role: human, Message count: 2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "System role: N/A, Human role: N/A, Message count: 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "System role: assistant, Human role: user, Message count: 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "System role: system, Human role: human, Message count: 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the reading material, messages contain a role component that identifies the message type. SystemMessage has type 'system' and HumanMessage has type 'human'. The list contains both messages, so the count is 2.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "efa0685b-d858-4a12-9c12-c29a155dd6a7",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "True or False: When a SystemMessage and HumanMessage are passed together to a chat model via invoke(), the SystemMessage defines the model's behavior while the HumanMessage provides the user's query.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Messages and Invocation",
+        "Understand",
+        "Understand the role of SystemMessage and HumanMessage in model invocation",
+        "Q005_INVOKE_SINGLE_MESSAGE_cotf"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n  \"google_genai:gemini-2.5-flash\",\n  api_key=\"test_key\",\n)\nresponse = model.invoke(messages)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct. The reading material explicitly states that SystemMessage is used to define the behavior or role of the model, and HumanMessage represents the user's input or question. When both are passed together, the model uses both to structure its response contextually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f32c837b-3a4d-4868-a309-9db324ecff15",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the error in the following code? Creating a plain string for system_msg instead of a SystemMessage object.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Messages and Invocation",
+        "Understand",
+        "Understand the requirement for message objects in LangChain",
+        "Q005_INVOKE_SINGLE_MESSAGE_cerr"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage\nsystem_msg = \"You are a helpful assistant.\"\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n  \"google_genai:gemini-2.5-flash\",\n  api_key=\"test_key\",\n)\nresponse = model.invoke(messages)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "The system_msg is a plain string instead of a SystemMessage object, which fails to properly define the model's role as required by the message structure",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The HumanMessage should be imported from langchain.chat_models instead of langchain.messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The messages list should only contain the HumanMessage, not both messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The api_key parameter is missing from the init_chat_model function call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly states that messages must be objects containing a role and content. SystemMessage is the proper object type to define the model's behavior or role. Using a plain string instead of a SystemMessage object fails to structure the message correctly and prevents the model from receiving the role definition needed to generate a contextually appropriate response.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0d7f72c5-81a7-4582-a04e-b9d6584d5dc8",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the minimal fix needed to correct the code? Replace the plain string system_msg with a proper SystemMessage object.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Messages and Invocation",
+        "Apply",
+        "Apply the correct message object structure in LangChain",
+        "Q005_INVOKE_SINGLE_MESSAGE_cfix"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage\nsystem_msg = \"You are a helpful assistant.\"\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n  \"google_genai:gemini-2.5-flash\",\n  api_key=\"test_key\",\n)\nresponse = model.invoke(messages)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "Import SystemMessage from langchain.messages and change system_msg = \"You are a helpful assistant.\" to system_msg = SystemMessage(\"You are a helpful assistant.\")",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Remove system_msg from the messages list entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Change HumanMessage to a plain string to match the system_msg format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Replace init_chat_model with a different function that accepts plain strings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The minimal fix is to import SystemMessage and wrap the system message string in a SystemMessage object. This restores the proper message structure required by the learning outcome: messages must be objects with a role (identifying the message type) and content. SystemMessage defines the model's behavior or role, which is essential for the model to structure its response correctly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "415e6d8c-f8dd-4239-b99f-79c585f3e71d",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of the following code? Creating SystemMessage and HumanMessage objects, storing them in a list, initializing a Gemini model, and invoking it with the messages.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Messages and Invocation",
+        "Understand",
+        "Understand the complete workflow of making a request to a model with structured messages",
+        "Q005_INVOKE_SINGLE_MESSAGE_cfun"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n  \"google_genai:gemini-2.5-flash\",\n  api_key=\"test_key\",\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "To demonstrate how to install the langchain-google-genai package",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To initialize a Gemini chat model and invoke it with structured system and human messages to generate a response",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To show how to store API keys securely in Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To create message objects without sending them to any model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The code accomplishes the complete workflow of initializing a Gemini chat model using init_chat_model, creating properly structured messages (SystemMessage to define the model's role and HumanMessage for the user query), storing them in a list, and invoking the model with those messages to generate and print a response. This demonstrates the full process of making a request to the model with structured message input.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3bc48630-dc7b-47ff-8059-03f7bdf20957",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the conditional expression in the following code determine? Checking whether both SystemMessage and HumanMessage objects have a role attribute.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Messages and Invocation",
+        "Understand",
+        "Understand the role component of message objects",
+        "Q005_INVOKE_SINGLE_MESSAGE_clogic"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nif hasattr(system_msg, 'type') and hasattr(human_msg, 'type'):\n    print(\"Both messages have type attributes\")\nelse:\n    print(\"One or both messages lack type attributes\")",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "Whether the messages contain content that is not empty",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Whether both the SystemMessage and HumanMessage objects have a type attribute, which represents the role component that identifies the message type",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Whether the API key has been successfully loaded from Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Whether the messages list contains exactly two elements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The conditional uses hasattr() to check whether both message objects possess a 'type' attribute. According to the reading material, messages are objects that contain a role (which identifies the message type), content, and optional metadata. The conditional verifies that both the SystemMessage and HumanMessage have this role component (accessed via the type attribute), which is fundamental to the message structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "59e7ce9a-409c-4e52-90ca-a15ba065ea85",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE_ctxt",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "question": {
+      "content": "What is the output of the following code? Creating a SystemMessage and a HumanMessage, then printing their type attributes and the content of the first message.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Messages and Invocation",
+        "Understand",
+        "Understand message structure components",
+        "Q005_INVOKE_SINGLE_MESSAGE_ctxt"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(f\"Total messages: {len(messages)}\")\nprint(f\"First message type: {type(system_msg).__name__}\")\nprint(f\"Second message type: {type(human_msg).__name__}\")",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "Total messages: 2\nFirst message type: SystemMessage\nSecond message type: HumanMessage",
+    "explanation_for_answer": {
+      "content": "The code creates a SystemMessage and a HumanMessage, stores them in a list, and prints the count and type names. The list contains 2 messages. The type of system_msg is SystemMessage and the type of human_msg is HumanMessage. These are the exact class names returned by the __name__ attribute.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "30804456-562b-41dc-be96-5077914f92c4",
+    "question_key": "Q005_INVOKE_SINGLE_MESSAGE_cfib",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FIB_CODING",
+    "question": {
+      "content": "Fill in the blank to complete the code so that it properly creates a HumanMessage object representing the user's query.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Messages and Invocation",
+        "Apply",
+        "Apply the correct syntax for creating message objects",
+        "Q005_INVOKE_SINGLE_MESSAGE_cfib"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = <InlineBlank>HumanMessage(\"What are AI Agents?\")</InlineBlank>\nmessages = [system_msg, human_msg]\nprint(f\"Messages created: {len(messages)}\")",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "Messages created: 2",
+    "explanation_for_answer": {
+      "content": "The blank must be filled with HumanMessage(\"What are AI Agents?\") to create a proper HumanMessage object representing the user's input or question. According to the reading material, HumanMessage is the correct message type for user queries, and it must be instantiated as an object with content. This allows the messages list to contain both the SystemMessage (defining the model's role) and the HumanMessage (containing the user's query), which together structure how the model processes the request.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "84d1ca2c-5d67-47bc-883c-2619fb7c8712",
+    "question_key": "Q006_MESSAGE_STRUCTURE_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the output of the following code? Creating SystemMessage and HumanMessage objects and printing their type (role) and content components.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Structure",
+        "Understand",
+        "Understand the components of message objects",
+        "Q006_MESSAGE_STRUCTURE_co"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nprint(\"System Message Type:\", system_msg.type)\nprint(\"Human Message Type:\", human_msg.type)\nprint(\"System Message Content:\", system_msg.content)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "System Message Type: system, Human Message Type: human, System Message Content: You are a helpful assistant.",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "System Message Type: SystemMessage, Human Message Type: HumanMessage, System Message Content: You are a helpful assistant.",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "System Message Type: system, Human Message Type: human, System Message Content: SystemMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "System Message Type: assistant, Human Message Type: user, System Message Content: You are a helpful assistant.",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Message objects in LangChain have a type component that identifies the message role. SystemMessage has type 'system' and HumanMessage has type 'human'. The content component represents the actual content of the message, which is the string passed during creation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "961623db-611c-468f-a145-51ee9de47773",
+    "question_key": "Q006_MESSAGE_STRUCTURE_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "True or False: According to the material, message objects in LangChain can contain optional Metadata fields such as response information, message IDs, and token usage.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Structure",
+        "Understand",
+        "Understand the complete structure of message objects",
+        "Q006_MESSAGE_STRUCTURE_cotf"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nprint(hasattr(human_msg, 'metadata'))",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct. According to the reading material, messages are objects that contain Role, Content, and Metadata. Metadata is an optional field that can store response information, message IDs, and token usage. LangChain message objects support metadata as a component.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3630f4ba-be68-451b-8bad-25439a463561",
+    "question_key": "Q006_MESSAGE_STRUCTURE_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the error in the following code? Attempting to access the .role attribute instead of the .type attribute to identify the message role component.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Structure",
+        "Understand",
+        "Understand how to correctly access the role component of message objects",
+        "Q006_MESSAGE_STRUCTURE_cerr"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(\"First message role:\", messages[0].role)\nprint(\"First message content:\", messages[0].content)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "The code attempts to access .role attribute, but message objects use .type to identify the message role component",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The code cannot store both SystemMessage and HumanMessage in the same list",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The HumanMessage constructor requires two parameters, not one",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The SystemMessage must be created after the HumanMessage in the list",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the reading material, messages contain a role component that identifies the message type. In LangChain, this is accessed via the .type attribute (e.g., 'system' or 'human'), not .role. The code incorrectly uses .role instead of .type, which violates the message structure defined in the learning material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "30981562-c1e3-46c9-8bdd-0d29aa9ef7e4",
+    "question_key": "Q006_MESSAGE_STRUCTURE_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the minimal fix needed to correctly access the role component of the message object?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Structure",
+        "Apply",
+        "Apply the correct attribute to access message role components",
+        "Q006_MESSAGE_STRUCTURE_cfix"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nprint(\"Message role:\", system_msg.role)\nprint(\"Message content:\", system_msg.content)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "Change system_msg.role to system_msg.type",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Change system_msg to SystemMessage(\"You are a helpful assistant.\", role=\"system\")",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Import Role from langchain.messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Change system_msg.content to system_msg.text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Message objects in LangChain contain a role component that identifies the message type. This is accessed via the .type attribute, not .role. The minimal fix is to replace .role with .type to correctly access the role component of the message structure.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "17b02bee-4945-4e78-acce-bb729eaf8acc",
+    "question_key": "Q006_MESSAGE_STRUCTURE_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the following code accomplish? Creating message objects with different roles and displaying the type (role) and content components of each message.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Structure",
+        "Understand",
+        "Understand how to access and display message structure components",
+        "Q006_MESSAGE_STRUCTURE_cfun"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nfor msg in messages:\n    print(f\"Type: {msg.type}, Content: {msg.content}\")",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "It creates message objects with different roles and displays the role (type) and content components of each message",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It sends a request to a chat model with system and human messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It stores API keys in message metadata fields",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It converts message objects into a format required by the Gemini API",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The code creates a SystemMessage and a HumanMessage, stores them in a list, and iterates through them to print the type (role component) and content component of each message. This demonstrates understanding of message structure by accessing and displaying the key components that messages contain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "77b7eb47-8fb9-4ede-9778-31500a0b6f40",
+    "question_key": "Q006_MESSAGE_STRUCTURE_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the conditional logic in the following code do? Checking the type (role) component of each message and printing different output based on whether the role is 'system' or 'human'.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Structure",
+        "Understand",
+        "Understand how to use the role component to distinguish between message types",
+        "Q006_MESSAGE_STRUCTURE_clogic"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nfor msg in messages:\n    if msg.type == \"system\":\n        print(f\"System role detected. Content: {msg.content}\")\n    elif msg.type == \"human\":\n        print(f\"Human role detected. Content: {msg.content}\")",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "It checks the role (type) component of each message and prints different output based on whether the role is 'system' or 'human'",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It verifies that the content component is not empty before printing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It determines whether the message object contains metadata",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It compares the content of system and human messages to find differences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The conditional logic uses the type attribute (which represents the role component of a message) to identify whether each message is a SystemMessage or HumanMessage. It then prints different output based on the role type, demonstrating how the role component is used to distinguish between different message types.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ebc505b3-55fb-4917-a888-2e9d5c25e24d",
+    "question_key": "Q006_MESSAGE_STRUCTURE_ctxt",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "question": {
+      "content": "What is the output of the following code? Creating a SystemMessage and a HumanMessage, then printing their type attributes and the content of the first message.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Structure",
+        "Understand",
+        "Understand message structure components",
+        "Q006_MESSAGE_STRUCTURE_ctxt"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nmsg1 = SystemMessage(\"Be concise.\")\nmsg2 = HumanMessage(\"Explain AI.\")\nprint(msg1.type)\nprint(msg2.type)\nprint(msg1.content)",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "system\nhuman\nBe concise.",
+    "explanation_for_answer": {
+      "content": "The code creates a SystemMessage and a HumanMessage, then prints their type attributes (which represent the role component) and the content of the first message. SystemMessage has type 'system', HumanMessage has type 'human', and the content of msg1 is the string \"Be concise.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e7c5fe8b-e543-444d-a117-9c8acb0014d4",
+    "question_key": "Q006_MESSAGE_STRUCTURE_cfib",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FIB_CODING",
+    "question": {
+      "content": "Fill in the blank to correctly access the role component of the message object: `role = system_msg.\\_\\_\\_\\_\\_\\_\\_`",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Structure",
+        "Apply",
+        "Apply the correct attribute to access message role components",
+        "Q006_MESSAGE_STRUCTURE_cfib"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import SystemMessage\nsystem_msg = SystemMessage(\"You are helpful.\")\nrole = system_msg.<InlineBlank>type</InlineBlank>\nprint(role)",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "system",
+    "explanation_for_answer": {
+      "content": "According to the reading material, messages contain a role component that identifies the message type. In LangChain message objects, the role component is accessed via the .type attribute. For a SystemMessage, this returns 'system'. Filling the blank with 'type' correctly accesses the role component.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e43692a7-65e5-4a5e-b73f-5fa1209e0830",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In LangChain, which message type is used to define the behavior or role of the model?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "creating_system_and_human_messages",
+        "Q007_SYSTEM_HUMAN_MESSAGES_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "SystemMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "HumanMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AIMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ToolMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly states that SystemMessage is used to define the behavior or role of the model, as shown in the example `SystemMessage(\"You are a helpful assistant.\")`. OPTION_1 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "10b3ad1e-c1c4-4cf5-9cea-95329d1c9378",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In LangChain conversations, the \\_\\_\\_\\_\\_\\_\\_ message type is used to define the behavior or role of the model.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Types",
+        "Remember",
+        "Understand the purpose of SystemMessage in defining model behavior",
+        "Q007_SYSTEM_HUMAN_MESSAGES_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "SystemMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "HumanMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AIMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ToolMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the material, SystemMessage is the message type used to define the behavior or role of the model in LangChain conversations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9e7748c-76f2-4625-9b61-e588f7691fde",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "SystemMessage in LangChain is used to define the behavior or role of the model.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "creating_system_and_human_messages",
+        "Q007_SYSTEM_HUMAN_MESSAGES_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. The material explicitly states that SystemMessage is used to define the behavior or role of the model, as demonstrated by the example `SystemMessage(\"You are a helpful assistant.\")`. OPTION_1 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2033c971-f23e-47c2-bd54-db7b0dbcbb9f",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "HumanMessage is used to define the behavior or role of the model in LangChain.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "creating_system_and_human_messages",
+        "Q007_SYSTEM_HUMAN_MESSAGES_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. According to the material, HumanMessage represents the user's input or question, not the model's behavior or role. SystemMessage is used to define the behavior or role. OPTION_2 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e6e66db8-ed6a-45bb-95cb-65febae9f6d0",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: SystemMessage is used to define the behavior or role of the model. Statement II: HumanMessage represents the user's input or question that will be processed by the chat model.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "creating_system_and_human_messages",
+        "Q007_SYSTEM_HUMAN_MESSAGES_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct according to the material. Statement I correctly describes SystemMessage's purpose, and Statement II correctly describes HumanMessage's purpose. OPTION_3 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9ad45a8f-834b-4ec5-bc13-a01747c1db36",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe message types and structure in LangChain? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Types",
+        "Understand",
+        "Understand message types and their components",
+        "Q007_SYSTEM_HUMAN_MESSAGES_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "SystemMessage defines the behavior or role of the model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "HumanMessage represents the user's input or question",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Messages contain role, content, and optional metadata fields",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AIMessage stores conversation metadata and token counts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are all correct according to the material. SystemMessage defines behavior/role, HumanMessage represents user input, and messages contain role, content, and optional metadata. OPTION_4 is incorrect; the material does not state that AIMessage stores conversation metadata and token counts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a709cbe4-efff-4614-ab32-0a994ad3445b",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about SystemMessage in LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Messages",
+        "Message Types",
+        "UNDERSTAND",
+        "creating_system_and_human_messages",
+        "Q007_SYSTEM_HUMAN_MESSAGES_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is used to define the behavior or role of the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is created using the SystemMessage class from langchain.messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It can be combined with HumanMessage in a list for model invocation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three statements are correct according to the material. SystemMessage defines model behavior/role, is imported from langchain.messages, and can be combined with HumanMessage in a messages list as shown in the code examples. OPTION_4 is correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cb639b4e-7441-4a53-b362-1e4b63204f27",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of SystemMessage in LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Types",
+        "Understand",
+        "Understand the purpose of SystemMessage in defining model behavior",
+        "Q007_SYSTEM_HUMAN_MESSAGES_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To define the behavior or role of the model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To authenticate the user with the API provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To store the model's response output and token usage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the material, SystemMessage is used to define the behavior or role of the model. This is the primary purpose of SystemMessage in LangChain conversations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "359d6fc9-5ab6-49a3-8e84-a593938d8b36",
+    "question_key": "Q007_SYSTEM_HUMAN_MESSAGES_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each message type with its primary purpose. A. SystemMessage — 1. Represents the user's input or question. B. HumanMessage — 2. Defines the behavior or role of the model. C. AIMessage — 3. Represents the model's output or response.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Types",
+        "Understand",
+        "Understand the purpose of each message type in LangChain",
+        "Q007_SYSTEM_HUMAN_MESSAGES_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The correct mapping is A-2 (SystemMessage defines behavior/role), B-1 (HumanMessage represents user input), and C-3 (AIMessage represents model output), as stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "722b37e5-dc74-4388-84a1-23832e5603da",
+    "question_key": "Q008_MESSAGE_LIST_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the output of the following code? Creating a list containing a SystemMessage and a HumanMessage, then printing the type of the list and its length.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Lists",
+        "Understand",
+        "Understand how to store messages in lists for passing to models",
+        "Q008_MESSAGE_LIST_co"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(type(messages))\nprint(len(messages))",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "<class 'list'> followed by 2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "<class 'tuple'> followed by 2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "<class 'dict'> followed by 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "<class 'list'> followed by 1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The code creates a list containing two message objects (SystemMessage and HumanMessage), so `type(messages)` returns `<class 'list'>` and `len(messages)` returns 2, as demonstrated in the reading material where messages are stored in a list.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c099075d-b035-4828-8a0a-9a5c4a33c7f5",
+    "question_key": "Q008_MESSAGE_LIST_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "True or False: The messages list contains exactly two message objects, one SystemMessage and one HumanMessage.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Lists",
+        "Understand",
+        "Understand how to store messages in lists",
+        "Q008_MESSAGE_LIST_cotf"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct. The code explicitly creates a list with two message objects: one SystemMessage and one HumanMessage, exactly as shown in the reading material's example of storing messages in a list.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "55681424-d87e-4fd8-9f00-2263789e34b0",
+    "question_key": "Q008_MESSAGE_LIST_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the error in the following code? Passing messages as separate parameters instead of as a list to invoke().",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Lists",
+        "Understand",
+        "Understand the correct way to pass messages to invoke()",
+        "Q008_MESSAGE_LIST_cerr"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(system_msg, human_msg)\nprint(response.content)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "The messages should be stored in a list and passed as a single argument to invoke(), not as separate parameters",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The SystemMessage and HumanMessage must be concatenated into a single string before passing to invoke()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The api_key should be passed to invoke() instead of init_chat_model()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The HumanMessage must be created before the SystemMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the reading material, SystemMessage and HumanMessage objects must be stored in a list and passed as a single argument to invoke(), as shown in the example: `messages = [system_msg, human_msg]` followed by `model.invoke(messages)`. Passing them as separate parameters violates this requirement.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac035886-478f-4bea-aea2-e8d95dd989fd",
+    "question_key": "Q008_MESSAGE_LIST_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the minimal fix needed to correctly pass messages to invoke()?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Lists",
+        "Apply",
+        "Apply the correct way to pass messages to invoke()",
+        "Q008_MESSAGE_LIST_cfix"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(system_msg, human_msg)\nprint(response.content)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "Replace `model.invoke(system_msg, human_msg)` with `model.invoke([system_msg, human_msg])`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Replace `model.invoke(system_msg, human_msg)` with `model.invoke(system_msg + human_msg)`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Add `messages = [system_msg, human_msg]` before invoke, then replace `model.invoke(system_msg, human_msg)` with `model.invoke(messages)` — both changes required",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Replace `model.invoke(system_msg, human_msg)` with `model.invoke(system_msg); model.invoke(human_msg)`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The minimal fix is to store the messages in a list and pass that list as a single argument to invoke(). This aligns with the reading material's pattern: `messages = [system_msg, human_msg]` followed by `model.invoke(messages)`. Option 1 achieves this in one minimal change without requiring a separate assignment statement.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aa207b94-2482-4f0a-836a-b238de358df5",
+    "question_key": "Q008_MESSAGE_LIST_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of the following code? Creating and storing SystemMessage and HumanMessage objects in a list.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Lists",
+        "Understand",
+        "Understand the purpose of storing messages in lists",
+        "Q008_MESSAGE_LIST_cfun"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "To create and store SystemMessage and HumanMessage objects in a list for passing to a chat model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To print the content of the system and human messages to the console",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To initialize a chat model with Gemini",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To retrieve an API key from Colab Secrets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The code creates two message objects (SystemMessage and HumanMessage) and stores them in a list called `messages`. This is the standard pattern shown in the reading material for preparing messages to pass to a chat model via invoke().",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5e520bc6-2d32-4819-b9a3-bc498216a5c5",
+    "question_key": "Q008_MESSAGE_LIST_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the list assignment in the following code accomplish? Storing both message objects in a single list structure.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Lists",
+        "Understand",
+        "Understand the purpose of storing messages in a list",
+        "Q008_MESSAGE_LIST_clogic"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel.invoke(messages)",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "It combines the two message objects into a single list so they can be passed together as one argument to invoke()",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It converts the messages into strings for easier processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It creates a copy of each message object",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It separates the system message from the human message for independent processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The list assignment `messages = [system_msg, human_msg]` groups both message objects into a single list structure. This list is then passed as a single argument to `model.invoke(messages)`, which is the required pattern shown in the reading material for sending structured messages to a chat model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b1e45c0d-b6ae-4ea5-84cd-f906160dbe64",
+    "question_key": "Q008_MESSAGE_LIST_ctxt",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "question": {
+      "content": "What is the output of the following code? Creating a list of two message objects and printing the content of each message by index.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Lists",
+        "Understand",
+        "Understand how to access message content from a list",
+        "Q008_MESSAGE_LIST_ctxt"
+      ],
+      "multimedia": [],
+      "code": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(messages[0].content)\nprint(messages[1].content)",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "You are a helpful assistant.\nWhat are AI Agents?",
+    "explanation_for_answer": {
+      "content": "The code creates a list of two message objects and prints their content. `messages[0]` is the SystemMessage with content \"You are a helpful assistant.\" and `messages[1]` is the HumanMessage with content \"What are AI Agents?\". Each print statement outputs the content on a separate line.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "61b8ebed-cc78-4faa-a002-18382ae6099c",
+    "question_key": "Q008_MESSAGE_LIST_cfib",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FIB_CODING",
+    "question": {
+      "content": "Fill in the blank to complete the code so that the messages list is properly created and passed to the model: `messages = \\_\\_\\_\\_\\_\\_\\_`",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Message Lists",
+        "Apply",
+        "Apply the correct syntax for storing and passing messages",
+        "Q008_MESSAGE_LIST_cfib"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = <InlineBlank>[system_msg, human_msg]</InlineBlank>\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+      "code_language": "PYTHON"
+    },
+    "options": [],
+    "input": "",
+    "expected_output": "(The model's response to \"What are AI Agents?\" based on the system prompt)",
+    "explanation_for_answer": {
+      "content": "The blank should be filled with `[system_msg, human_msg]` to create a list containing both message objects. This list is then passed to `model.invoke(messages)`, which is the correct pattern shown in the reading material for sending structured messages to a chat model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fee37dbd-c2ab-40b1-82a4-ce425d5ddfca",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "To integrate LangChain with OpenAI models like gpt-4.1, which provider package must be installed?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Multiple LLM Providers",
+        "UNDERSTAND",
+        "integrating_multiple_llm_providers",
+        "Q009_MULTIPLE_PROVIDERS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "langchain-openai",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-groq",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-google-genai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-llm-core",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly states that the `langchain-openai` package is required to enable LangChain to communicate with OpenAI models and provides the necessary functionality to initialize and invoke OpenAI models using LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5095588a-7678-4eed-867f-3f17e40daf7d",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "To enable LangChain to communicate with LLMs hosted on Groq, you must install the \\_\\_\\_\\_\\_\\_\\_ package.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Multiple Provider Integration",
+        "Remember",
+        "Understand which provider packages are required for different LLM services",
+        "Q009_MULTIPLE_PROVIDERS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "langchain-groq",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-google-genai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-openai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states that the `langchain-groq` package is required to enable LangChain to communicate with LLMs present in Groq.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d076b516-13c4-446d-a019-89303ba7003e",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain's standard model interfaces provide access to 100+ provider integrations, making it easy to experiment with and switch between models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Multiple LLM Providers",
+        "UNDERSTAND",
+        "integrating_multiple_llm_providers",
+        "Q009_MULTIPLE_PROVIDERS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states that \"LangChain's standard model interfaces give us access to 100+ provider integrations, making it easy to experiment with and switch between models.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c1a0cb5d-c2fe-4fdd-908c-5529ae3f742c",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "OpenAI APIs are free to use and do not require a paid account to generate an API key.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Multiple LLM Providers",
+        "UNDERSTAND",
+        "integrating_multiple_llm_providers",
+        "Q009_MULTIPLE_PROVIDERS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The material explicitly states that \"OpenAI APIs are not free to use. You need a paid OpenAI account to generate an OpenAI API key.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9915adb3-3ff6-442f-a4d5-7e79116bd39f",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The langchain-google-genai package enables communication with Gemini models. Statement II: The langchain-groq package enables communication with LLMs hosted on Groq.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Models",
+        "Multiple LLM Providers",
+        "UNDERSTAND",
+        "integrating_multiple_llm_providers",
+        "Q009_MULTIPLE_PROVIDERS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are true according to the material. Statement I is supported by the section on Gemini model integration, and Statement II is explicitly stated in the material: \"The `langchain-groq` package is required to enable LangChain to communicate with LLMs present in Groq.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ebd31499-5197-4c75-a72f-2ba9cb809bb6",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following provider packages are mentioned in the material as enabling LangChain to communicate with specific LLM providers? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Multiple Provider Integration",
+        "Remember",
+        "Understand the provider packages mentioned in the material",
+        "Q009_MULTIPLE_PROVIDERS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "langchain-google-genai",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-groq",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-openai",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-anthropic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct. The material explicitly mentions langchain-google-genai for Gemini integration, langchain-groq for Groq LLMs, and langchain-openai for OpenAI models. OPTION_4 (langchain-anthropic) is not mentioned in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "015c1996-b5ca-415b-89df-e1d8391e4c2c",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid provider packages for integrating LangChain with different LLM services?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Multiple Provider Integration",
+        "Remember",
+        "Understand the provider packages available for LangChain integration",
+        "Q009_MULTIPLE_PROVIDERS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "langchain-google-genai for Gemini models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-groq for Groq-hosted LLMs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-openai for OpenAI models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three options (1, 2, and 3) are valid provider packages explicitly mentioned in the material for integrating with their respective LLM services.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "24092c58-09ea-4fb3-b02b-b11c6d0148e7",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following provider packages is explicitly mentioned in the material as enabling LangChain integration?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Multiple Provider Integration",
+        "Remember",
+        "Identify provider packages mentioned in the material",
+        "Q009_MULTIPLE_PROVIDERS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "langchain-google-genai",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-groq",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-openai",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly mentions langchain-google-genai as a provider package for Gemini integration. OPTIONS 2 and 3 are also mentioned in the material, but OPTION_1 is the correct answer as it is explicitly stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d93ea644-608a-415e-876d-3d2afbb91bba",
+    "question_key": "Q009_MULTIPLE_PROVIDERS_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each provider package with its corresponding LLM service. A. langchain-google-genai — 1. OpenAI models like gpt-4.1. B. langchain-groq — 2. Gemini models. C. langchain-openai — 3. LLMs hosted on Groq.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangChain Fundamentals",
+        "Multiple Provider Integration",
+        "Understand",
+        "Understand which provider packages correspond to which LLM services",
+        "Q009_MULTIPLE_PROVIDERS_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material establishes these mappings: langchain-google-genai integrates with Gemini models (A-2), langchain-groq enables communication with LLMs hosted on Groq (B-3), and langchain-openai integrates with OpenAI models like gpt-4.1 (C-1).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,972 @@
+[
+  {
+    "question_id": "99007f55-7c84-4431-a4a0-59da1a94ef7e",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT listed as a manual and repetitive task when working directly with LLM providers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "UNDERSTAND",
+        "identifying llm development challenges",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Rewriting tool schemas for different providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Managing database connections",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Handling tool execution logic manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Formatting and structuring model responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Managing database connections is not mentioned in the material as a manual task in LLM development; the listed tasks are rewriting tool schemas, managing conversation flow, handling tool execution, and formatting responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac1e00d3-65a3-44ed-ba5f-28d217bd94a2",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Switching from one LLM provider to another introduces \\_\\_\\_\\_\\_\\_\\_\\_ across API structures, response formats, tool calling methods, and message formatting requirements.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "UNDERSTAND",
+        "identify_provider_switching_challenges",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "minor inconsistencies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "multiple technical differences",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "standardized protocols",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "unified interfaces",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly states that switching between LLM providers introduces multiple technical differences across API structures, response formats, tool handling, and message formatting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "404499e5-8c25-48b7-91a2-5e311d57df12",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A framework for LLM applications should standardize working with different providers and provide pre-built components. Which of the following best explains why this matters?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain is Needed",
+        "UNDERSTAND",
+        "understand_framework_benefits",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It reduces the need to rewrite significant portions of code when switching between providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It allows developers to hardcode API keys directly into their applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for any LLM provider integrations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It removes the requirement to format messages for models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explains that without standardization, significant portions of application code must be rewritten for each provider change; a framework that standardizes interfaces solves this problem.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e08ac316-db34-48c2-a255-ef74bc971009",
+    "question_key": "q04_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following frameworks is explicitly mentioned in the material as available for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular LLM Application Frameworks",
+        "REMEMBER",
+        "identify_langchain_alternatives",
+        "q04_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain, LlamaIndex, and Haystack",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain, TensorFlow, and PyTorch",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LlamaIndex, Semantic Kernel, and Django",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Haystack, FastAPI, and CrewAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material lists LangChain, LlamaIndex, Haystack, Semantic Kernel, and CrewAI as popular frameworks for building LLM applications. Option 1 contains three of these explicitly mentioned frameworks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "31cea6da-6584-47b5-941a-13ebee05d93e",
+    "question_key": "q05_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "UNDERSTAND",
+        "explaining langchain purpose",
+        "q05_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To replace all LLM providers with a single unified model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To provide pre-built, modular components and standardized interfaces to build LLM applications quickly and efficiently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To eliminate the need for API keys when using LLMs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To automatically generate code for machine learning models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material defines LangChain as the easiest way to start building agents and applications powered by LLMs by providing pre-built, modular components and standardized interfaces.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4bf33562-c9c0-4e1d-8567-7302293196f1",
+    "question_key": "q06_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are core components of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "UNDERSTAND",
+        "describing langchain core components",
+        "q06_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material lists Models, Messages, Tools, and Agents as the core components of LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b558e56b-5365-425c-817f-9d011922a799",
+    "question_key": "q07_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When installing a LangChain package for a specific LLM provider, what must be substituted in the general syntax `!pip install -U langchain-[\\_\\_\\_\\_\\_\\_\\_]`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Installing LangChain Packages",
+        "UNDERSTAND",
+        "understand_package_installation_pattern",
+        "q07_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The specific model name like `gemini-2.5-flash`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The name of the LLM provider like `google-genai` or `groq`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Your personal API key for authentication",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The version number of LangChain you want to install",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material shows the general syntax as `!pip install -U langchain-[provider-name]` and provides examples like `langchain-google-genai` and `langchain-groq`, where the provider name is substituted.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d58dbffa-0afa-4313-91a0-dcf9376d8246",
+    "question_key": "q08_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why does the material recommend using Colab Secrets instead of hardcoding API keys directly into Python scripts?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "API Key Security",
+        "UNDERSTAND",
+        "apply_secure_api_key_handling",
+        "q08_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Colab Secrets automatically generates new API keys for each session",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hardcoding API keys is faster and more convenient for development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Colab Secrets hides API keys from code to use them securely",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "API keys stored in Colab Secrets are free to use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly states that Colab Secrets should be used to hide the Gemini API key from code to use it securely, rather than hardcoding it directly into scripts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d9c673c-1ff9-4369-843d-6a5fb604f174",
+    "question_key": "q09_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the `init_chat_model()` function return when called with a provider and model identifier?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Chat Model Initialization",
+        "UNDERSTAND",
+        "understand_init_chat_model_purpose",
+        "q09_co"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A string containing the provider name and model identifier",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An initialized chat model instance ready to invoke with messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The API key required for authentication with the provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A list of available models from the specified provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material shows that `init_chat_model()` initializes and returns a chat model instance that can then be used with the `invoke()` method to send messages to the model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "36a5a4c5-1402-4332-8459-5ab80569413a",
+    "question_key": "q10_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the `invoke()` method accomplish in LangChain?\nfrom langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=\"test_key\"\n)\nresponse = model.invoke(\"What are AI Agents?\")",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Making Request to the Model",
+        "UNDERSTAND",
+        "invoking model with requests",
+        "q10_cfun"
+      ],
+      "multimedia": [],
+      "code": "from langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=\"test_key\"\n)\nresponse = model.invoke(\"What are AI Agents?\")",
+      "code_language": "PYTHON"
+    },
+    "options": [
+      {
+        "content": "It stores the model configuration in a file",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It makes a request to the model with a single message or list of messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It initializes a new chat model instance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It validates the API key with the provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material states that LangChain provides the invoke() method to make a request to the model with a single message or a list of messages.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "77717cbf-eabd-4232-90c9-25e04be390ce",
+    "question_key": "q11_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are components of a message object in LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Messages",
+        "UNDERSTAND",
+        "understanding message structure",
+        "q11_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Role, which identifies the message type",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Content, which represents the actual content of the message",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Metadata, which contains optional fields such as response information and token usage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material lists all three components—Role, Content, and Metadata—as parts of message objects in LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "357177f8-e924-428e-87b0-fe44c53ac5a3",
+    "question_key": "q12_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which message type is used to represent the user's input or question in a LangChain conversation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Message Types",
+        "UNDERSTAND",
+        "distinguishing message types",
+        "q12_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "SystemMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "HumanMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AIMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ToolMessage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material states that HumanMessage represents the user's input or question that will be processed by the chat model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bbeb3694-9b06-4708-bd5b-3d8814948bab",
+    "question_key": "q13_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Based on the material's examples, how should a `SystemMessage` be constructed?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Message Object Construction",
+        "UNDERSTAND",
+        "construct_system_messages_correctly",
+        "q13_cfix"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`SystemMessage(role=\"system\", content=\"You are a helpful assistant.\")`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`SystemMessage(\"You are a helpful assistant.\")`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`SystemMessage(api_key=\"key\", message=\"You are a helpful assistant.\")`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`SystemMessage({\"role\": \"system\", \"content\": \"You are a helpful assistant.\"})`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material shows `SystemMessage` being called with a single positional string argument containing the message content, as in `SystemMessage(\"You are a helpful assistant.\")`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "52678a0d-b143-40cd-98b8-ea158ba73250",
+    "question_key": "q14_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "HumanMessage in LangChain is used to represent the user's input or question that will be processed by the chat model.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Creating a HumanMessage",
+        "UNDERSTAND",
+        "creating human messages",
+        "q14_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly states that HumanMessage represents the user's input or question that will be processed by the chat model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "05d32095-2866-48de-8ebc-cd4f6c4c4f31",
+    "question_key": "q15_ctxt",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of storing both `SystemMessage` and `HumanMessage` objects in a list before passing them to `model.invoke()`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Working with Message Lists",
+        "UNDERSTAND",
+        "understand_message_list_structure",
+        "q15_ctxt"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To organize the conversation context with both system instructions and user input in a structured format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To increase the processing speed of the model by batching messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To automatically validate that all API keys are correct before sending",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To store messages in a database for future retrieval",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material demonstrates creating a list of messages containing both system and human messages to structure the full conversation context before invoking the model, allowing the model to understand both its role and the user's query.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "abdf5358-51d4-4ea4-bee1-233bd63fbbdf",
+    "question_key": "q16_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which package must be installed to enable LangChain to communicate with LLMs present in Groq?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Final Code to make a request to llama-3.3-70b-versatile (LLM hosted in groq) using LangChain",
+        "UNDERSTAND",
+        "integrating groq models",
+        "q16_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "langchain-groq",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "groq-langchain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "langchain-llama",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "groq-api",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material states that the langchain-groq package is required to enable LangChain to communicate with LLMs present in Groq.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bbd4ceb9-eb58-4ad6-a418-fa661fd6e7f7",
+    "question_key": "q17_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key requirement for using OpenAI models through LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "OpenAI Integration",
+        "UNDERSTAND",
+        "understand_openai_api_requirements",
+        "q17_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "OpenAI APIs are free and require only a basic account registration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A paid OpenAI account is required to generate an API key for accessing OpenAI models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "OpenAI models can only be accessed through the official OpenAI website",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The `langchain-openai` package is optional and not needed for OpenAI integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly states that OpenAI APIs are not free to use and that you need a paid OpenAI account to generate an API key for accessing OpenAI models through LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "88c52fde-cb17-4d39-96c5-d3ffa15a18ab",
+    "question_key": "q18_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes the recommended practice for handling API keys in LangChain applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "API Key Security Best Practices",
+        "UNDERSTAND",
+        "apply_secure_credential_management",
+        "q18_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "API keys should be hardcoded directly into Python scripts for easy access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Colab Secrets should be used to securely load API keys without exposing them in code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "API keys can be stored in plain text configuration files shared with the team",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The `init_chat_model()` function automatically generates API keys from environment variables",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material recommends using Colab Secrets to hide API keys from code to use them securely, as shown in examples where `userdata.get('GEMINI_API_KEY')` retrieves the key without hardcoding it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e23068d-2d0e-4001-aca2-7811de88ad2a",
+    "question_key": "q19_cfib",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When initializing a Gemini model with `init_chat_model()`, what format should the first argument follow?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Gemini Model Initialization",
+        "UNDERSTAND",
+        "understand_provider_model_identifier_format",
+        "q19_cfib"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Just the model name, like `gemini-2.5-flash`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The provider and model in the format `provider:model-name`, like `google_genai:gemini-2.5-flash`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The full API endpoint URL with the model name appended",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A dictionary containing separate keys for provider and model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material shows the syntax `init_chat_model(\"google_genai:gemini-2.5-flash\", api_key=api_key)`, where the first argument combines the provider name and model name separated by a colon.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "17a187f1-b9c8-462c-84f6-206aaf5bfd3c",
+    "question_key": "q20_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the overall workflow demonstrated in the final code example that combines `init_chat_model()`, `SystemMessage`, `HumanMessage`, and `invoke()`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Complete LangChain Workflow",
+        "UNDERSTAND",
+        "understand_complete_langchain_workflow",
+        "q20_clogic"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Retrieve an API key, print it to console, and validate the message format without sending requests",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Securely load an API key, create structured system and human messages, initialize a model, send messages to the model, and print the response content",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Create a list of messages, store them in a database, and retrieve them for future use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Initialize multiple models in parallel and compare their responses without using structured messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material demonstrates a complete workflow where the API key is securely loaded using `userdata.get()`, `SystemMessage` and `HumanMessage` objects are created and stored in a list, the model is initialized with `init_chat_model()`, the messages are sent via `invoke()`, and the response content is printed.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

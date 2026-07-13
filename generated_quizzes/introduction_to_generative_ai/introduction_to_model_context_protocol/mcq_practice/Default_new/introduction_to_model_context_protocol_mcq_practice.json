@@ -1,0 +1,700 @@
+[
+  {
+    "question_id": "fd689fd9-5a1d-47b7-b57a-d35ca87c5b38",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is one major challenge of traditional tool integration for AI agents?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Problem with Traditional Tool Integration",
+        "Challenges in Traditional Tool Integration",
+        "UNDERSTAND",
+        "understanding_traditional_tool_integration_challenges",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tools often lack APIs for integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Each tool requires a separate, custom integration",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI agents cannot use tools effectively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools do not support automation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Traditional tool integration requires custom integration for each tool, making the process complex and inefficient.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2b281c16-2f61-4a4d-ab78-d305d20df8a6",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Traditional tool integration lacks \\_\\_\\_\\_\\_\\_\\_, which increases complexity and maintenance overhead.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Problem with Traditional Tool Integration",
+        "Challenges in Traditional Tool Integration",
+        "REMEMBER",
+        "disadvantages_of_traditional_tool",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "standardization",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "flexibility",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "automation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Traditional tool integration lacks standardization, which complicates management and increases maintenance overhead.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "85938008-2947-4cfb-b797-d1f0c85ac35a",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI agents with multiple tools face increased maintenance overhead due to custom integrations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Problem with Traditional Tool Integration",
+        "Challenges in Traditional Tool Integration",
+        "UNDERSTAND",
+        "disadvantages_of_agents_with_tools",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Custom integrations for each tool increase the maintenance burden for AI agents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7a9a80ba-5a6f-4e45-a878-904e374dc0f9",
+    "question_key": "q04_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: MCP standardization simplifies tool integration for AI agents.\nStatement II: MCP reduces but does not eliminate the need for tool-specific documentation.\nWhich of the following is correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "model_context_protocol",
+        "standardization_and_tool_integration",
+        "UNDERSTAND",
+        "mcp_standardization_benefits",
+        "q04_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct; MCP simplifies tool integration and reduces documentation needs but does not eliminate them entirely.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "44daeec4-b31b-4e8d-9e6f-80190b491a5f",
+    "question_key": "q05_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following describe the role of an MCP Host? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP)",
+        "MCP Host Role",
+        "UNDERSTAND",
+        "identifying_mcp_host_role",
+        "q05_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides the platform where the AI agent runs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It connects to MCP servers to make tools available",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It acts as a wrapper for tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It standardizes tool documentation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "An MCP Host provides the platform for the AI agent and connects to MCP servers to access tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b34f416c-7513-4e09-9f6a-7d62ba6d6fa3",
+    "question_key": "q06_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the problems with existing AI agents using multiple tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Problem with Traditional Tool Integration",
+        "Challenges with Existing AI Agents",
+        "UNDERSTAND",
+        "problem_of_existing_ai_agents",
+        "q06_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Lack of standardization",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Increased maintenance overhead",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Difficulty in scaling",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Existing AI agents face challenges such as lack of standardization, maintenance overhead, and scaling difficulties.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2626abca-5558-4d2b-9950-6b22ee02436a",
+    "question_key": "q07_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a function of an `MCP Server`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "model_context_protocol",
+        "mcp_server_functions",
+        "UNDERSTAND",
+        "mcp_server_roles",
+        "q07_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Wrapping tools to provide access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Providing tool-specific documentation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Acting as the platform for AI agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Facilitating communication via MCP Protocol",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MCP Servers do not act as platforms for AI agents; this is the role of MCP Hosts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9de59fc-70f7-47c0-944b-94e9b52ae3d8",
+    "question_key": "q08_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each `MCP component` to its role:\nColumn A: MCP Host, MCP Client, MCP Server\nColumn B: Platform for AI agent, Provides tools to the agent, Wraps tools for access",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "model_context_protocol",
+        "mcp_components_and_roles",
+        "UNDERSTAND",
+        "mcp_components_roles",
+        "q08_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP Host - Platform for AI agent, MCP Client - Provides tools to the agent, MCP Server - Wraps tools for access",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Host - Wraps tools for access, MCP Client - Platform for AI agent, MCP Server - Provides tools to the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Host - Provides tools to the agent, MCP Client - Wraps tools for access, MCP Server - Platform for AI agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Host - Platform for AI agent, MCP Client - Wraps tools for access, MCP Server - Provides tools to the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MCP Host is the platform, MCP Client provides tools, and MCP Server wraps tools for access.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "be1f5c6e-d31d-457c-b8df-f113582b7bad",
+    "question_key": "q09_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of the MCP protocol rules?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP)",
+        "MCP Protocol Rules",
+        "UNDERSTAND",
+        "understanding_mcp_protocol_rules",
+        "q09_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To define how tools are created",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To standardize communication between MCP components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To replace APIs entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To automate agent tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MCP protocol rules standardize communication between the client and server components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "31e29c12-f436-4297-a45f-6a4ce3cd153f",
+    "question_key": "q11_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "MCP improves scalability by reducing the need for custom integrations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP)",
+        "Scalability with MCP",
+        "ANALYZE",
+        "analyzing_scalability_with_mcp",
+        "q11_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MCP reduces the complexity of adding new tools, improving scalability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0f4e9273-20e9-4c57-8994-103910122072",
+    "question_key": "q14_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP is a standard protocol that defines how AI applications should interact with which of the following?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "model_context_protocol",
+        "mcp_interaction_scope",
+        "UNDERSTAND",
+        "q14_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "External tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "External tools and systems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MCP defines interactions between AI applications and external tools or systems, but not directly with other AI agents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9fbc2ede-958e-44ba-8e56-5b72cbeb0aa2",
+    "question_key": "q15_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a core component of MCP?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP)",
+        "Core Components of MCP",
+        "REMEMBER",
+        "mcp_core_component_example",
+        "q15_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP Host",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Protocol",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All listed options are core components of MCP.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3a3cfc2c-8f49-4d8d-aa04-d9debf4ac0f4",
+    "question_key": "q16_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The MCP Host is the platform where the AI agent is running.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP)",
+        "Definition of MCP Host",
+        "REMEMBER",
+        "definantion_of_mcp_host",
+        "q16_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The MCP Host provides the platform for the AI agent to operate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1f94ce77-1f52-4aa3-890c-23f5a88962c2",
+    "question_key": "q17_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary function of an MCP Server?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP)",
+        "Definition of MCP Server",
+        "REMEMBER",
+        "definantion_of_mcp_server",
+        "q17_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To act as the platform for AI agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To wrap tools and provide documentation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To connect to external systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To standardize communication rules",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The MCP Server wraps tools and provides documentation on how to use them.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0438a96-12c0-4b6a-a12e-44cb71a06f30",
+    "question_key": "q18_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The MCP Client connects to the MCP Server to \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP)",
+        "Definition of MCP Client",
+        "UNDERSTAND",
+        "definantion_of_mcp_client",
+        "q18_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "provide documentation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "make tools available to the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "act as a platform",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "define communication rules",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The MCP Client connects to the MCP Server to make tools accessible to the AI agent.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

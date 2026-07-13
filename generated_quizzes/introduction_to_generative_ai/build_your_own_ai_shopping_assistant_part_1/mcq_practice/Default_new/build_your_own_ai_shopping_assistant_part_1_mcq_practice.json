@@ -1,0 +1,186 @@
+[
+  {
+    "question_id": "aa0965f3-ebee-4d20-88f9-cf70d9cb902b",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which feature of the AI Shopping Assistant helps users avoid the need to open websites or apps?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Shopping Assistant",
+        "Overview",
+        "UNDERSTAND",
+        "understanding_ai_shopping_assistant_overview",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Real-time Amazon scraping",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Integration with Telegram",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Personalized styling recommendations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Voice message support",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Integration with Telegram allows users to access the AI Shopping Assistant directly within the app, eliminating the need to open separate websites or apps.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1dcc9fee-1fef-4831-8d09-6da540a129ea",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Traditional online shopping often overwhelms users due to \\_\\_\\_\\_\\_\\_\\_ results, making it difficult to find the right product quickly.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Shopping Assistant",
+        "Traditional Online Shopping Challenges",
+        "REMEMBER",
+        "identifying_traditional_shopping_challenges",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "inaccurate",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "too many",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "irrelevant",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "slow-loading",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Traditional online shopping overwhelms users with too many results, making it challenging to find the right product efficiently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b4f77a1a-59ab-448c-a05b-c943d6be05d1",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The Telegram node in N8N is used to set up a trigger that listens for user messages and activates the workflow.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Shopping Assistant",
+        "Configuring Telegram Bot",
+        "REMEMBER",
+        "configuring_telegram_bot_for_ai",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Telegram node in N8N is configured to listen for user messages and trigger the workflow accordingly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "31814e47-ee84-4ea4-94c9-80999b11f9a0",
+    "question_key": "q05_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which steps are part of providing personalized styling advice to users? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Shopping Assistant",
+        "Personalized Styling Advice",
+        "APPLY",
+        "providing_personalized_styling_advice",
+        "q05_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Asking clarifying questions about the occasion and preferences",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Generating a random list of products without user input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Offering outfit combinations and styling hacks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Providing suggestions based on user responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Personalized styling advice involves understanding user preferences through questions, offering tailored outfit combinations, and providing suggestions based on their responses.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

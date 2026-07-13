@@ -1,0 +1,677 @@
+[
+  {
+    "question_id": "591e915a-3831-4b0a-93da-caa35f8850ae",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which best describes the evolution of AI over the past five years?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "AI Evolution",
+        "UNDERSTAND",
+        "understanding_ai_evolution",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI struggled to form clear sentences five years ago but now matches or beats humans at many tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI has remained stagnant in its capabilities over the past five years",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI was widely used five years ago but has since become less relevant",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI has only recently started to be used in everyday applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI has rapidly evolved from struggling with basic tasks to outperforming humans in many areas over the past five years.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2fafd5b6-63d7-4ea1-a5fb-afd9063bc8d1",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "Jensen Huang described the current state of AI as being at the \\_\\_\\_\\_\\_\\_\\_ moment, comparing it to the widespread adoption of smartphones.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Global AI Race",
+        "Industry Leaders' Perspectives",
+        "REMEMBER",
+        "exploring_global_ai_race",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "iPhone",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "electricity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "industrial revolution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "internet",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Jensen Huang likened the current state of AI to the \"iPhone moment,\" indicating its transformative potential.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cf475049-af51-4e7d-97eb-cc3666a6fd9a",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI is automating repetitive tasks while increasing demand for roles like AI automation specialists and data governance experts.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "The Job Market",
+        "Automation and Demand Shifts",
+        "UNDERSTAND",
+        "analyzing_job_market_shifts",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI is automating repetitive tasks but creating demand for roles requiring expertise in AI strategy and governance.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1eda05e3-54fc-42c1-b3db-20b62fffb6d1",
+    "question_key": "q04_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Generative AI is limited to classifying or predicting outcomes based on input data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to Generative AI",
+        "Capabilities of Generative AI",
+        "UNDERSTAND",
+        "introduction_to_generative_ai",
+        "q04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Unlike traditional AI, Generative AI creates new content rather than just classifying or predicting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dd463b54-8412-4f12-b2e9-8d26493719df",
+    "question_key": "q05_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: Generative AI can create text, images, video, speech, music, and code.\nStatement II: Generative AI cannot generate content from text prompts.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Generative AI Applications",
+        "Creative Outputs",
+        "UNDERSTAND",
+        "generative_ai_applications",
+        "q05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Generative AI can create content across multiple domains, including text, images, and music, but it can also generate content from text prompts.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a915eba4-5a35-4026-83a7-07d3ac125c6c",
+    "question_key": "q06_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are tools used for text generation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Generative AI Applications",
+        "Text Generation",
+        "REMEMBER",
+        "text_generation_with_ai",
+        "q06_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "ChatGPT",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Claude",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Perplexity",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Midjourney",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "ChatGPT, Claude, and Perplexity are tools for text generation, while Midjourney is used for image generation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0ea71215-aaed-46d3-b9f9-b15410f6d01b",
+    "question_key": "q07_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following describe image generation with AI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Generative AI Applications",
+        "Image Generation",
+        "UNDERSTAND",
+        "image_generation_with_ai",
+        "q07_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI can create images from text descriptions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI-generated images can mimic various artistic styles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI-generated images no longer require physical photoshoots",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI image generation includes creating images from text, mimicking styles, and eliminating the need for photoshoots.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "797dda42-d380-47f9-9122-b6402e3097ed",
+    "question_key": "q08_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following tools is used for video generation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Generative AI Applications",
+        "Video Generation",
+        "REMEMBER",
+        "video_generation_with_ai",
+        "q08_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Claude",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ChatGPT",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Midjourney",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Tools like Veo 3.1 and Runway Gen-4.5 are used for video generation, not the options listed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a02d774-4ea0-46d4-859a-c8415d7d1e94",
+    "question_key": "q09_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "True or False: ElevenLabs supports voice customization, Murf AI generates realistic voices, and Suno supports Indian languages.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "generative_ai_applications",
+        "speech_generation",
+        "UNDERSTAND",
+        "identify_ai_tools_capabilities",
+        "q09_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "ElevenLabs supports voice customization, Murf AI generates realistic voices, and Suno supports Indian languages, as outlined in the session content.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f8e70469-b977-4574-bcf9-31c04d61fdc3",
+    "question_key": "q10_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following describes a unique capability of AI in music generation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Generative AI Applications",
+        "Music Generation",
+        "UNDERSTAND",
+        "music_generation_with_ai",
+        "q10_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI can compose original music based on text prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI can only replicate existing tracks without modification",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI requires human input for every instrument in a composition",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI cannot generate music in multiple styles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI can compose original music, including songs, beats, and instrumentals, based on text prompts, showcasing its ability to generate content autonomously.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f79b4ddd-ca77-438e-9d9d-9329618a2e75",
+    "question_key": "q11_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_\\_ tools like Cursor can handle logic, syntax, and edge cases.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Generative AI Applications",
+        "Code Generation",
+        "REMEMBER",
+        "code_generation_with_ai",
+        "q11_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Code generation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Creativity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hardware",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Networking",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Code generation tools manage logic, syntax, and edge cases to create functional code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fa065707-e6bf-443f-943b-c1dd718a59b4",
+    "question_key": "q12_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Application building tools allow users to create apps with little or no coding.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Generative AI Applications",
+        "Application Building",
+        "UNDERSTAND",
+        "application_building_with_ai",
+        "q12_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Application building tools like Lovable enable app creation with minimal coding effort.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b9c17204-8176-4a71-90b4-4a508a2b3f0a",
+    "question_key": "q13_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "AI agents only provide simple answers to direct questions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "From Tools to Agents",
+        "Transition to Agents",
+        "UNDERSTAND",
+        "tools_to_agents_transition",
+        "q13_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI agents can execute multi-step tasks autonomously, unlike tools that provide simple answers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d47b6da9-b356-4dc3-983f-9ab5b30cab90",
+    "question_key": "q14_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: AGI can perform human-level cognitive tasks across any domain.\nStatement II: AGI systems are already widely available today.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Artificial General Intelligence",
+        "Definition and Challenges",
+        "UNDERSTAND",
+        "understanding_artificial_general_intelligence",
+        "q14_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AGI refers to systems capable of human-level cognition, but such systems are not yet available today.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "18b388a4-316b-4f48-beb0-109bfbac09c6",
+    "question_key": "q15_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are new roles created by the AI era?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI and the Job Market",
+        "Emerging Roles",
+        "REMEMBER",
+        "new_roles_in_ai_era",
+        "q15_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Gen AI Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "AI Prompt Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "RAG Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Data Entry Specialist",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Roles like Gen AI Engineer, AI Prompt Engineer, and RAG Engineer have emerged, while data entry roles are being automated.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

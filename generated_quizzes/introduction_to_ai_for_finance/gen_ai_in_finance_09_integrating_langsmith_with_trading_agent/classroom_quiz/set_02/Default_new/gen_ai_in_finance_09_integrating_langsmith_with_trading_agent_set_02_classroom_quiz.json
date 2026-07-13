@@ -1,0 +1,1621 @@
+[
+  {
+    "question_id": "44c067a7-4a2e-4400-bfb8-ad4c99d180ba",
+    "question_key": "Q001_AGENT_INVOKE",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When running the Stock Trading Agent with LangSmith tracing enabled, what happens to the execution steps behind the scenes?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Running Agents with Tracing",
+        "UNDERSTAND",
+        "running_agent_with_tracing",
+        "Q001_AGENT_INVOKE"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The agent runs normally but no data is recorded unless you manually log each step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Every step is automatically recorded in LangSmith without requiring additional code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only the final response is recorded; intermediate tool calls are not captured",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The agent must be rewritten to use special tracing functions before any recording occurs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "When `LANGSMITH_TRACING` is set to \"true\", LangChain automatically records every step of agent execution in LangSmith without requiring manual instrumentation or code changes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cdfaa0a1-45a9-4e7e-8b77-7d2896c154f6",
+    "question_key": "Q002_TRACE_DETAILS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the LangSmith dashboard at smith.langchain.com, what information can you retrieve by selecting a node in the trace tree?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Viewing Traces in the Dashboard",
+        "UNDERSTAND",
+        "viewing_traces_in_dashboard",
+        "Q002_TRACE_DETAILS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only the final output and total execution time for the entire run",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The full input, output, and metadata for that specific step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A list of all other runs in the project but not details of the current step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The source code of the tool that was executed at that step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Selecting any node in the trace tree displays the complete input, output, and metadata for that individual step, including run type, status, latency, tokens, and cost.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "18da4b4c-b2e7-46a7-96ca-4727b0244ce3",
+    "question_key": "Q003_MONITORING_PURPOSE",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of the monitoring dashboard compared to viewing a single trace?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "The Monitoring Dashboard",
+        "UNDERSTAND",
+        "understanding_monitoring_dashboard",
+        "Q003_MONITORING_PURPOSE"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To display the code used to build the agent in a visual format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To show the health and performance of an agent across all runs over time, not just one execution",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To allow you to edit and rerun individual tool calls without modifying the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To convert trace data into a format that can be exported to external analytics tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The monitoring dashboard tracks volume of activity (traces, LLM calls, tokens), tool usage, and latency across all runs over time, providing visibility into overall agent health rather than a single execution.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "31f2aa24-5b4b-4451-baf6-e6228dcd86a9",
+    "question_key": "Q004_TRACE_DEBUGGING",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does the trace view in LangSmith help identify where a failure occurred in an agent run?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "debugging_with_trace_view",
+        "Q004_TRACE_DEBUGGING"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It automatically fixes errors by rolling back to the previous successful step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It displays errors directly in the trace, showing which tool call failed and at what point in the chain it broke",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It prevents errors from occurring by validating all inputs before execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires you to manually add print statements to identify where the failure happened",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The trace view shows errors directly—such as a `ServerError (503 UNAVAILABLE)`—pinpointing which tool call caused the failure and where in the execution chain it occurred, eliminating guesswork.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b8655f3d-959a-45f3-95e1-30e11d5e02ee",
+    "question_key": "Q005_PLAYGROUND_WORKFLOW",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the intended workflow for using the LangSmith Prompt Playground?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "using_prompt_playground",
+        "Q005_PLAYGROUND_WORKFLOW"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Write new instructions, run them in the Playground to test the response, then update the actual code only if satisfied",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Use the Playground to permanently replace the agent's system prompt without touching the codebase",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Test every possible prompt variation in the Playground before writing any agent code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Run the Playground after every agent execution to verify the previous run was correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Prompt Playground allows you to test new instructions with sample data and see how the model responds before making any real changes to the actual code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5c492319-d7b5-4700-a190-8b1f40baf90b",
+    "question_key": "Q006_TRACEABLE_DECORATOR",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the `@traceable` decorator from the `langsmith` library enable for a plain Python function?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Tracing Custom Functions",
+        "UNDERSTAND",
+        "tracing_custom_functions",
+        "Q006_TRACEABLE_DECORATOR"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It converts the function into a LangChain tool that can be used by agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It makes the function appear as a named run in the LangSmith trace, the same way `@tool` functions do",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically optimizes the function's performance by caching results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires the function to return structured data in JSON format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The `@traceable` decorator from `langsmith` makes any plain Python function appear as a named run in the trace, providing the same observability as `@tool`-decorated functions without requiring the function to be a LangChain tool.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "966083f4-8747-4c5e-8656-1ec449228111",
+    "question_key": "Q002_TRACE_DETAILS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When you select a specific node in the LangSmith trace tree, which of the following does the dashboard display?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Viewing Traces in the Dashboard",
+        "UNDERSTAND",
+        "viewing_traces_in_dashboard",
+        "Q002_TRACE_DETAILS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Run type, status, latency, tokens, cost, input, and output for that step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A summary of all runs across the entire project with average metrics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only the names of tools used but not their execution details",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The complete source code of the agent and all its dependencies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because selecting a node in the trace tree shows the full input, output, and metadata including run type, status, latency, tokens, and cost for that specific step.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "61715cd9-050e-4999-ae46-0e9f1246f727",
+    "question_key": "Q002_TRACE_DETAILS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "By selecting a node in the LangSmith trace tree, you can view the \\_\\_\\_\\_\\_\\_\\_ for that individual step, including its input, output, and associated metadata.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability",
+        "Trace Dashboard",
+        "Understand",
+        "Identify what information is displayed when inspecting a trace node",
+        "Q002_TRACE_DETAILS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "full execution details",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "latency breakdown and cost analysis for all runs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "list of all tools available in the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "historical performance trends across previous runs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the trace node displays the full execution details—input, output, and metadata—for that specific step in the trace tree, as shown in the dashboard table with fields like Run Type, Status, Latency, Tokens, and Cost.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a06f83d-61dd-4469-9158-650f66ea426c",
+    "question_key": "Q002_TRACE_DETAILS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "True or False: When you select a node in the LangSmith trace tree, you can see the latency and token usage for that specific step.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability",
+        "Trace Dashboard",
+        "Apply",
+        "Understand what performance metrics are visible in trace nodes",
+        "Q002_TRACE_DETAILS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the trace node displays metadata including Latency and Tokens for that individual step, as shown in the dashboard table in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d93babee-ef8a-4fe8-b1e6-270196c52c91",
+    "question_key": "Q002_TRACE_DETAILS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "True or False: Selecting a node in the trace tree shows only the final output of the entire agent run, not the details of individual steps.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability",
+        "Trace Dashboard",
+        "Apply",
+        "Understand the granularity of information available in trace nodes",
+        "Q002_TRACE_DETAILS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because selecting a node displays the full input, output, and metadata for that specific step, not just the final output of the entire run. Each node in the trace tree provides detailed information about its individual execution.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c8ac6da8-54e8-4560-8550-877865f9eea2",
+    "question_key": "Q002_TRACE_DETAILS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The LangSmith trace tree allows you to view the latency and token count for individual steps. Statement II: Selecting a node in the trace tree shows the source code of the tool executed at that step.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Viewing Traces in the Dashboard",
+        "UNDERSTAND",
+        "viewing_traces_in_dashboard",
+        "Q002_TRACE_DETAILS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I is true—trace nodes display latency and token metadata—but Statement II is false; the trace shows input, output, and metadata, not source code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78720d64-266a-4e73-8706-fee30351849a",
+    "question_key": "Q002_TRACE_DETAILS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following information can be retrieved by selecting a node in the LangSmith trace tree? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Viewing Traces in the Dashboard",
+        "UNDERSTAND",
+        "viewing_traces_in_dashboard",
+        "Q002_TRACE_DETAILS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The input and output for that specific step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The execution latency and token usage for that step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The run status and associated cost for that step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The complete list of all other runs in the project",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because selecting a node displays the full input, output, and metadata including run type, status, latency, tokens, and cost. OPTION_4 is incorrect; the trace shows details for that step only, not all project runs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ce8c722-947d-4128-9ee0-6db2d8e58962",
+    "question_key": "Q002_TRACE_DETAILS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When you select a node in the LangSmith trace tree, the dashboard displays which of the following?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Viewing Traces in the Dashboard",
+        "UNDERSTAND",
+        "viewing_traces_in_dashboard",
+        "Q002_TRACE_DETAILS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The input data provided to that step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The output generated by that step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Metadata such as latency, tokens, and cost for that step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because selecting a node displays all of these: the full input, output, and complete metadata including run type, status, latency, tokens, and cost for that individual step.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8c24f01f-f80d-4589-8e7d-e47f8ee3330a",
+    "question_key": "Q002_TRACE_DETAILS_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each trace node field with its corresponding description.\n| Trace Field | Description |\n|---|---|\n| A) Run Type | 1) The duration in seconds for that step to complete |\n| B) Latency | 2) The type of execution framework used (e.g., LangGraph) |\n| C) Tokens | 3) The number of tokens consumed in that step |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability",
+        "Trace Dashboard",
+        "Understand",
+        "Understand the meaning of key fields in trace node metadata",
+        "Q002_TRACE_DETAILS_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Run Type indicates the execution framework (2), Latency is the duration in seconds (1), and Tokens is the number of tokens consumed (3), as shown in the trace dashboard table in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d4306b5-cf68-46cc-a3f0-dc8457d2c376",
+    "question_key": "Q003_MONITORING_PURPOSE_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The \\_\\_\\_\\_\\_\\_\\_ tracks volume of activity over time, showing which tools consume the most resources and how agent performance changes across multiple executions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "The Monitoring Dashboard",
+        "UNDERSTAND",
+        "understanding_monitoring_dashboard",
+        "Q003_MONITORING_PURPOSE_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "monitoring dashboard",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "tracing system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangSmith API",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "agent logs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly states that \"the monitoring dashboard\" is what tracks volume of activity over time, including traces, LLM calls, tokens, latency, and tool usage across multiple runs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4e225143-1c9c-4af3-82eb-8d8257fbec09",
+    "question_key": "Q003_MONITORING_PURPOSE_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The monitoring dashboard provides visibility into agent health across all runs, similar to how a phone's battery usage screen shows which apps drain the most power.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "The Monitoring Dashboard",
+        "UNDERSTAND",
+        "understanding_monitoring_dashboard",
+        "Q003_MONITORING_PURPOSE_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material uses this exact analogy to explain the monitoring dashboard's purpose—showing which tools take the most time and which runs cost the most tokens.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7ddf17bd-9033-4736-b513-103c128d16b9",
+    "question_key": "Q003_MONITORING_PURPOSE_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A single trace provides the same information as the monitoring dashboard for assessing whether an agent is healthy across all its runs over time.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "The Monitoring Dashboard",
+        "UNDERSTAND",
+        "understanding_monitoring_dashboard",
+        "Q003_MONITORING_PURPOSE_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the material distinguishes that a single trace shows what happened in one run, while the monitoring dashboard is needed to know if the agent is healthy across all runs over time.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4f5716ea-e348-4b61-8e2c-d50e9c3065d5",
+    "question_key": "Q003_MONITORING_PURPOSE_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The monitoring dashboard tracks latency and token usage across multiple runs to assess overall agent performance. Statement II: A single trace view is sufficient to determine if an agent is healthy across all runs over time.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "The Monitoring Dashboard",
+        "UNDERSTAND",
+        "understanding_monitoring_dashboard",
+        "Q003_MONITORING_PURPOSE_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately reflects that the monitoring dashboard tracks latency and tool usage across all runs, while Statement II is false—the material explicitly states that a single trace tells us what happened in one run, but the dashboard is needed to assess health across all runs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b360949a-83cf-45a1-91b7-dd4e7b5f21b9",
+    "question_key": "Q003_MONITORING_PURPOSE_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are tracked by the monitoring dashboard to assess agent health? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "The Monitoring Dashboard",
+        "UNDERSTAND",
+        "understanding_monitoring_dashboard",
+        "Q003_MONITORING_PURPOSE_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Latency of each step over time",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Volume of traces, LLM calls, and tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Which tools are called most frequently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The exact Python code used to build the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because the material explicitly lists these as metrics tracked by the monitoring dashboard. OPTION_4 is incorrect because the dashboard does not display or track the source code used to build the agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "280e1eaf-dcd4-4276-a062-3a1039676acc",
+    "question_key": "Q003_MONITORING_PURPOSE_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are reasons to use the monitoring dashboard rather than relying only on individual traces?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "The Monitoring Dashboard",
+        "UNDERSTAND",
+        "understanding_monitoring_dashboard",
+        "Q003_MONITORING_PURPOSE_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It shows patterns in tool usage and latency across many runs, not just one execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It tracks volume of activity (traces, LLM calls, tokens) over time to assess overall health",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reveals which tools consume the most resources and how performance changes across runs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three statements accurately describe reasons to use the monitoring dashboard, as stated in the material's explanation of how the dashboard provides visibility into agent health across all runs over time.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ded8e5e3-48d2-4bb6-a7ef-c73e55d2bef0",
+    "question_key": "Q003_MONITORING_PURPOSE_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LangSmith view or feature with its primary purpose.\n**List I**\nA. Single trace view\nB. Monitoring dashboard\nC. Playground\n**List II**\n1. Test new instructions without modifying production code\n2. Examine input, output, and metadata for one execution\n3. Track performance metrics across all runs over time",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "The Monitoring Dashboard",
+        "UNDERSTAND",
+        "understanding_monitoring_dashboard",
+        "Q003_MONITORING_PURPOSE_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material describes the single trace view as showing full input, output, and metadata for one step (2), the monitoring dashboard as tracking performance across all runs over time (3), and the Playground as allowing you to test new instructions before making real changes (1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "be22d445-39a8-4c8a-b464-cec0e7e10f87",
+    "question_key": "Q004_TRACE_DEBUGGING_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The trace view in LangSmith displays errors directly, such as `ServerError (503 UNAVAILABLE)`, showing which tool call caused the failure and where in the execution chain it broke.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "debugging_with_trace_view",
+        "Q004_TRACE_DEBUGGING_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that the trace view shows errors directly with examples like `ServerError (503 UNAVAILABLE)`, pinpointing which tool call caused the failure and where in the chain it broke.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "07837aaa-6296-4921-a69d-1da8b32bc1df",
+    "question_key": "Q004_TRACE_DEBUGGING_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The trace view in LangSmith automatically fixes errors by rolling back to the previous successful step without requiring any manual intervention.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "debugging_with_trace_view",
+        "Q004_TRACE_DEBUGGING_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the trace view displays errors and shows where they occurred, but it does not automatically fix them or roll back steps; it is a debugging and visibility tool, not an automatic error recovery mechanism.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0a5a8c05-3883-4c74-bdfb-f8210254eb1b",
+    "question_key": "Q004_TRACE_DEBUGGING_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The trace view shows which tool call failed and where in the execution chain the error occurred. Statement II: The trace view prevents errors from happening by validating all inputs before execution.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "debugging_with_trace_view",
+        "Q004_TRACE_DEBUGGING_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately describes the trace view's debugging capability—it shows errors directly and pinpoints which tool call failed. Statement II is false because the trace view is a debugging tool for observability, not a preventive validation mechanism.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2c41482e-fb2c-4181-853d-369c73ea8a2e",
+    "question_key": "Q004_TRACE_DEBUGGING_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are ways that LangSmith's trace view helps with debugging agent failures? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "debugging_with_trace_view",
+        "Q004_TRACE_DEBUGGING_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It displays errors directly, such as `ServerError (503 UNAVAILABLE)`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It shows which tool call caused the failure",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It identifies where in the execution chain the error occurred",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically corrects the error without user intervention",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because the trace view provides direct error visibility, shows which tool call failed, and pinpoints where in the chain the error broke. OPTION_4 is incorrect because the trace view is a debugging tool for visibility, not an automatic error correction mechanism.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e74626f7-b40a-4839-a902-33c46a100aa6",
+    "question_key": "Q004_TRACE_DEBUGGING_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following describes how LangSmith's trace view helps with debugging?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability",
+        "Debugging with Traces",
+        "Understand",
+        "Understand how trace views enable effective debugging of agent failures",
+        "Q004_TRACE_DEBUGGING_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It displays specific error codes and messages directly in the trace",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It identifies which tool call caused the failure in the execution chain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It pinpoints the exact step where the error occurred in the agent run",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three statements accurately describe distinct debugging capabilities of the trace view: displaying error codes (e.g., ServerError 503), showing which tool failed, and revealing the exact point in the execution chain where the error broke.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9296310b-7fbe-48c7-96ac-2c3cd4375c39",
+    "question_key": "Q004_TRACE_DEBUGGING_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a capability of LangSmith's trace view?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability",
+        "Debugging with Traces",
+        "Understand",
+        "Understand what trace views can and cannot do for debugging",
+        "Q004_TRACE_DEBUGGING_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Showing the exact error code and which tool call failed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Automatically fixing errors without requiring code changes",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Revealing the exact point in the execution chain where an error occurred",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the trace view is a diagnostic tool—it shows what went wrong and where, but it does not automatically fix errors. Developers must use the trace information to understand the failure and then modify their code or configuration to resolve it.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d2b9d9ea-1e7d-4f24-91c0-ff414356b593",
+    "question_key": "Q004_TRACE_DEBUGGING_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each debugging scenario from List I with the corresponding capability from List II that LangSmith's trace view provides.\n**List I**\nA. An agent run fails with a `ServerError (503 UNAVAILABLE)`\nB. You need to know which step in the execution chain caused the failure\nC. You want to understand what input was sent to a failed tool call\n**List II**\n1. Shows the exact point in the chain where the error occurred\n2. Displays the error directly in the trace view\n3. Reveals the full input data for that tool call",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "debugging_with_trace_view",
+        "Q004_TRACE_DEBUGGING_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the trace view displays errors directly (A-2), shows which tool call failed and where in the chain it broke (B-1), and reveals the full input and output metadata for each step (C-3), providing complete debugging visibility.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c3376340-a0d1-40eb-87b2-2c3f79be31a3",
+    "question_key": "Q005_PLAYGROUND_WORKFLOW_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why would you use the LangSmith Prompt Playground before updating your agent's code?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "using_prompt_playground",
+        "Q005_PLAYGROUND_WORKFLOW_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To test new instructions with sample data and verify the response before making real changes",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To permanently replace the system prompt without needing to modify the codebase",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To run a complete trace of every possible prompt variation automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To debug errors that occurred during the previous agent execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the Prompt Playground allows you to test new instructions and see how the model responds before committing any changes to the actual code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7f3df5f3-8438-4385-aed2-35b17ceb762d",
+    "question_key": "Q005_PLAYGROUND_WORKFLOW_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The \\_\\_\\_\\_\\_\\_\\_ lets you test a different instruction to see if it fixes a problem without updating the actual code yet.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "using_prompt_playground",
+        "Q005_PLAYGROUND_WORKFLOW_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Prompt Playground",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Monitoring Dashboard",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Trace View",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Debugging Console",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the Prompt Playground is the LangSmith feature that allows you to test new instructions with sample data before making any real changes to the actual code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "84a1ab68-0978-4c6f-be19-c44da9d5990a",
+    "question_key": "Q005_PLAYGROUND_WORKFLOW_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "You can use the LangSmith Prompt Playground to try a new instruction with sample data before updating your actual agent code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "using_prompt_playground",
+        "Q005_PLAYGROUND_WORKFLOW_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly states that the Playground allows you to test new instructions with sample data and hit Run to see how it responds before making any real changes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "447391b4-6763-4782-a8f5-3db7d3526e12",
+    "question_key": "Q005_PLAYGROUND_WORKFLOW_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The Prompt Playground is designed to permanently replace the agent's system prompt without touching the codebase.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "using_prompt_playground",
+        "Q005_PLAYGROUND_WORKFLOW_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the Playground is used to test instructions first before deciding whether to update the actual code, not to permanently replace the prompt without code changes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0bba962e-a1b6-4d19-ada3-3445f851efcc",
+    "question_key": "Q005_PLAYGROUND_WORKFLOW_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The Prompt Playground allows you to select a model and write new instructions before running them. Statement II: Changes made in the Playground are automatically applied to the agent's actual code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability and Tracing",
+        "Debugging and Prompt Playground",
+        "UNDERSTAND",
+        "using_prompt_playground",
+        "Q005_PLAYGROUND_WORKFLOW_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately describes the Playground workflow (choosing a model and writing new instructions), while Statement II is false—the Playground is for testing before making real changes, not for automatic application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1ddf9bdc-d4ff-4a45-9ffa-69582cbe2157",
+    "question_key": "Q005_PLAYGROUND_WORKFLOW_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are steps in the Prompt Playground workflow?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability",
+        "Prompt Playground",
+        "Understand",
+        "Understand the process of testing prompts before updating code",
+        "Q005_PLAYGROUND_WORKFLOW_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Open the Playground and select your model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Write new instructions and provide sample data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hit Run to test the response before making real changes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three options describe distinct, sequential steps in the Prompt Playground workflow: opening and configuring the environment, writing and testing new instructions, and running to verify before committing changes to the actual code.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b2f96949-c9cb-44ee-90b5-80e6d74018b4",
+    "question_key": "Q005_PLAYGROUND_WORKFLOW_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each Prompt Playground action with its purpose.\n| Action | Purpose |\n|---|---|\n| A) Open the Playground | 1) Provide sample data and new prompts to test |\n| B) Write new instructions | 2) Access the model selection and environment setup |\n| C) Hit Run | 3) Execute the test and verify the response before code changes |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LangSmith Observability",
+        "Prompt Playground",
+        "Understand",
+        "Understand the sequence and purpose of each Playground action",
+        "Q005_PLAYGROUND_WORKFLOW_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because opening the Playground (A) involves selecting your model and environment (2), writing new instructions (B) means providing sample data and new prompts (1), and hitting Run (C) executes the test to verify the response before making real changes (3).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

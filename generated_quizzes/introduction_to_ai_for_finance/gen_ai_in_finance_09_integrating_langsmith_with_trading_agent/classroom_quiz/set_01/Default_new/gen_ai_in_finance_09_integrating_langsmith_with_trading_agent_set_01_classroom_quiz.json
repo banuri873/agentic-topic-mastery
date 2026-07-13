@@ -1,0 +1,1202 @@
+[
+  {
+    "question_id": "bc1ad142-ab81-45db-853c-d707ce911b31",
+    "question_key": "Q002_tracing_agent_decisions",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following can be traced and recorded by LangSmith when the trading agent runs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Tracing Every Step with LangSmith",
+        "UNDERSTAND",
+        "tracing_agent_decisions_with_langsmith",
+        "Q002_tracing_agent_decisions"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only the final BUY or HOLD decision made by the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Every tool call, the input and output of each tool, the time taken for each step, and the final decision and reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The historical price data and market trends used to train the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The computational resources and hardware configuration of the server running the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The reading material states that after integrating LangSmith, every time the agent is asked a question, LangSmith will record every tool call (price, RSI, SMA, news), the input and output of each tool, the time taken for each step, and the final decision and reasoning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "04bd4a53-951f-4250-843f-73ac98b40fb5",
+    "question_key": "Q003_observability_advantages",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which advantage of observability directly addresses the problem of errors that do not crash the system but return incorrect data?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Advantages of Observability",
+        "UNDERSTAND",
+        "advantages_of_observability",
+        "Q003_observability_advantages"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Track cost and performance over time across all runs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Understand why a decision was made by seeing what data the agent had at each step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Catch silent failures — errors that don't crash the agent but return bad data",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Fix issues faster by identifying root cause in under a minute",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The reading material lists \"Catch silent failures — errors that don't crash the agent but return bad data\" as a distinct advantage of observability, and the comparison table reinforces this by showing that without observability, bad data is returned and the agent doesn't crash, whereas with observability the hidden error is detected and flagged.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3df74c03-2b17-49a0-adef-909c34d268ed",
+    "question_key": "Q004_integrating_langsmith",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of setting the `LANGSMITH_PROJECT` environment variable when integrating LangSmith with the trading agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "UNDERSTAND",
+        "integrating_langsmith_with_agent",
+        "Q004_integrating_langsmith"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To authenticate the user's identity with the LangSmith API",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To specify the project where traces will be stored",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To enable tracing functionality in the LangSmith client library",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To configure the Google Colab environment for API access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The reading material defines `LANGSMITH_PROJECT` as \"The project where traces will be stored,\" distinguishing it from `LANGSMITH_TRACING` (which enables tracing) and `LANGSMITH_API_KEY` (which provides authentication).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b679f094-ee8b-4a9e-a870-f6cc8e42f127",
+    "question_key": "Q006_installing_required_packages",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When you run `!pip install -U langchain-google-genai langsmith` to set up LangSmith tracing, what is the primary role of each package in making the trading agent work?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Setting Up LangSmith",
+        "UNDERSTAND",
+        "understand_langsmith_package_roles",
+        "Q006_installing_required_packages"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`langchain-google-genai` connects the agent to Google's LLM for reasoning; `langsmith` records every tool call and decision for visibility",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`langchain-google-genai` records every tool call and decision for visibility; `langsmith` connects the agent to Google's LLM for reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`langchain-google-genai` stores the trading data in a database; `langsmith` manages authentication with the Google Colab environment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`langchain-google-genai` enables price and RSI calculations; `langsmith` provides the framework for building the agent itself",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The set content shows that the trading agent needs both an LLM (provided by `langchain-google-genai`) to make decisions and observability tools (provided by `langsmith`) to trace every step—tool calls, inputs, outputs, and reasoning. Without `langchain-google-genai`, there is no LLM to power the agent. Without `langsmith`, there is no visibility into what the agent is doing, which is the core lesson from the Knight Capital example.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8bc513e1-6e46-40de-a990-71a9f0f0f206",
+    "question_key": "Q007_enabling_tracing_configuration",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In LangSmith configuration, which environment variable controls whether tracing is active, and what does setting it accomplish?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Setting Up LangSmith",
+        "UNDERSTAND",
+        "identify_tracing_activation_mechanism",
+        "Q007_enabling_tracing_configuration"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`LANGSMITH_API_KEY` activates tracing and authenticates the connection to LangSmith",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`LANGSMITH_PROJECT` activates tracing and determines where recorded traces are stored",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`LANGSMITH_TRACING` activates tracing and begins recording every tool call, input, output, and decision step",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`LANGSMITH_ENABLED` activates tracing and filters which agent actions are logged",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The reading material explicitly states that `LANGSMITH_TRACING` should be set to `\"true\"` to enable tracing. Once enabled, LangSmith records every tool call, input and output of each tool, time taken for each step, and the final decision—providing the observability needed to see inside the agent's execution.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "26651565-7ac0-4c72-83a4-c37408c5ae88",
+    "question_key": "Q002_tracing_agent_decisions_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_\\_ provides visibility into agent execution by recording tool calls, their inputs and outputs, execution time, and the final decision with reasoning.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Tracing Every Step with LangSmith",
+        "UNDERSTAND",
+        "tracing_agent_decisions_with_langsmith",
+        "Q002_tracing_agent_decisions_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangSmith",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Google Colab",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Python logging",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly states that \"LangSmith gives us the visibility\" and describes how LangSmith records every tool call, input, output, execution time, and final decision with reasoning. This tests whether students understand that LangSmith is the specific observability tool being integrated with the trading agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fd549351-b28a-4dcd-a633-b36d32ae8379",
+    "question_key": "Q002_tracing_agent_decisions_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangSmith enables traders to see exactly which step failed in an agent's execution by providing detailed traces of tool calls and their outputs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Tracing Every Step with LangSmith",
+        "UNDERSTAND",
+        "tracing_agent_decisions_with_langsmith",
+        "Q002_tracing_agent_decisions_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material lists \"See exactly which step failed — no more guessing when an answer is wrong\" as an advantage of observability, and LangSmith provides this by recording every tool call and its output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "16b358e9-6a37-4188-993d-6d5fb66b0485",
+    "question_key": "Q002_tracing_agent_decisions_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangSmith only records the final BUY or HOLD decision made by the trading agent, not the intermediate tool calls or reasoning steps.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Tracing Every Step with LangSmith",
+        "UNDERSTAND",
+        "tracing_agent_decisions_with_langsmith",
+        "Q002_tracing_agent_decisions_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The reading material explicitly states that LangSmith records every tool call (price, RSI, SMA, news), the input and output of each tool, the time taken for each step, and the final decision and reasoning — not just the final decision.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "68339d40-2f8c-4e94-add9-da6cc563aea2",
+    "question_key": "Q002_tracing_agent_decisions_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LangSmith enables traders to see which stocks the algorithm is buying or selling and in what sequence. Statement II: LangSmith allows traders to understand why the algorithm continued making bad trades by revealing the decision logic at each step.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Observability and Tracing",
+        "UNDERSTAND",
+        "Understand how LangSmith provides visibility into agent decision-making and prevents silent failures",
+        "Q002_tracing_agent_decisions_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct and independent. Statement I describes visibility into tool outputs (which stocks, sequence), while Statement II describes visibility into decision reasoning—two distinct observability capabilities supported by the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ab3a1f35-e33e-4104-ab4f-24b5728dc6aa",
+    "question_key": "Q002_tracing_agent_decisions_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are recorded by LangSmith when the trading agent executes? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Tracing Every Step with LangSmith",
+        "UNDERSTAND",
+        "tracing_agent_decisions_with_langsmith",
+        "Q002_tracing_agent_decisions_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Every tool call the agent makes, such as price, RSI, SMA, and news",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The input and output data for each tool call",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The execution time required for each step in the agent's process",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The server's physical hardware configuration and CPU specifications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. The reading material explicitly states that LangSmith records every tool call (price, RSI, SMA, news), the input and output of each tool, and the time taken for each step. OPTION_4 is incorrect as the material does not mention recording hardware specifications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d0bcf653-ab84-4ff7-9bc2-22ac19883f5c",
+    "question_key": "Q002_tracing_agent_decisions_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following capabilities does LangSmith provide for observing trading agent execution?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Tracing Every Step with LangSmith",
+        "UNDERSTAND",
+        "tracing_agent_decisions_with_langsmith",
+        "Q002_tracing_agent_decisions_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Recording every tool call and its input and output data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tracking the time taken for each step in the agent's execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Capturing the final decision and reasoning behind agent actions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three capabilities listed in OPTION_1, OPTION_2, and OPTION_3 are explicitly mentioned in the reading material as part of what LangSmith records when the trading agent runs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "add7bdbc-9149-4033-8e46-d1987486d5fe",
+    "question_key": "Q002_tracing_agent_decisions_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following does LangSmith record about the trading agent's execution?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Tracing Every Step with LangSmith",
+        "UNDERSTAND",
+        "tracing_agent_decisions_with_langsmith",
+        "Q002_tracing_agent_decisions_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The source code of the agent's machine learning model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The personal credentials and login information of the trader",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The physical location and IP address of the trading server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the listed options are mentioned in the reading material. LangSmith records tool calls, their inputs and outputs, execution time, and final decisions — not source code, credentials, or server location information.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ad1fccc9-0a41-4987-a47f-f078996daef7",
+    "question_key": "Q002_tracing_agent_decisions_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each observability benefit to its description.\n| Benefit | Description |\n|---------|-------------|\n| A) See exactly which step failed | 1) Identify and flag errors that silently return bad data without crashing |\n| B) Understand why a decision was made | 2) View the specific data and logic the agent used at each step |\n| C) Catch silent failures | 3) Pinpoint the exact location of a problem without guessing |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Observability Advantages",
+        "UNDERSTAND",
+        "Identify how observability addresses specific failure modes in AI systems",
+        "Q002_tracing_agent_decisions_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 correctly pairs each benefit with its distinct description. A matches 3 (pinpoint exact failure location), B matches 2 (view data and logic), and C matches 1 (identify silent errors). Each pairing represents a separate observability capability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f12a96d-9d7f-493c-86a9-b3b7c9ba2f63",
+    "question_key": "Q003_observability_advantages_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "One key advantage of observability is the ability to \\_\\_\\_\\_\\_\\_\\_ silent failures—errors that do not crash the agent but still return incorrect data to users.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Observability Advantages",
+        "UNDERSTAND",
+        "Recognize how observability detects failures that do not produce visible system errors",
+        "Q003_observability_advantages_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "detect and flag",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "eliminate and resolve",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "log and ignore",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "understand and document",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material states that observability allows systems to \"Catch silent failures — errors that don't crash the agent but return bad data,\" and the comparison table shows that with observability, hidden errors are \"detected and flagged.\" OPTION_2 suggests complete elimination, which overstates observability's capability—observability reveals failures but does not necessarily prevent them. OPTION_3 contradicts the purpose of observability by suggesting errors are ignored. OPTION_4 describes documentation but misses the active detection and flagging that defines observability's value.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "da2b2e73-86ac-4463-a80c-d67c527cd50e",
+    "question_key": "Q003_observability_advantages_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Without observability, bad data can be returned by an AI agent without triggering a system crash, making the error difficult to detect.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Advantages of Observability",
+        "UNDERSTAND",
+        "advantages_of_observability",
+        "Q003_observability_advantages_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material's comparison table explicitly states that without observability, \"Bad data returned, agent didn't crash,\" highlighting that silent failures occur when systems lack visibility into their operations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "57f813e6-4100-466c-ac1b-1c2cbd1f6a0c",
+    "question_key": "Q003_observability_advantages_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Observability is only necessary for detecting system crashes and does not help identify errors in systems that continue running normally.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Advantages of Observability",
+        "UNDERSTAND",
+        "advantages_of_observability",
+        "Q003_observability_advantages_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The reading material demonstrates that observability is specifically designed to catch silent failures — errors that do not crash the system but return bad data. This directly contradicts the statement that observability only helps with crashes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4916439f-d109-41f5-b4ed-6ba6ac50816f",
+    "question_key": "Q003_observability_advantages_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Silent failures are errors that cause the system to crash immediately and are easy to detect. Statement II: Observability helps identify errors that return bad data without crashing the agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Advantages of Observability",
+        "UNDERSTAND",
+        "advantages_of_observability",
+        "Q003_observability_advantages_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Statement I is false because the reading material defines silent failures as errors that do not crash the agent but return bad data. Statement II is correct because the material explicitly lists \"Catch silent failures — errors that don't crash the agent but return bad data\" as an advantage of observability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b016bcd2-cf95-4c87-abb2-a59907f98d27",
+    "question_key": "Q003_observability_advantages_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are benefits of using observability in AI systems?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Advantages of Observability",
+        "UNDERSTAND",
+        "advantages_of_observability",
+        "Q003_observability_advantages_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Detecting errors that return bad data without crashing the system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Identifying root cause of failures in under one minute",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Understanding the reasoning behind each agent decision",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three preceding options are explicitly listed as advantages of observability in the reading material: catching silent failures, fixing issues faster by finding root cause quickly, and understanding why decisions were made.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "25585a56-1adf-45bb-a46d-22354633bb7b",
+    "question_key": "Q003_observability_advantages_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each problem that occurs without observability to the observability advantage that addresses it.\n| Problem Without Observability | Observability Advantage |\n|------|------|\n| A) Wrong answer with no visibility into cause | 1) Identify and flag errors that silently return bad data |\n| B) Silent error returning bad data undetected | 2) Pinpoint the exact step where failure occurred |\n| C) Root cause investigation takes hours | 3) Complete analysis in under one minute |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "Observability Advantages",
+        "UNDERSTAND",
+        "Connect specific failure modes to the observability capabilities that resolve them",
+        "Q003_observability_advantages_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 correctly pairs each problem with its corresponding advantage. A (unknown cause) matches 2 (pinpoint exact step), B (silent error) matches 1 (identify and flag), and C (hours of investigation) matches 3 (complete in one minute). These pairings align directly with the advantages described in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a4f79650-42b9-482a-9637-7e4ba834fe2f",
+    "question_key": "Q004_integrating_langsmith_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The \\_\\_\\_\\_\\_\\_\\_ environment variable determines where LangSmith will store and organize the traces collected from the trading agent's execution.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "LangSmith Setup and Configuration",
+        "UNDERSTAND",
+        "Identify the role of environment variables in organizing LangSmith trace storage",
+        "Q004_integrating_langsmith_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LANGSMITH_PROJECT",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LANGSMITH_TRACING",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LANGSMITH_API_KEY",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LANGSMITH_STORAGE",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material defines LANGSMITH_PROJECT as \"The project where traces will be stored,\" making it responsible for organizing and storing collected traces.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "47b517aa-36f7-41ab-9cea-f0d5ddbef569",
+    "question_key": "Q004_integrating_langsmith_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Setting LANGSMITH_TRACING to \"true\" and LANGSMITH_PROJECT to \"trading-agent\" together enable the system to both activate observability and organize traces into a named project.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "LangSmith Setup and Configuration",
+        "UNDERSTAND",
+        "Understand how multiple environment variables work together to enable and organize observability",
+        "Q004_integrating_langsmith_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material shows that LANGSMITH_TRACING set to \"true\" enables tracing (activating observability), while LANGSMITH_PROJECT specifies where traces are stored. Together, these variables activate and organize the observability system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d5c536b8-9836-470a-9bb0-7cd0b70a2dd0",
+    "question_key": "Q004_integrating_langsmith_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The LANGSMITH_API_KEY environment variable is responsible for enabling tracing functionality in the LangSmith client library.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "LangSmith Setup and Configuration",
+        "UNDERSTAND",
+        "Distinguish between the roles of different environment variables in LangSmith setup",
+        "Q004_integrating_langsmith_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The reading material shows that LANGSMITH_TRACING (set to \"true\") enables tracing functionality, while LANGSMITH_API_KEY is used for authentication. These are distinct roles.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "afe8fdea-8821-494c-b3a5-0e489996778f",
+    "question_key": "Q004_integrating_langsmith_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LANGSMITH_TRACING must be set to \"true\" to activate the recording of tool calls and decisions. Statement II: LANGSMITH_API_KEY must be set to authenticate with the LangSmith service before any traces can be recorded.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "LangSmith Setup and Configuration",
+        "UNDERSTAND",
+        "Understand the distinct roles of tracing activation and authentication in LangSmith setup",
+        "Q004_integrating_langsmith_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct and independent. Statement I describes activation of tracing (recording capability), while Statement II describes authentication (service access). Both are necessary for observability to function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f904ddf1-fea6-46de-9391-2062bc863a1a",
+    "question_key": "Q004_integrating_langsmith_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are required steps to set up LangSmith tracing for the trading agent? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "LangSmith Setup and Configuration",
+        "UNDERSTAND",
+        "Identify all necessary components of LangSmith setup",
+        "Q004_integrating_langsmith_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Generate an API key from smith.langchain.com and store it as a Colab secret",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Set LANGSMITH_TRACING to \"true\" to activate observability recording",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Install langsmith and langchain-google-genai packages via pip",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Create a database connection string to store traces locally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct. The reading material describes all three as required setup steps. OPTION_4 is incorrect because the material does not mention creating a local database connection—traces are stored in the LangSmith cloud service.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9261443-3776-4314-8650-ea9b8deadebd",
+    "question_key": "Q004_integrating_langsmith_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are purposes of LangSmith environment variables in the trading agent setup?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "UNDERSTAND",
+        "integrating_langsmith_with_agent",
+        "Q004_integrating_langsmith_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LANGSMITH_API_KEY provides authentication credentials for the LangSmith service",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LANGSMITH_TRACING enables the recording of tool calls and agent decisions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LANGSMITH_PROJECT designates where traces will be stored and organized",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three preceding options accurately describe purposes of LangSmith environment variables as stated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c826bc6b-07b9-477f-837e-354551095724",
+    "question_key": "Q004_integrating_langsmith_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LangSmith environment variable to its function.\n| Environment Variable | Function |\n|---|---|\n| A) LANGSMITH_API_KEY | 1) Specifies the project where traces will be stored |\n| B) LANGSMITH_TRACING | 2) Enables the recording of tool calls and decisions |\n| C) LANGSMITH_PROJECT | 3) Authenticates the user with the LangSmith service |",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrating LangSmith with the Trading Agent",
+        "LangSmith Setup and Configuration",
+        "UNDERSTAND",
+        "Understand the distinct roles of each LangSmith environment variable",
+        "Q004_integrating_langsmith_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. LANGSMITH_API_KEY (A) provides authentication (3), LANGSMITH_TRACING (B) enables tracing (2), and LANGSMITH_PROJECT (C) specifies where traces are stored (1), as stated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

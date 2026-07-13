@@ -1,0 +1,223 @@
+[
+  {
+    "question_id": "f58de509-6c40-466d-9911-8d1108444c72",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which advantage does using LLMs for real-time information provide?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "searching_with_llms_for_real_time_information",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They can predict future trends with high accuracy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They provide source-backed responses with inline citations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They replace the need for manual research entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They only offer information from specific domains",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs like ChatGPT and Perplexity provide source-backed responses with inline citations, allowing users to verify the information.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "15873120-f40b-4ea2-90ac-d5b416bd11ed",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "Deep research involves gathering data, analyzing it, and \\_\\_\\_\\_\\_\\_\\_ the findings to provide a comprehensive understanding of complex topics.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "REMEMBER",
+        "conducting_deep_research_with_ai_tools",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "summarizing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "predicting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "visualizing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "automating",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Deep research concludes by summarizing the findings to present a complete picture of the topic.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9664b716-cc32-43e1-a544-883366f89630",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Modern LLMs can convert speech into text for processing and respond with human-like voices.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Voice Input and Output",
+        "UNDERSTAND",
+        "using_voice_input_and_output_in_llms",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Modern LLMs can process voice input by converting it into text and provide responses in human-like voices, making interactions more intuitive.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e332c912-2e6e-48c7-a406-09ee26aad6d2",
+    "question_key": "q04_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Screen sharing in ChatGPT is available on both mobile apps and desktop browsers for free users.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Screen Sharing Capability",
+        "REMEMBER",
+        "leveraging_screen_sharing_for_ai_assistance",
+        "q04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Screen sharing in ChatGPT is exclusively available on iOS and Android mobile apps for paid subscribers, not on desktop browsers or for free users.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "54617835-2cb2-474a-bfe8-39b9e6bcb678",
+    "question_key": "q05_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes `reasoning models` and `flash models`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "understanding_ai_models",
+        "reasoning_vs_flash_models",
+        "UNDERSTAND",
+        "compare_ai_model_types",
+        "q05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reasoning models handle logical tasks step-by-step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Flash models are optimized for speed and efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Both reasoning and flash models focus on deep analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither reasoning nor flash models prioritize efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Flash models are optimized for speed and efficiency, while reasoning models focus on step-by-step logical tasks. Option 2 accurately describes flash models.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

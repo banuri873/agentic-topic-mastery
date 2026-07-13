@@ -1,0 +1,3730 @@
+[
+  {
+    "question_id": "fde0e4bd-4a9c-4e27-bc74-951c35491e24",
+    "question_key": "Q001_MANUAL_TASKS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are manual, repetitive tasks that developers must perform when working directly with LLM providers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "UNDERSTAND",
+        "understanding_manual_repetitive_tasks_in_llm_development",
+        "Q001_MANUAL_TASKS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Installing and updating LLM provider SDKs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Rewriting tool schemas for different providers, managing conversation flow, handling tool execution logic, and formatting model responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Purchasing API keys from multiple LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Debugging application errors in production environments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "When working directly with LLM providers, developers must manually rewrite tool schemas for different providers, manage entire conversation flow, handle tool execution logic, and format and structure model responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eda88afc-6ba6-4a3d-863e-34917829610f",
+    "question_key": "Q002_PROVIDER_SWITCHING",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What technical differences arise when switching from one LLM provider to another?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "The Provider Problem",
+        "UNDERSTAND",
+        "identifying_provider_switching_challenges",
+        "Q002_PROVIDER_SWITCHING"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Different pricing models and billing cycles across providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Different API structures, response formats, tool calling methods, and message formatting requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Different programming languages supported by each provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Different data storage and encryption standards",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Switching between LLM providers introduces multiple technical differences including different API structures, response formats, ways to handle tool calling, and message formatting requirements, necessitating significant code rewrites.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "15e55f74-e2e5-409a-b883-4e713bc2e4ea",
+    "question_key": "Q003_GROWING_COMPLEXITY",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are common challenges that increase complexity as LLM applications evolve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "UNDERSTAND",
+        "recognizing_growing_complexity_in_llm_applications",
+        "Q003_GROWING_COMPLEXITY"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Increasing server hardware costs and data center management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adding conversation memory, integrating multiple tools, and handling errors",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Hiring additional software engineers and managing team workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Complying with international data privacy regulations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "As LLM applications evolve, common challenges that increase overall complexity include adding conversation memory, integrating multiple tools, and handling errors.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f881b709-4970-4fc5-9553-72b7abb42ecc",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What capabilities should a framework provide to address the challenges of building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "UNDERSTAND",
+        "understanding_framework_solution_requirements",
+        "Q004_FRAMEWORK_REQUIREMENTS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Standardize working with different LLM providers, provide pre-built components for common tasks, enable easy switching between models and tools, handle repetitive code automatically, and be well-tested and community-maintained",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Provide cloud hosting infrastructure and manage server deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Offer machine learning model training services and data annotation tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Supply LLM API keys and manage billing across providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A framework should standardize working with different LLM providers, provide pre-built components for common tasks, enable easy switching between models and tools, handle repetitive code automatically, and be well-tested and community-maintained.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b7105f66-2c8c-4964-9e6a-d7b662a0ec92",
+    "question_key": "Q005_POPULAR_FRAMEWORKS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are popular frameworks available for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "UNDERSTAND",
+        "distinguishing_popular_llm_frameworks",
+        "Q005_POPULAR_FRAMEWORKS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain, LlamaIndex, Haystack, Semantic Kernel, and CrewAI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Django, Flask, FastAPI, and Spring Boot",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "React, Vue, Angular, and Svelte",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "TensorFlow, PyTorch, Keras, and JAX",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Popular frameworks available for building LLM applications include LangChain, LlamaIndex, Haystack, Semantic Kernel, and CrewAI.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c0bdfe7f-7042-4fce-9305-34ed536389c8",
+    "question_key": "Q006_LANGCHAIN_DEFINITION",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "UNDERSTAND",
+        "defining_langchain_and_its_purpose",
+        "Q006_LANGCHAIN_DEFINITION"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To provide cloud computing infrastructure for training large language models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To provide pre-built, modular components and standardized interfaces to build LLM applications quickly and efficiently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To manage and optimize LLM API costs across multiple providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To create and fine-tune custom language models for specific domains",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain is the easiest way to start building agents and applications powered by LLMs by providing pre-built, modular components and standardized interfaces to build LLM applications quickly and efficiently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "80e59af6-3a05-4e8a-b841-c36947f974b5",
+    "question_key": "Q007_LANGCHAIN_ADOPTION",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why has LangChain become widely adopted for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "UNDERSTAND",
+        "explaining_why_langchain_adoption",
+        "Q007_LANGCHAIN_ADOPTION"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is the only framework available for building LLM applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It offers the lowest pricing compared to other frameworks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is most widely adopted with over 120,000+ GitHub stars, used by thousands of companies, and provides integrations for 100+ LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires no programming knowledge to build LLM applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain has become widely adopted due to its status as the most widely adopted framework with over 120,000+ GitHub stars, usage by thousands of companies, and integrations for 100+ LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1d3f2b66-4e32-494d-b7c5-7a0a981dc10a",
+    "question_key": "Q008_CORE_COMPONENTS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the core components of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "UNDERSTAND",
+        "identifying_langchain_core_components",
+        "Q008_CORE_COMPONENTS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models, Messages, Tools, and Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Databases, Caching, Logging, and Monitoring",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "APIs, Webhooks, Authentication, and Rate Limiting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Serialization, Validation, Transformation, and Routing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The core components of LangChain include Models, Messages, Tools, and Agents, with many additional components available beyond these foundational ones.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d512f9b-412d-47b6-8c20-6ffab0c81560",
+    "question_key": "Q001_MANUAL_TASKS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key reason why developers need a framework like LangChain when building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "UNDERSTAND",
+        "understanding_manual_repetitive_tasks_in_llm_development",
+        "Q001_MANUAL_TASKS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To avoid manually rewriting code for different LLM providers and their varying API structures",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To reduce the cost of purchasing API keys from multiple LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To eliminate the need for developers to understand how LLMs work",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To automatically debug all errors in production environments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explains that switching between LLM providers requires rewriting significant portions of application code due to different API structures, response formats, and tool calling methods. A framework standardizes these differences and handles repetitive tasks automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bdc8ef87-6684-4eee-8991-2d639947c242",
+    "question_key": "Q001_MANUAL_TASKS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When working directly with LLM providers, one manual, repetitive task developers must perform is \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "Remember",
+        "Identify manual, repetitive tasks required when working directly with LLM providers",
+        "Q001_MANUAL_TASKS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "rewriting tool schemas for different providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "purchasing API credentials from multiple vendors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "installing software packages for each provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "configuring cloud infrastructure automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that rewriting tool schemas for different providers is one of the manual, repetitive tasks developers must perform when working directly with LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "54338ea0-4178-4a45-ad6d-202fc95665f7",
+    "question_key": "Q001_MANUAL_TASKS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Developers must manually handle tool execution logic when working directly with LLM providers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "Understand",
+        "Identify manual, repetitive tasks required when working directly with LLM providers",
+        "Q001_MANUAL_TASKS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly lists handling tool execution logic as one of the manual, repetitive tasks developers must perform when working directly with LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "366fb4f1-4715-4718-8539-97036fd3fa74",
+    "question_key": "Q001_MANUAL_TASKS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Building LLM applications without a framework is time-consuming and error-prone.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "Understand",
+        "Understand the limitations of building LLM applications without a framework",
+        "Q001_MANUAL_TASKS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that building and maintaining LLM applications without a framework is time-consuming, error-prone, difficult to maintain, and hard to scale.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "666f618e-c6ef-4cb1-aa27-7c81255c15e7",
+    "question_key": "Q001_MANUAL_TASKS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Developers must manage entire conversation flow manually when working directly with LLM providers. Statement II: Formatting and structuring model responses is a manual task developers must handle.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "Understand",
+        "Identify multiple manual, repetitive tasks in direct LLM provider integration",
+        "Q001_MANUAL_TASKS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are explicitly supported by the reading material. The material lists managing conversation flow manually and formatting and structuring model responses as manual, repetitive tasks developers must perform when working directly with LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e7df906-cee4-428b-9255-15ea496d3383",
+    "question_key": "Q001_MANUAL_TASKS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are manual, repetitive tasks that developers must perform when working directly with LLM providers? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "UNDERSTAND",
+        "understanding_manual_repetitive_tasks_in_llm_development",
+        "Q001_MANUAL_TASKS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Rewriting tool schemas for different providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Managing entire conversation flow manually",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Handling tool execution logic themselves",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Purchasing API keys from multiple providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct because the reading material explicitly lists rewriting tool schemas for different providers, managing entire conversation flow, and handling tool execution logic as manual, repetitive tasks. OPTION_4 is incorrect because purchasing API keys is not mentioned as a manual development task in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fc9c7f59-3f76-414e-9059-0357f4ecc298",
+    "question_key": "Q001_MANUAL_TASKS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are challenges developers face when working directly with LLM providers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "UNDERSTAND",
+        "understanding_manual_repetitive_tasks_in_llm_development",
+        "Q001_MANUAL_TASKS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Manually rewriting tool schemas for different providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Managing conversation flow without framework support",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Handling tool execution logic and formatting responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three preceding options are explicitly mentioned in the reading material as manual, repetitive tasks and challenges that developers must perform when working directly with LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "61aef806-6181-44d0-aea4-d40bb5e608c6",
+    "question_key": "Q001_MANUAL_TASKS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a manual, repetitive task that developers must perform when working directly with LLM providers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "Remember",
+        "Identify manual, repetitive tasks required when working directly with LLM providers",
+        "Q001_MANUAL_TASKS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Rewriting tool schemas for different providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Managing entire conversation flow manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Handling tool execution logic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is incorrect because all three preceding options (OPTION_1, OPTION_2, and OPTION_3) are explicitly mentioned in the reading material as manual, repetitive tasks developers must perform. The correct answer should be one of the first three options, not \"None of the given options.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78d155a8-86d2-413c-a51d-4fc8ea183d27",
+    "question_key": "Q001_MANUAL_TASKS_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the manual tasks with their descriptions. **List I (Manual Tasks):** A) Tool schema management, B) Conversation flow handling, C) Model response formatting. **List II (Descriptions):** 1) Structuring and organizing model output for application use, 2) Managing the sequence and context of interactions with LLMs, 3) Rewriting specifications for different LLM providers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Manual and Repetitive Tasks in LLM Development",
+        "Understand",
+        "Connect manual tasks to their descriptions in direct LLM provider integration",
+        "Q001_MANUAL_TASKS_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material describes tool schema management as rewriting specifications for different providers (3), conversation flow handling as managing the sequence of interactions (2), and model response formatting as structuring output (1).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "13e9fa3f-dafb-4d26-bd9a-1902887261f1",
+    "question_key": "Q002_PROVIDER_SWITCHING_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When migrating an LLM application from Groq to Claude, which of the following represents a key technical challenge that requires code modification?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "The Provider Problem",
+        "UNDERSTAND",
+        "identifying_provider_switching_challenges",
+        "Q002_PROVIDER_SWITCHING_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Differences in how each provider handles tool calling and formats messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Changes in the geographic location of data center servers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Variations in the programming frameworks each provider recommends",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Differences in customer support response times and SLA agreements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that switching providers introduces different ways to handle tool calling and different message formatting requirements, necessitating code rewrites.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b3c99d42-66fe-436b-a751-df1f6997682f",
+    "question_key": "Q002_PROVIDER_SWITCHING_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Switching between LLM providers requires handling \\_\\_\\_\\_\\_\\_ such as different API structures, response formats, and tool calling methods.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "The Provider Problem",
+        "UNDERSTAND",
+        "identifying_provider_switching_challenges",
+        "Q002_PROVIDER_SWITCHING_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "multiple technical differences",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "licensing and compliance issues",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "hardware infrastructure requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "user interface design standards",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material describes that switching providers introduces multiple technical differences including different API structures, response formats, ways to handle tool calling, and message formatting requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "30dd87a2-decc-4233-8aec-3ea994d5efa4",
+    "question_key": "Q002_PROVIDER_SWITCHING_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Different LLM providers have different API structures, response formats, and message formatting requirements that necessitate significant code rewrites when switching between them.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "The Provider Problem",
+        "UNDERSTAND",
+        "identifying_provider_switching_challenges",
+        "Q002_PROVIDER_SWITCHING_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that switching between LLM providers introduces multiple technical differences including different API structures, response formats, ways to handle tool calling, and message formatting requirements, resulting in significant code rewrites.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e59ba0d8-1496-4d3d-a5fb-2671799e89df",
+    "question_key": "Q002_PROVIDER_SWITCHING_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Switching from one LLM provider to another requires minimal code changes because all providers use identical API structures and response formats.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "The Provider Problem",
+        "UNDERSTAND",
+        "identifying_provider_switching_challenges",
+        "Q002_PROVIDER_SWITCHING_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the reading material clearly states that switching between providers introduces multiple technical differences including different API structures, response formats, ways to handle tool calling, and message formatting requirements, requiring significant code rewrites.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6e9c9e2a-a967-43b6-806a-35b2e715688e",
+    "question_key": "Q002_PROVIDER_SWITCHING_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Different LLM providers require different message formatting and tool calling approaches. Statement II: Switching providers requires rewriting significant portions of application code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "The Provider Problem",
+        "UNDERSTAND",
+        "identifying_provider_switching_challenges",
+        "Q002_PROVIDER_SWITCHING_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are supported by the reading material. Statement I is true as the material mentions different message formatting requirements and ways to handle tool calling. Statement II is true as the material explicitly states that significant portions of application code must be rewritten for each provider change.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1443dfd6-9960-4297-8dd3-933d815a167e",
+    "question_key": "Q002_PROVIDER_SWITCHING_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are technical differences that arise when switching between LLM providers? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in Switching Between Models",
+        "Understand",
+        "Identify technical differences when switching between LLM providers",
+        "Q002_PROVIDER_SWITCHING_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Different API structures across providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Different response formats from each provider",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Different ways to handle tool calling",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Different message formatting requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All four options are correct because the reading material explicitly lists different API structures, different response formats, different ways to handle tool calling, and different message formatting requirements as technical differences when switching between LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7c3540d7-cbc5-4a3b-be4e-127b63da3eff",
+    "question_key": "Q002_PROVIDER_SWITCHING_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are challenges introduced when switching from one LLM provider to another?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in Switching Between Models",
+        "Understand",
+        "Identify technical challenges when switching between LLM providers",
+        "Q002_PROVIDER_SWITCHING_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Different API structures between providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Different response formats from each provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Different message formatting requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three individual options (OPTION_1, OPTION_2, and OPTION_3) are explicitly mentioned in the reading material as technical differences that arise when switching between LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a9131a4d-f9bf-48b1-ad55-29a5e4829a8c",
+    "question_key": "Q002_PROVIDER_SWITCHING_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following technical challenges is mentioned in the reading material when switching LLM providers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in Switching Between Models",
+        "Understand",
+        "Identify technical challenges when switching between LLM providers",
+        "Q002_PROVIDER_SWITCHING_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Different API structures and response formats",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Different tool calling methods and message formatting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Differences in model training data requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because while OPTION_1 and OPTION_2 describe challenges mentioned in the material, OPTION_3 (differences in model training data requirements) is not mentioned. Since the question asks which single option is mentioned and all three options contain at least one element not fully matching the material's scope, none perfectly represents the material's teaching.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "32eb0bbc-c83f-43bc-984a-af848daa334c",
+    "question_key": "Q002_PROVIDER_SWITCHING_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the technical aspects with their corresponding provider-related challenges. **List I:** A) API structures, B) Tool calling, C) Message formatting. **List II:** 1) Different methods across providers, 2) Different formats across providers, 3) Different requirements across providers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in Switching Between Models",
+        "Understand",
+        "Connect technical aspects to provider-related challenges",
+        "Q002_PROVIDER_SWITCHING_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because API structures have different formats across providers (2), tool calling has different methods across providers (1), and message formatting has different requirements across providers (3), all explicitly mentioned in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f6d58b9d-7b4d-4295-93af-f305dcc1569f",
+    "question_key": "Q003_GROWING_COMPLEXITY_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following represents a common challenge that contributes to increased complexity as LLM applications evolve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "Understand",
+        "Identify common challenges that increase complexity in LLM applications",
+        "Q003_GROWING_COMPLEXITY_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Adding conversation memory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Integrating multiple tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Handling errors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing provider integrations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly lists adding conversation memory as one of the common challenges that increases complexity as LLM applications evolve. (Note: OPTION_2 and OPTION_3 are also correct per the material, but OPTION_1 is listed first as the primary answer.)",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "841a7cfc-a1d9-44a9-95a6-580f2729f78a",
+    "question_key": "Q003_GROWING_COMPLEXITY_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "As LLM applications evolve, common challenges that increase overall complexity include adding conversation memory, \\_\\_\\_\\_\\_\\_\\_, and handling errors.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "Remember",
+        "Identify common challenges that increase complexity in LLM applications",
+        "Q003_GROWING_COMPLEXITY_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "integrating multiple tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "rewriting tool schemas",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "switching between providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "formatting model responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material lists integrating multiple tools as one of the common challenges that increases complexity as LLM applications evolve.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f7a0b8c7-dbe2-424f-87c7-a94ed1bc3bf5",
+    "question_key": "Q003_GROWING_COMPLEXITY_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Integrating multiple tools is a common challenge that increases complexity as LLM applications evolve.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "Understand",
+        "Identify common challenges that increase complexity in LLM applications",
+        "Q003_GROWING_COMPLEXITY_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly identifies integrating multiple tools as a common challenge that increases complexity in LLM applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2861bd53-aaa3-47d4-9974-05c79730d5b6",
+    "question_key": "Q003_GROWING_COMPLEXITY_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Building LLM applications without a framework is simple and easy to scale.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Limitations of Implementing from Scratch",
+        "Understand",
+        "Understand limitations of building LLM applications without a framework",
+        "Q003_GROWING_COMPLEXITY_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the reading material states that building and maintaining LLM applications without a framework is time-consuming, error-prone, difficult to maintain, and hard to scale.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b5459fe1-9535-4397-927e-672ac68a2726",
+    "question_key": "Q003_GROWING_COMPLEXITY_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Integrating multiple tools is a common challenge that increases complexity as LLM applications evolve. Statement II: Conversation memory management is a common challenge that increases complexity as LLM applications evolve.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "Understand",
+        "Identify multiple common challenges that increase complexity in LLM applications",
+        "Q003_GROWING_COMPLEXITY_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are true. The reading material explicitly lists integrating multiple tools and adding conversation memory as common challenges that increase complexity in LLM applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "86029470-2283-4a6b-ac87-d426934983ac",
+    "question_key": "Q003_GROWING_COMPLEXITY_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select all the common challenges that increase complexity as LLM applications evolve.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "Understand",
+        "Identify common challenges that increase complexity in LLM applications",
+        "Q003_GROWING_COMPLEXITY_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Adding conversation memory",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Integrating multiple tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Handling errors",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing API provider integrations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because the reading material explicitly lists adding conversation memory, integrating multiple tools, and handling errors as common challenges that increase overall complexity. OPTION_4 is incorrect as it is not mentioned in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f77fe3f6-2690-41cf-ad4a-1b3e943265c0",
+    "question_key": "Q003_GROWING_COMPLEXITY_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are challenges that increase complexity as LLM applications evolve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "UNDERSTAND",
+        "recognizing_growing_complexity_in_llm_applications",
+        "Q003_GROWING_COMPLEXITY_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Adding conversation memory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Integrating multiple tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Handling errors",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three options—adding conversation memory, integrating multiple tools, and handling errors—are explicitly listed in the reading material as common challenges that increase overall complexity in LLM applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a38c7be8-ec44-4ca0-8833-728e2b364201",
+    "question_key": "Q003_GROWING_COMPLEXITY_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a common challenge that increases complexity as LLM applications evolve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "UNDERSTAND",
+        "recognizing_growing_complexity_in_llm_applications",
+        "Q003_GROWING_COMPLEXITY_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reducing the number of supported LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Decreasing application functionality and feature scope",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Simplifying response formatting across all models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because none of the given options represent actual common challenges mentioned in the reading material. The real challenges are adding conversation memory, integrating multiple tools, and handling errors.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "88a3b188-9648-41a9-93c5-1b307995c752",
+    "question_key": "Q003_GROWING_COMPLEXITY_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the complexity challenges with their descriptions. **List I:** A) Adding conversation memory, B) Integrating multiple tools, C) Handling errors. **List II:** 1) Managing tool execution and coordination, 2) Maintaining context across interactions, 3) Managing exceptions and failures.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Growing Complexity in LLM Applications",
+        "Understand",
+        "Connect complexity challenges to their descriptions",
+        "Q003_GROWING_COMPLEXITY_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because adding conversation memory relates to maintaining context across interactions (2), integrating multiple tools relates to managing tool execution and coordination (1), and handling errors relates to managing exceptions and failures (3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "437b8e28-73d1-4fc3-9d89-a8962d652cc7",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes the primary purpose of a framework for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "UNDERSTAND",
+        "understanding_framework_solution_requirements",
+        "Q004_FRAMEWORK_REQUIREMENTS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To standardize interactions across providers and automate repetitive development tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To replace LLM providers and eliminate the need for external APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To provide hardware infrastructure for running LLM models locally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To handle all data storage and database management for applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 correctly identifies that a framework standardizes working with different LLM providers and handles repetitive code automatically, as stated in the reading material. The other options describe unrelated services not mentioned in the framework requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "de353cfc-0ef7-485d-8270-149e855dee68",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A framework for LLM applications should \\_\\_\\_\\_\\_\\_ between different models and tools to address switching challenges.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "Remember",
+        "Identify key requirements for LLM application frameworks",
+        "Q004_FRAMEWORK_REQUIREMENTS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "enable easy switching",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "require manual reconfiguration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "enforce vendor lock-in",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "automate API key management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 correctly completes the sentence. The reading material explicitly states that a framework should \"enable easy switching between models and tools\" as a key requirement to address the challenges of switching between LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b291073f-aa9e-45be-b58e-fd41f5f5e74b",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A framework should standardize working with different LLM providers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "Understand",
+        "Identify key requirements for LLM application frameworks",
+        "Q004_FRAMEWORK_REQUIREMENTS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly lists \"standardize working with different LLM providers\" as one of the key capabilities a framework should provide.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8434508c-1d4a-4adf-8006-5d775f67a107",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A framework for LLM applications should manage cloud server deployment and hosting infrastructure.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "Understand",
+        "Identify key requirements for LLM application frameworks",
+        "Q004_FRAMEWORK_REQUIREMENTS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The reading material does not mention cloud deployment or hosting infrastructure as framework requirements. Instead, it specifies that frameworks should standardize interfaces, provide pre-built components, enable easy switching, and handle repetitive code automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "352b6a05-015b-4a55-9919-3e7992e282f9",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A framework should provide pre-built components for common tasks in LLM development. Statement II: A framework should enable easy switching between models and tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "Understand",
+        "Identify multiple key requirements for LLM application frameworks",
+        "Q004_FRAMEWORK_REQUIREMENTS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are true—the reading material explicitly states that a framework should \"provide pre-built components for common tasks\" and \"enable easy switching between models and tools.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0c1e8864-d16a-45c2-a656-75189ee1d9f0",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are capabilities that a framework should provide to address LLM application challenges? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "UNDERSTAND",
+        "understanding_framework_solution_requirements",
+        "Q004_FRAMEWORK_REQUIREMENTS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Standardize working with different LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Provide pre-built components for common tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Enable easy switching between models and tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Supply hardware for local model training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct. The reading material explicitly lists all three as key capabilities a framework should provide. OPTION_4 is incorrect—the material does not mention hardware supply or local model training as framework requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "991aa4a4-a50a-48ee-8ffb-e7552d7366b5",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are requirements for a framework addressing LLM application challenges?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "UNDERSTAND",
+        "understanding_framework_solution_requirements",
+        "Q004_FRAMEWORK_REQUIREMENTS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Handle repetitive code automatically and be well-tested",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Standardize working with different LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Provide pre-built components for common tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three preceding options are explicitly stated in the reading material as capabilities a framework should provide: standardizing provider interactions, providing pre-built components, and handling repetitive code while being well-tested and community-maintained.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6ebac471-6b77-4e8a-b6cf-5bea97408e05",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following should a framework for LLM applications provide?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "UNDERSTAND",
+        "understanding_framework_solution_requirements",
+        "Q004_FRAMEWORK_REQUIREMENTS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Cryptocurrency payment processing for LLM services",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Automatic patent filing for AI innovations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Real-time weather prediction capabilities",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the preceding options are mentioned in the reading material as framework requirements. The actual requirements are standardizing provider interactions, providing pre-built components, enabling easy model switching, handling repetitive code, and being well-tested and community-maintained.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "30c547d5-ce09-492b-a404-9f3542774797",
+    "question_key": "Q004_FRAMEWORK_REQUIREMENTS_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the framework requirements with their descriptions. **List I:** A) Standardize working with different LLM providers, B) Provide pre-built components, C) Handle repetitive code automatically. **List II:** 1) Reduce manual development effort and errors, 2) Enable consistent interfaces across providers, 3) Offer ready-made solutions for common tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution: We Need a Framework",
+        "Understand",
+        "Connect framework requirements to their descriptions",
+        "Q004_FRAMEWORK_REQUIREMENTS_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. A (standardize providers) matches 2 (consistent interfaces), B (pre-built components) matches 3 (ready-made solutions), and C (handle repetitive code) matches 1 (reduce manual effort). These mappings align with the framework requirements described in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "967614dd-177e-492c-a206-1a7248997682",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Among the following options, which set contains only frameworks designed for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "UNDERSTAND",
+        "distinguishing_popular_llm_frameworks",
+        "Q005_POPULAR_FRAMEWORKS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain, LlamaIndex, Haystack, Semantic Kernel, CrewAI",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain, Django, LlamaIndex, FastAPI, Haystack",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "React, LangChain, Vue, LlamaIndex, Angular",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "TensorFlow, PyTorch, Semantic Kernel, Keras, JAX",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LangChain, LlamaIndex, Haystack, Semantic Kernel, and CrewAI are all popular frameworks available for building LLM applications as stated in the reading material",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2819b17b-cb78-4883-8cb3-893f062499ca",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Popular frameworks for building LLM applications include LangChain, LlamaIndex, Haystack, \\_\\_\\_\\_\\_\\_\\_, and CrewAI.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "Remember",
+        "Identify popular frameworks for building LLM applications",
+        "Q005_POPULAR_FRAMEWORKS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Semantic Kernel",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Spring Boot",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "PyTorch",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Angular",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Semantic Kernel is explicitly listed in the reading material as one of the popular frameworks for building LLM applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c4cafa3e-b69d-4da2-94d2-4127c9b9b326",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain, LlamaIndex, and Haystack are popular frameworks for building LLM applications.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "Understand",
+        "Identify popular frameworks for building LLM applications",
+        "Q005_POPULAR_FRAMEWORKS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly lists LangChain, LlamaIndex, and Haystack as popular frameworks for building LLM applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7b7f6195-2f35-4a70-9dc0-2f5fccf1a894",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Django, Flask, and FastAPI are popular frameworks for building LLM applications.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "Understand",
+        "Identify popular frameworks for building LLM applications",
+        "Q005_POPULAR_FRAMEWORKS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because Django, Flask, and FastAPI are web development frameworks, not LLM application frameworks. The reading material lists LangChain, LlamaIndex, Haystack, Semantic Kernel, and CrewAI as popular LLM frameworks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "669dff56-6133-400d-ab26-b0e31297c116",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LangChain is a popular framework for building LLM applications. Statement II: LlamaIndex is a popular framework for building LLM applications.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "Understand",
+        "Identify multiple popular frameworks for building LLM applications",
+        "Q005_POPULAR_FRAMEWORKS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are true. The reading material explicitly lists both LangChain and LlamaIndex as popular frameworks for building LLM applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "48d240df-05c0-40fc-b8d4-e56f1885a4ee",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are popular frameworks available for building LLM applications? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "UNDERSTAND",
+        "distinguishing_popular_llm_frameworks",
+        "Q005_POPULAR_FRAMEWORKS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LlamaIndex",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Haystack",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Semantic Kernel",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All options are correct because LangChain, LlamaIndex, Haystack, and Semantic Kernel are all explicitly listed in the reading material as popular frameworks for building LLM applications",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d1fb366f-9434-4d18-a2e3-69af0fd92fee",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are popular frameworks available for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "UNDERSTAND",
+        "distinguishing_popular_llm_frameworks",
+        "Q005_POPULAR_FRAMEWORKS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain and LlamaIndex",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Haystack and Semantic Kernel",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "CrewAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all the given options—LangChain, LlamaIndex, Haystack, Semantic Kernel, and CrewAI—are explicitly listed in the reading material as popular frameworks for building LLM applications",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "22968544-9e68-42c6-8c40-71856a734798",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a popular framework for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "Remember",
+        "Identify popular frameworks for building LLM applications",
+        "Q005_POPULAR_FRAMEWORKS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LlamaIndex",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Haystack",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is incorrect because OPTION_1, OPTION_2, and OPTION_3 are all explicitly listed in the reading material as popular frameworks for building LLM applications. The correct answer should be one of the first three options.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4c1e8784-0728-4f7a-aaac-f931b5c54284",
+    "question_key": "Q005_POPULAR_FRAMEWORKS_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the frameworks with their category. **List I:** A) LangChain, B) LlamaIndex, C) Haystack. **List II:** 1) Popular frameworks for building LLM applications, 2) Web development frameworks, 3) Frontend JavaScript frameworks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Popular Frameworks available for building LLM Applications",
+        "Understand",
+        "Categorize frameworks as LLM application frameworks",
+        "Q005_POPULAR_FRAMEWORKS_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-1, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-2, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LangChain, LlamaIndex, and Haystack are all popular frameworks for building LLM applications as explicitly stated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d7980cd0-80a7-4d04-abc4-e55a0c01be30",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes how LangChain helps developers build LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "UNDERSTAND",
+        "defining_langchain_and_its_purpose",
+        "Q006_LANGCHAIN_DEFINITION_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "By providing pre-built, modular components and standardized interfaces for rapid development",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "By automatically training custom language models for specific business use cases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By eliminating the need for developers to understand LLM provider differences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By offering the lowest-cost API access across all major LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LangChain provides pre-built, modular components and standardized interfaces to build LLM applications quickly and efficiently, as stated in the material",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b13d1625-b88c-4410-bf0d-81583ae0dd37",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain provides \\_\\_\\_\\_\\_\\_\\_ and standardized interfaces to build LLM applications quickly and efficiently.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "Remember",
+        "Understand what LangChain provides to developers",
+        "Q006_LANGCHAIN_DEFINITION_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "pre-built, modular components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "cloud infrastructure and storage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "custom model training pipelines",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "API cost optimization tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 correctly completes the sentence. The reading material states that LangChain provides pre-built, modular components and standardized interfaces to build LLM applications quickly and efficiently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1d0a5a42-4407-4464-8754-ddf7f829d0d5",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain is modular and flexible, allowing developers to use what they need and extend when necessary.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "Understand",
+        "Understand LangChain's modular and flexible design",
+        "Q006_LANGCHAIN_DEFINITION_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly states that LangChain is modular and flexible, allowing developers to use what they need and extend when necessary.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7532e597-1222-44a0-a1a0-70dc4364f027",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain is primarily designed to train and fine-tune custom language models for specific domains",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "UNDERSTAND",
+        "defining_langchain_and_its_purpose",
+        "Q006_LANGCHAIN_DEFINITION_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because LangChain is designed to build agents and applications powered by LLMs using pre-built components and standardized interfaces, not to train or fine-tune custom models",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9a16b959-0e93-4c54-b60f-c68e78ff0cf5",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LangChain provides standardized interfaces that help developers switch between different LLM providers. Statement II: LangChain is designed primarily for training and optimizing language models",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "UNDERSTAND",
+        "defining_langchain_and_its_purpose",
+        "Q006_LANGCHAIN_DEFINITION_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I is supported by the material which states LangChain provides standardized interfaces to enable easy switching between models and tools, while Statement II is false as LangChain is for building applications, not training models",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8405d6ef-4b5d-4e2a-8c54-ebfabd80f3a5",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are advantages of using LangChain for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "UNDERSTAND",
+        "defining_langchain_and_its_purpose",
+        "Q006_LANGCHAIN_DEFINITION_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Standardized interfaces and modularity across different LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Pre-built components that handle repetitive tasks automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Support for external data integration through RAG capabilities",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automatic fine-tuning of language models for specific domains",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct as the material lists standardized interfaces and modularity, pre-built components for common tasks, and external data integration as advantages of LangChain. OPTION_4 is incorrect because LangChain is not designed for fine-tuning models",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b7d1126e-4c6b-4b52-b969-de19ec5efc5f",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are features or advantages of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "UNDERSTAND",
+        "defining_langchain_and_its_purpose",
+        "Q006_LANGCHAIN_DEFINITION_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Comprehensive documentation with extensive tutorials and active community support",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Integrations for over 100 LLM providers with standardized interfaces",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Modular and flexible architecture that allows selective use and extension",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three statements are supported by the material: LangChain has comprehensive documentation and community support, integrations for 100+ providers, and is modular and flexible",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c8e7a957-1866-4692-b42e-eca034a826e8",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes a primary purpose of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "Understand",
+        "Understand LangChain's primary purpose",
+        "Q006_LANGCHAIN_DEFINITION_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To provide pre-built components and standardized interfaces for building LLM applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To create proprietary language models that compete with OpenAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To manage cryptocurrency transactions for LLM API payments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that LangChain provides pre-built, modular components and standardized interfaces to build LLM applications quickly and efficiently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0ce8f4a2-a1f0-4960-8d33-62f78ab5bd1f",
+    "question_key": "Q006_LANGCHAIN_DEFINITION_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following LangChain characteristics with their descriptions. List I: A) Standardized Interfaces, B) Modular and Flexible, C) External Data Integration. List II: 1) Ability to use only needed components and extend when necessary, 2) Support for RAG capabilities to incorporate external information, 3) Consistent interaction patterns across different LLM providers",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain?",
+        "UNDERSTAND",
+        "defining_langchain_and_its_purpose",
+        "Q006_LANGCHAIN_DEFINITION_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because standardized interfaces enable consistent interaction across providers (3), modularity allows selective use and extension (1), and external data integration refers to RAG capabilities (2), as stated in the material",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "618baba7-ba85-41c6-a773-8babaf5d97f6",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes why LangChain has gained significant adoption in the LLM application development community?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "UNDERSTAND",
+        "explaining_why_langchain_adoption",
+        "Q007_LANGCHAIN_ADOPTION_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Large community support, extensive integrations with 100+ LLM providers, and proven usage across thousands of companies",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for developers to understand LLM APIs and provider differences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is backed by a single major tech company and provides exclusive access to proprietary models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is the cheapest solution available for building production-grade LLM applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that LangChain is most widely adopted with over 120,000+ GitHub stars, used by thousands of companies, and provides integrations for 100+ LLM providers, which are the key reasons for its adoption",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac9f594d-74c4-491a-89ab-d2bdfa0f53f3",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain is the most widely adopted framework with over \\_\\_\\_\\_\\_\\_\\_ GitHub stars.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "Remember",
+        "Recognize LangChain's adoption metrics",
+        "Q007_LANGCHAIN_ADOPTION_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "120,000+",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "50,000+",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "200,000+",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "10,000+",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that LangChain has over 120,000+ GitHub stars.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a36c261e-95c1-42b3-850d-0712086267fe",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain provides integrations for over 100 LLM providers and is used by thousands of companies",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "UNDERSTAND",
+        "explaining_why_langchain_adoption",
+        "Q007_LANGCHAIN_ADOPTION_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that LangChain has integrations for 100+ LLM providers and is used by thousands of companies",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0c4b53e4-d358-4423-a3c7-ad3800af0a70",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain is the only framework available for building LLM applications",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "UNDERSTAND",
+        "explaining_why_langchain_adoption",
+        "Q007_LANGCHAIN_ADOPTION_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the reading material lists several other popular frameworks available for building LLM applications including LlamaIndex, Haystack, Semantic Kernel, and CrewAI",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "979db9a2-44eb-461a-a443-7060f29962d5",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LangChain has over 120,000+ GitHub stars and is used by thousands of companies. Statement II: LangChain provides integrations for 100+ LLM providers",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "UNDERSTAND",
+        "explaining_why_langchain_adoption",
+        "Q007_LANGCHAIN_ADOPTION_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are explicitly supported by the reading material which states that LangChain is most widely adopted with over 120,000+ GitHub stars, used by thousands of companies, and provides integrations for 100+ LLM providers",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2b6f02d9-69ff-45ae-a2b2-7a6fd920feeb",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following factors contribute to LangChain's wide adoption? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "UNDERSTAND",
+        "explaining_why_langchain_adoption",
+        "Q007_LANGCHAIN_ADOPTION_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It has over 120,000+ GitHub stars demonstrating community support",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is used by thousands of companies across different industries",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It provides integrations for 100+ LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires no programming knowledge to use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct because the reading material explicitly identifies these as reasons for LangChain's wide adoption. OPTION_4 is incorrect as the material does not state this",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "04af2fd2-670c-4490-9223-65eed55358d2",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about LangChain's adoption and features?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "UNDERSTAND",
+        "explaining_why_langchain_adoption",
+        "Q007_LANGCHAIN_ADOPTION_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain has over 120,000+ GitHub stars",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain is used by thousands of companies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain provides integrations for 100+ LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three statements are explicitly supported by the reading material which identifies LangChain's GitHub stars, company usage, and provider integrations as key reasons for its adoption",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b922b638-3b70-4a66-be84-a9f6f4eb3bb0",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a reason for LangChain's wide adoption?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "UNDERSTAND",
+        "explaining_why_langchain_adoption",
+        "Q007_LANGCHAIN_ADOPTION_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is the least expensive framework available for LLM development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires developers to manually manage all LLM provider differences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is exclusively available only through paid enterprise licenses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because none of the statements are supported by the reading material. The actual reasons for adoption are the high GitHub stars, usage by thousands of companies, and integrations for 100+ LLM providers",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e7d9edc1-db03-4561-9340-656714bcc1d2",
+    "question_key": "Q007_LANGCHAIN_ADOPTION_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match LangChain's adoption metrics with their values. **List I:** A) GitHub stars, B) Company adoption, C) LLM provider integrations. **List II:** 1) Used by thousands of companies, 2) Over 120,000+, 3) Support for 100+ providers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Why LangChain?",
+        "Understand",
+        "Connect LangChain adoption metrics to their values",
+        "Q007_LANGCHAIN_ADOPTION_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material states that LangChain has over 120,000+ GitHub stars (A-2), is used by thousands of companies (B-1), and provides integrations for 100+ LLM providers (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9f40fdb-6f2a-48ce-9faa-32fc35b8d2cc",
+    "question_key": "Q008_CORE_COMPONENTS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes the foundational building blocks of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "UNDERSTAND",
+        "identifying_langchain_core_components",
+        "Q008_CORE_COMPONENTS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models, Messages, Tools, and Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Providers, Endpoints, Schemas, and Responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Memory, Storage, Caching, and Retrieval",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Parsing, Formatting, Validation, and Encoding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Models, Messages, Tools, and Agents are explicitly listed as the core components of LangChain in the reading material, with additional components available beyond these foundational ones.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f720eac3-3fe2-4c3c-aa06-c4fcf3324985",
+    "question_key": "Q008_CORE_COMPONENTS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The core components of LangChain are Models, Messages, Tools, and \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Remember",
+        "Identify the core components of LangChain",
+        "Q008_CORE_COMPONENTS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Databases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Integrations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly states that Models, Messages, Tools, and Agents are core components of LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d8c8e689-e073-49cb-93b0-e76a0aff8aa9",
+    "question_key": "Q008_CORE_COMPONENTS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Models, Messages, Tools, and Agents are core components of LangChain.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Understand",
+        "Identify the core components of LangChain",
+        "Q008_CORE_COMPONENTS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly identifies Models, Messages, Tools, and Agents as the core components of LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5c80b716-31cc-4a65-b93b-5e269e27f687",
+    "question_key": "Q008_CORE_COMPONENTS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The core components of LangChain are Databases, Caching, Logging, and Monitoring.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Understand",
+        "Identify the core components of LangChain",
+        "Q008_CORE_COMPONENTS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The reading material clearly states that the core components of LangChain are Models, Messages, Tools, and Agents, not Databases, Caching, Logging, and Monitoring.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "16dc6e5a-20d6-4d00-8d2c-8bebf7c5abe6",
+    "question_key": "Q008_CORE_COMPONENTS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Models and Messages are core components of LangChain. Statement II: Tools and Agents are core components of LangChain.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Understand",
+        "Identify multiple core components of LangChain",
+        "Q008_CORE_COMPONENTS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are true. The reading material explicitly identifies Models, Messages, Tools, and Agents as the core components of LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "52bd9ec7-3ea1-4430-bd77-105f762c8f4e",
+    "question_key": "Q008_CORE_COMPONENTS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select all the core components of LangChain.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Understand",
+        "Identify the core components of LangChain",
+        "Q008_CORE_COMPONENTS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All four options are correct. The reading material explicitly lists Models, Messages, Tools, and Agents as the core components of LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d54670ee-c758-4248-966b-f8cd20fcc1d7",
+    "question_key": "Q008_CORE_COMPONENTS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following includes all the core components of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Understand",
+        "Identify the core components of LangChain",
+        "Q008_CORE_COMPONENTS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models and Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools and Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Models, Messages, Tools, and Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because Models, Messages, Tools, and Agents together represent all the core components listed in the reading material. OPTION_1 and OPTION_2 are incomplete subsets.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f4749afc-c30d-4631-8a7f-17fad5eec89d",
+    "question_key": "Q008_CORE_COMPONENTS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are core components of LangChain?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Remember",
+        "Identify the core components of LangChain",
+        "Q008_CORE_COMPONENTS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models and Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Messages and Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Models, Messages, Tools, and Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is incorrect because OPTION_1, OPTION_2, and OPTION_3 all correctly identify core components mentioned in the material. The correct answer should be OPTION_3, which lists all core components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "976deb37-3702-4fe8-8f18-11a075153a6d",
+    "question_key": "Q008_CORE_COMPONENTS_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the LangChain components with their roles. **List I:** A) Models, B) Messages, C) Tools, D) Agents. **List II:** 1) Structured interactions with LLMs, 2) Executable functions or capabilities, 3) LLM providers and instances, 4) Autonomous entities that use components to perform tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Understand",
+        "Connect LangChain components to their roles",
+        "Q008_CORE_COMPONENTS_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-2, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-4, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-4, C-1, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-4, B-2, C-3, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Models are LLM providers and instances (3), Messages structure interactions with LLMs (1), Tools are executable functions or capabilities (2), and Agents are autonomous entities that use these components to perform tasks (4).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

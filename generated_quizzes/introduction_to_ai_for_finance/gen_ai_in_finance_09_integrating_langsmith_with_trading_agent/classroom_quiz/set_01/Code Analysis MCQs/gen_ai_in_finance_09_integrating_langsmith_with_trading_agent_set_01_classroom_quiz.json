@@ -1,0 +1,334 @@
+[
+  {
+    "question_key": "Q006_installing_required_packages_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. According to the reading material, setting LANGSMITH_TRACING to \"true\" enables tracing, which allows LangSmith to record \"every tool call,\" \"the input and output of each tool,\" \"the time taken for each step,\" and \"the final decision and reasoning.\" The code snippet demonstrates this configuration being activated for the trading agent.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "Given the code snippet, is the following statement true or false? \"When LANGSMITH_TRACING is set to 'true', LangSmith begins recording every tool call, input, output, and decision made by the trading agent.\"",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Integrating LangSmith with the Trading Agent",
+      "LangSmith Setup and Configuration",
+      "UNDERSTAND",
+      "Understand the effect of enabling LANGSMITH_TRACING on system observability",
+      "Q006_installing_required_packages_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "101b2ba3-a341-4814-9d4b-46a95dcdd7e5",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nfrom google.colab import userdata\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\nos.environ[\"LANGSMITH_API_KEY\"] = userdata.get(\"LANGSMITH_API_KEY\")\nos.environ[\"LANGSMITH_PROJECT\"] = \"trading-agent\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q006_installing_required_packages_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly states that LANGSMITH_TRACING must be set to \"true\" to enable tracing. Setting it to \"false\" disables the observability mechanism, preventing the system from recording tool calls and decisions.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the error in the given code snippet that prevents LangSmith tracing from functioning?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Integrating LangSmith with the Trading Agent",
+      "LangSmith Setup and Configuration",
+      "UNDERSTAND",
+      "Identify configuration errors that disable observability",
+      "Q006_installing_required_packages_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "982baaf1-6790-42fb-a64e-d1ee4bd6115b",
+        "wrong_answers": [
+          "The API key should be hardcoded as a string instead of retrieved from userdata",
+          "The project name should use underscores instead of hyphens",
+          "The os module is imported incorrectly"
+        ],
+        "output": [
+          "LANGSMITH_TRACING is set to \"false\", which disables tracing and prevents observability"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nfrom google.colab import userdata\nos.environ[\"LANGSMITH_TRACING\"] = \"false\"\nos.environ[\"LANGSMITH_API_KEY\"] = userdata.get(\"LANGSMITH_API_KEY\")\nos.environ[\"LANGSMITH_PROJECT\"] = \"trading-agent\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q006_installing_required_packages_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The reading material specifies that `LANGSMITH_TRACING` must be set to the string `\"true\"` to enable tracing. The current code sets it to `\"false\"`, which disables tracing. The minimal fix is to change `\"false\"` to `\"true\"` on line 4. This restores the ability to record every tool call and decision, which is the core purpose of LangSmith observability described in the material.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the minimal fix needed to make the given code correctly enable LangSmith tracing?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Integrating LangSmith with the Trading Agent",
+      "Setting Up LangSmith",
+      "UNDERSTAND",
+      "understand_langsmith_package_roles",
+      "Q006_installing_required_packages_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "cb58e447-3881-435f-8d79-3895b5e1200c",
+        "wrong_answers": [
+          "Change line 4 to `os.environ[\"LANGSMITH_TRACING\"] = True` (boolean instead of string)",
+          "Add a new line `os.environ[\"LANGSMITH_ENABLED\"] = \"true\"` after line 4",
+          "Change line 5 to `os.environ[\"LANGSMITH_API_KEY\"] = \"LANGSMITH_API_KEY\"` to hardcode the key"
+        ],
+        "output": [
+          "Change line 4 to `os.environ[\"LANGSMITH_TRACING\"] = \"true\"`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nfrom google.colab import userdata\nos.environ[\"LANGSMITH_TRACING\"] = \"false\"\nos.environ[\"LANGSMITH_API_KEY\"] = userdata.get(\"LANGSMITH_API_KEY\")\nos.environ[\"LANGSMITH_PROJECT\"] = \"trading-agent\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q006_installing_required_packages_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code sets three environment variables: `LANGSMITH_TRACING` (to enable observability), `LANGSMITH_API_KEY` (for authentication), and `LANGSMITH_PROJECT` (to specify where traces are stored). According to the reading material, these settings enable LangSmith to record every tool call, input, output, and decision made by the agent. This is the configuration step that activates observability—not installation (which is done via pip) or direct decision-making (which is the agent's role).",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the primary purpose of the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Integrating LangSmith with the Trading Agent",
+      "Setting Up LangSmith",
+      "UNDERSTAND",
+      "understand_langsmith_package_roles",
+      "Q006_installing_required_packages_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "5028e7d0-84e2-4364-ade5-d54aa48839c2",
+        "wrong_answers": [
+          "To install the `langchain-google-genai` and `langsmith` packages required for the trading agent",
+          "To retrieve the trading agent's historical data and store it in the LangSmith dashboard",
+          "To connect the trading agent directly to Google's LLM and begin making buy/sell decisions"
+        ],
+        "output": [
+          "To configure environment variables that enable LangSmith tracing and authenticate the trading agent with the LangSmith service"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nfrom google.colab import userdata\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\nos.environ[\"LANGSMITH_API_KEY\"] = userdata.get(\"LANGSMITH_API_KEY\")\nos.environ[\"LANGSMITH_PROJECT\"] = \"trading-agent\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q007_enabling_tracing_configuration_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The code retrieves and prints the values of LANGSMITH_TRACING (\"true\") and LANGSMITH_PROJECT (\"trading-agent\"), demonstrating that the environment variables have been correctly configured.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet output?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Integrating LangSmith with the Trading Agent",
+      "LangSmith Setup and Configuration",
+      "UNDERSTAND",
+      "Understand how to verify environment variable configuration",
+      "Q007_enabling_tracing_configuration_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b42b360d-4112-48e7-b0f0-5efd129e0878",
+        "wrong_answers": [
+          "LANGSMITH_TRACING\nLANGSMITH_PROJECT",
+          "sk-12345abcde\ntrading-agent",
+          "true\nsk-12345abcde"
+        ],
+        "output": [
+          "true\ntrading-agent"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\nos.environ[\"LANGSMITH_API_KEY\"] = \"sk-12345abcde\"\nos.environ[\"LANGSMITH_PROJECT\"] = \"trading-agent\"\nprint(os.environ.get(\"LANGSMITH_TRACING\"))\nprint(os.environ.get(\"LANGSMITH_PROJECT\"))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q007_enabling_tracing_configuration_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The code sets LANGSMITH_TRACING to \"true\" and then uses a conditional to verify this value. The conditional correctly checks if the environment variable equals \"true\", confirming that tracing is enabled.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "Given the code snippet, the conditional statement correctly verifies that LANGSMITH_TRACING has been set to \"true\".",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Integrating LangSmith with the Trading Agent",
+      "LangSmith Setup and Configuration",
+      "UNDERSTAND",
+      "Understand how to verify that tracing has been correctly activated",
+      "Q007_enabling_tracing_configuration_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "755d3e2c-c233-4f36-9191-fc63621561a5",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\nos.environ[\"LANGSMITH_API_KEY\"] = \"sk-12345abcde\"\nos.environ[\"LANGSMITH_PROJECT\"] = \"trading-agent\"\nif os.environ.get(\"LANGSMITH_TRACING\") == \"true\":\n    print(\"Tracing is enabled\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q007_enabling_tracing_configuration_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the reading material, LANGSMITH_TRACING must be set to \"true\" to enable tracing. Setting it to \"false\" disables the observability mechanism.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What configuration error in the given code snippet prevents tracing from being activated?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Integrating LangSmith with the Trading Agent",
+      "LangSmith Setup and Configuration",
+      "UNDERSTAND",
+      "Identify configuration errors that disable observability",
+      "Q007_enabling_tracing_configuration_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "6a7011e0-a3cf-41c2-85d3-e5fe67c895b1",
+        "wrong_answers": [
+          "LANGSMITH_API_KEY is retrieved from userdata instead of hardcoded",
+          "LANGSMITH_PROJECT should use underscores instead of hyphens",
+          "The userdata import is missing required authentication"
+        ],
+        "output": [
+          "LANGSMITH_TRACING is set to \"false\" instead of \"true\""
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nfrom google.colab import userdata\nos.environ[\"LANGSMITH_TRACING\"] = \"false\"\nos.environ[\"LANGSMITH_API_KEY\"] = userdata.get(\"LANGSMITH_API_KEY\")\nos.environ[\"LANGSMITH_PROJECT\"] = \"trading-agent\"",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q007_enabling_tracing_configuration_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The reading material explicitly states that LANGSMITH_TRACING must be set to \"true\" to enable tracing. The code currently sets it to \"off\", which prevents activation. Changing \"off\" to \"true\" is the minimal fix that directly addresses the learning outcome—activating the tracing mechanism. No other environment variable mentioned in the reading material controls tracing activation.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code snippet fails to activate tracing. What is the minimal fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Integrating LangSmith with the Trading Agent",
+      "Setting Up LangSmith",
+      "UNDERSTAND",
+      "identify_tracing_activation_mechanism",
+      "Q007_enabling_tracing_configuration_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "7325b145-e75f-4325-bc6d-479c0aa377e4",
+        "wrong_answers": [
+          "Add a new line: os.environ[\"LANGSMITH_ENABLED\"] = \"true\"",
+          "Change LANGSMITH_PROJECT to \"tracing-enabled\"",
+          "Remove the LANGSMITH_API_KEY line and add os.environ[\"LANGSMITH_DEBUG\"] = \"true\""
+        ],
+        "output": [
+          "Change \"off\" to \"true\" in the LANGSMITH_TRACING assignment"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nos.environ[\"LANGSMITH_TRACING\"] = \"off\"\nos.environ[\"LANGSMITH_API_KEY\"] = \"sk-12345abcde\"\nos.environ[\"LANGSMITH_PROJECT\"] = \"trading-agent\"",
+        "default_code": true
+      }
+    ]
+  }
+]

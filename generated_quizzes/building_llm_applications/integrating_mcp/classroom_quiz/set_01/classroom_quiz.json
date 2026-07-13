@@ -1,0 +1,2921 @@
+[
+  {
+    "question_id": "e8b03229-71c6-4ec8-a4bb-814755844740",
+    "question_key": "MCP_001_DEFINITION",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does MCP standardize in AI applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The programming languages used to build AI agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "How AI applications interact with external systems including prompts, tools, and resources",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The database schemas for storing model outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The hardware infrastructure required for running LLMs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MCP standardizes how AI applications interact with external systems by providing a protocol for communication around prompts, tools, and resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cbd74677-16d9-4c73-abda-5672c32edd5f",
+    "question_key": "MCP_002_COMPONENTS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is the correct pairing of MCP component and its role?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP Host maintains a dedicated connection to one MCP server to access tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Server is the application that contains the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Client maintains a dedicated connection to one MCP server to access tools, resources, or prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Server is responsible for managing all connections to external systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The MCP Client maintains a dedicated connection to one MCP server to access tools, resources, or prompts; the MCP Host contains the LLM, and the MCP Server provides external tools and capabilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "21045cbd-3d98-47ce-8b87-07bed4a3ce8d",
+    "question_key": "MCP_003_MULTISERVER_CONFIG",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the purpose of MultiServerMCPClient in LangChain MCP adapters?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To create a single connection to one MCP server at a time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To manage connections to multiple MCP servers simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To convert MCP protocols into REST API endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To store and cache tool definitions locally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MultiServerMCPClient is designed to manage connections to multiple MCP servers simultaneously, allowing agents to access tools from different servers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "637bf964-8e3e-413e-8e45-cc611aa63c19",
+    "question_key": "MCP_004_TRANSPORT_METHODS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which transport method is recommended for local MCP server deployments?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Streamable HTTP with POST requests",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "STDIO using standard input/output streams",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "WebSocket connections over HTTPS",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "gRPC with protocol buffers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "STDIO, which uses standard input/output streams, is the recommended transport method for local deployments, while Streamable HTTP is used for remote server communication.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4e8721b6-0d2f-4fa0-b443-9234255357be",
+    "question_key": "MCP_005_SERVER_SOURCES",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a valid source for locating MCP servers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "OpenAI's official plugin marketplace",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Composio platform",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Local npm package registry only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hugging Face model hub",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Composio is one of the official sources for locating MCP servers, along with Smithery, Pipedream, the MCP GitHub repository, and MCP.so.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "adc43380-062c-4c01-bd31-e5f58e7e8e1c",
+    "question_key": "MCP_006_COMPOSIO_SETUP",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the first step when setting up a Composio MCP server for Tavily Search?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Install the langchain-mcp-adapters package",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Get the Composio MCP server URL for Tavily Search",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Configure the MultiServerMCPClient with HTTP transport",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Create a new LangChain agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The first step in configuring an MCP server with Composio is to get the Composio MCP server URL for the desired tool (Tavily Search), which is then used to configure the MCP Client.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2d937df1-060b-45c4-9e1d-639141d7aef3",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the SkillMap Agent integration with Composio MCP, what information must be provided in the MultiServerMCPClient configuration?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only the server name and the programming language",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The transport method, URL, and optional HTTP headers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The LLM model name and the agent framework version",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The database connection string and authentication tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The MultiServerMCPClient configuration requires the transport method (such as \"http\"), the URL endpoint from Composio, and optionally HTTP headers to be sent with each request.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "72d52f64-e3c6-49b0-aeb5-f18c4008f079",
+    "question_key": "MCP_001_DEFINITION_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes the purpose of MCP in AI applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To establish communication rules for AI applications to interact with external systems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To optimize the speed of LLM inference on GPU hardware",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To replace traditional REST APIs with a proprietary messaging format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To encrypt data transmission between client and server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because MCP is a protocol that standardizes how AI applications interact with external systems by providing a set of rules for communication around prompts, tools, and resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5aeededa-af98-4493-b845-40c5aa2130df",
+    "question_key": "MCP_001_DEFINITION_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP standardizes how AI applications interact with external systems by providing a protocol for communication around \\_\\_\\_\\_\\_\\_\\_, tools, and resources.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "databases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "hardware configurations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "programming languages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that MCP standardizes how AI applications interact with external systems including prompts, tools, and resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "981e64e6-30ee-41bb-b49f-76196363198e",
+    "question_key": "MCP_001_DEFINITION_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP is a protocol that standardizes how AI applications interact with external systems including prompts, tools, and resources.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly defines MCP as a protocol that standardizes how AI applications interact with external systems by providing context on prompts, tools, and resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e20ed3a8-6328-4f3a-bd6f-d205dfd09e1e",
+    "question_key": "MCP_001_DEFINITION_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP is primarily used to optimize the database schemas for storing model outputs in AI applications.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because MCP is not used for database schema optimization. According to the reading material, MCP standardizes how AI applications interact with external systems through communication protocols for prompts, tools, and resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9267e6d-3fe6-4b90-85c0-817bb604bf84",
+    "question_key": "MCP_001_DEFINITION_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: MCP provides a set of rules for communication between AI applications and external systems. Statement II: MCP standardizes the interaction with external systems through prompts, tools, and resources.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements accurately reflect the reading material. Statement I correctly describes MCP as a protocol with a set of rules for communication, and Statement II correctly identifies that MCP standardizes interaction with external systems including prompts, tools, and resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "569a1858-f7be-40ba-a335-2ccaa127e664",
+    "question_key": "MCP_001_DEFINITION_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are aspects that MCP standardizes in AI applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "How AI applications interact with external systems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Communication protocols for prompts and tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Access to resources through standardized rules",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The programming languages used to build agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because the reading material states that MCP standardizes how AI applications interact with external systems including prompts, tools, and resources. OPTION_4 is incorrect as MCP does not standardize programming languages.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bc80beb2-c527-4710-ab7e-ce94b52871bb",
+    "question_key": "MCP_001_DEFINITION_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about MCP?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP stands for Model Context Protocol",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP provides a set of rules for communication between systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP standardizes interaction with prompts, tools, and resources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three statements are true according to the reading material. MCP is indeed the Model Context Protocol, it provides communication rules, and it standardizes how AI applications interact with external systems including prompts, tools, and resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dc24aa77-4adb-43cd-b451-f6d3161a6f74",
+    "question_key": "MCP_001_DEFINITION_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describes what MCP standardizes?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Model Context Protocol",
+        "UNDERSTAND",
+        "understanding_model_context_protocol",
+        "MCP_001_DEFINITION_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The encryption algorithms used for secure data transmission",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The machine learning model architectures and training procedures",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The cloud infrastructure providers for hosting AI applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because none of the given options accurately describe what MCP standardizes. According to the reading material, MCP standardizes how AI applications interact with external systems through communication protocols for prompts, tools, and resources—not encryption, model architectures, or infrastructure providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3efd6219-58c4-48ff-a480-44532d7f5f85",
+    "question_key": "MCP_002_COMPONENTS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary responsibility of the MCP Host in the Model Context Protocol architecture?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The application that contains the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "External system that provides tools and capabilities",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Maintains connection to access tools and resources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Manages HTTP POST requests between servers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The MCP Host is the application that contains the LLM, distinguishing it from the MCP Server which provides external tools and the MCP Client which maintains connections to servers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2d1ad517-4b43-4c8b-8b0f-35c6232224ed",
+    "question_key": "MCP_002_COMPONENTS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The \\_\\_\\_\\_\\_\\_\\_ is responsible for maintaining a dedicated connection to one MCP server to access tools, resources, or prompts",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP Client",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Host",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MultiServerMCPClient",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The MCP Client maintains a dedicated connection to one MCP server to access tools, resources, or prompts, as stated in the core components definition.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2365d031-60ca-4ebe-bfac-637178cad916",
+    "question_key": "MCP_002_COMPONENTS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The MCP Server provides external tools and capabilities that an agent can use, such as Google Drive, Slack, or LinkedIn",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. The MCP Server is an external system that provides tools and capabilities that the agent can use, with examples including Google Drive, Slack, and LinkedIn.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4ff4249d-0beb-4250-9837-84228318552d",
+    "question_key": "MCP_002_COMPONENTS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The MCP Host is responsible for maintaining a dedicated connection to MCP servers to access tools and resources",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. The MCP Client, not the MCP Host, maintains a dedicated connection to MCP servers. The MCP Host is the application that contains the LLM.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9e83c919-16e2-4d6b-8fea-bec7126ed1e3",
+    "question_key": "MCP_002_COMPONENTS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The MCP Client maintains connections to access tools and resources from MCP servers. Statement II: The MCP Host provides external tools and capabilities to the agent",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. The MCP Client maintains connections to access tools and resources. Statement II is incorrect because the MCP Server, not the MCP Host, provides external tools and capabilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ba838033-5af7-451f-a0d1-84af24166470",
+    "question_key": "MCP_002_COMPONENTS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe MCP core components?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP Client maintains a dedicated connection to one MCP server",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Host is the application that contains the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Server provides external tools and capabilities",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Protocol defines set of rules for communication",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All options correctly describe MCP core components. The MCP Client maintains connections, the MCP Host contains the LLM, the MCP Server provides tools, and the MCP Protocol defines communication rules.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f39841a-0f91-43ea-98c4-1214d4030ca7",
+    "question_key": "MCP_002_COMPONENTS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a correct description of an MCP core component?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP Client maintains a dedicated connection to access tools and resources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Host is the application that contains the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Server provides external tools and capabilities like Google Drive",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options correctly describe MCP core components as defined in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5822341d-3219-4748-87b8-1351cb760464",
+    "question_key": "MCP_002_COMPONENTS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a core component of the Model Context Protocol?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Core Components",
+        "UNDERSTAND",
+        "identifying_mcp_core_components",
+        "MCP_002_COMPONENTS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP Router",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Gateway",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP Orchestrator",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are core components of MCP. The actual core components are MCP Host, MCP Client, and MCP Server.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5f966c8e-b0c0-4dd2-8333-7d93c549c218",
+    "question_key": "MCP_003_MULTISERVER_CONFIG_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which class from langchain-mcp-adapters is used to handle connections to multiple MCP servers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "SingleServerMCPClient",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MultiServerMCPClient",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCPConnectionManager",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCPServerAdapter",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MultiServerMCPClient is the class provided by langchain-mcp-adapters that manages connections to multiple MCP servers simultaneously, as stated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91800f41-f4b0-4d03-bc04-bc528f23482d",
+    "question_key": "MCP_003_MULTISERVER_CONFIG_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The \\_\\_\\_\\_\\_\\_\\_ class from langchain-mcp-adapters allows agents to manage connections to multiple MCP servers at the same time.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MultiServerMCPClient",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "SingleMCPConnection",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCPServerPool",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ToolConnectionManager",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MultiServerMCPClient is the correct fill-in, as it is explicitly designed to manage connections to multiple MCP servers simultaneously according to the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2b07648a-05b3-4192-b145-671a2825ca37",
+    "question_key": "MCP_003_MULTISERVER_CONFIG_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MultiServerMCPClient is designed to maintain connections to multiple MCP servers at the same time.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. The reading material explicitly states that MultiServerMCPClient manages connections to multiple MCP servers simultaneously.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "20887983-dce2-4ab2-a3bf-88ed47ff9bbd",
+    "question_key": "MCP_003_MULTISERVER_CONFIG_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MultiServerMCPClient can only establish a single connection to one MCP server at a time.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. MultiServerMCPClient is specifically designed to manage connections to multiple MCP servers simultaneously, not just one.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "12fef272-8ae0-4dfd-a377-c898e796b8f2",
+    "question_key": "MCP_003_MULTISERVER_CONFIG_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: MultiServerMCPClient is part of the langchain-mcp-adapters package. Statement II: MultiServerMCPClient can only connect to a single MCP server at any given time.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. MultiServerMCPClient is indeed part of langchain-mcp-adapters, but Statement II is false because it manages connections to multiple servers simultaneously, not just one.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ec32eaf3-b7cd-4b32-afe1-5b1dac3d5b76",
+    "question_key": "MCP_003_MULTISERVER_CONFIG_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about MultiServerMCPClient? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is provided by the langchain-mcp-adapters package",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It manages connections to multiple MCP servers simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It converts MCP protocols into REST API endpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It initializes with a dictionary defining connection details",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. MultiServerMCPClient is from langchain-mcp-adapters, manages multiple server connections, and initializes with a dictionary of connection details. OPTION_3 is incorrect as it does not convert protocols.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e5c1b184-bd8e-4213-b405-baa569b799f5",
+    "question_key": "MCP_003_MULTISERVER_CONFIG_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about MultiServerMCPClient are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is imported from langchain_mcp_adapters.client",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It accepts a dictionary with server configuration details",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It enables agents to access tools from multiple MCP servers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. MultiServerMCPClient is imported from langchain_mcp_adapters.client, accepts a dictionary defining connection details for servers, and enables agents to access tools from multiple MCP servers simultaneously.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2268808c-cb9d-47b6-b036-899aeb60ba62",
+    "question_key": "MCP_003_MULTISERVER_CONFIG_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a function of MultiServerMCPClient?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Configuring the MCP Client",
+        "UNDERSTAND",
+        "configuring_multiserver_mcp_client",
+        "MCP_003_MULTISERVER_CONFIG_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It compiles MCP server code into executable binaries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It encrypts all communication between client and server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically generates MCP server definitions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options correctly describe MultiServerMCPClient. It does not compile code, automatically encrypt communication, or generate server definitions. Its actual function is to manage connections to multiple MCP servers simultaneously.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f007336c-2b9a-4c37-94b4-2b528b6226ad",
+    "question_key": "MCP_004_TRANSPORT_METHODS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When configuring an MCP server for remote communication, which transport method should be used?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Streamable HTTP with POST requests",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "STDIO using standard input/output streams",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Direct socket connections without protocols",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "File-based inter-process communication",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Streamable HTTP with POST requests is the transport method used for remote MCP server communication, while STDIO is reserved for local deployments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "83a69ba5-ba56-49b6-82c8-f49310ea2d55",
+    "question_key": "MCP_004_TRANSPORT_METHODS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP supports two primary ways to communicate with an MCP server: Streamable HTTP and \\_\\_\\_\\_\\_\\_\\_, which uses standard input/output streams for local deployments.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "STDIO",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "WebSocket",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "gRPC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "TCP/IP",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "STDIO is the correct transport method that uses standard input/output streams and is recommended for local MCP server deployments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "16fd9ca4-37ab-4f7c-84bc-85d9ae60d5b6",
+    "question_key": "MCP_004_TRANSPORT_METHODS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "STDIO is the recommended transport method for local MCP server deployments.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. According to the material, STDIO, which uses standard input/output streams, is recommended for local deployments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "988ab526-8435-44ee-b06c-c412f7b27465",
+    "question_key": "MCP_004_TRANSPORT_METHODS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Streamable HTTP is the recommended transport method for local MCP server deployments.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Streamable HTTP is used for remote server communication, while STDIO is the recommended method for local deployments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eeefdd49-992e-4998-aad9-f8ac03b55ae1",
+    "question_key": "MCP_004_TRANSPORT_METHODS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Streamable HTTP uses HTTP POST requests for client-to-server communication. Statement II: STDIO is recommended for local MCP server deployments.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. Statement I accurately describes Streamable HTTP, and Statement II correctly identifies STDIO as the recommended transport for local deployments.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "567ec9fc-c918-4006-b945-702fbc11a03d",
+    "question_key": "MCP_004_TRANSPORT_METHODS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about MCP transport methods are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "STDIO uses standard input/output streams for communication",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Streamable HTTP is suitable for remote server communication",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "STDIO is recommended for local deployments",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Streamable HTTP requires WebSocket connections",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are correct. STDIO uses standard input/output streams and is recommended for local deployments, while Streamable HTTP is used for remote communication. Option 4 is incorrect because Streamable HTTP uses HTTP POST requests, not WebSocket connections.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c66907c3-1260-454c-9658-9033a3dc257b",
+    "question_key": "MCP_004_TRANSPORT_METHODS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid transport methods for MCP server communication?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Streamable HTTP using HTTP POST requests",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "STDIO using standard input/output streams",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Streamable HTTP and STDIO are valid MCP transport methods",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. Streamable HTTP and STDIO are the two primary transport methods supported by MCP, with each suited to different deployment scenarios.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9c30d3de-b780-49f9-9802-13719c218ffc",
+    "question_key": "MCP_004_TRANSPORT_METHODS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a transport method supported by MCP?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Ways to Integrate MCP Servers",
+        "UNDERSTAND",
+        "distinguishing_mcp_transport_methods",
+        "MCP_004_TRANSPORT_METHODS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Bluetooth Low Energy for wireless communication",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "NFC for near-field data transfer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Morse code over radio frequencies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are valid MCP transport methods. The material specifies that MCP supports only Streamable HTTP and STDIO as primary transport methods.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1a21d246-41e4-4f36-af7b-e71be948d693",
+    "question_key": "MCP_005_SERVER_SOURCES_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the reading material, which platform provides MCP servers to connect tools to an agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Composio",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Docker Hub",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AWS Marketplace",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Azure DevOps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Composio is explicitly identified in the reading material as a platform that provides MCP servers to connect tools to an agent. The other options are not mentioned as MCP server sources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "63c924d1-e41c-4e18-bc18-9479445d3998",
+    "question_key": "MCP_005_SERVER_SOURCES_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP servers can be located from multiple sources including Smithery, Pipedream, the MCP GitHub repository, MCP.so, and \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Composio",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "OpenAI Plugin Store",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hugging Face Hub",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "npm Registry",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Composio is listed in the reading material as one of the valid sources for locating MCP servers, completing the list of official MCP server sources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0e45b1e-57f8-408a-9348-fdae2ead6b2f",
+    "question_key": "MCP_005_SERVER_SOURCES_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Smithery is a valid source for locating MCP servers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. The reading material explicitly lists Smithery as one of the official sources for locating MCP servers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7022013a-7f6e-42af-8cf5-c0e7a034a7d8",
+    "question_key": "MCP_005_SERVER_SOURCES_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "OpenAI's official plugin marketplace is mentioned as a valid source for locating MCP servers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. The reading material does not mention OpenAI's plugin marketplace as a source for MCP servers. The actual sources listed are Composio, Smithery, Pipedream, the MCP GitHub repository, and MCP.so.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b4aed017-762a-4393-8210-f52eccb46163",
+    "question_key": "MCP_005_SERVER_SOURCES_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Pipedream is a valid source for locating MCP servers. Statement II: Local npm package registry is the only way to access MCP servers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct—Pipedream is explicitly listed as a valid source for MCP servers. Statement II is false—the reading material lists multiple sources including Composio, Smithery, Pipedream, MCP GitHub repository, and MCP.so, not just npm registry.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5bf31387-4c27-4d91-943a-b6a31353da4a",
+    "question_key": "MCP_005_SERVER_SOURCES_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid sources for locating MCP servers? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Composio",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Smithery",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCP.so",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Local npm package registry only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Composio, Smithery, and MCP.so are all explicitly listed in the reading material as valid sources for locating MCP servers. Local npm package registry only is incorrect because the material lists multiple diverse sources, not just npm.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d8fc2abd-05ae-4c6e-ab64-75f849d756ef",
+    "question_key": "MCP_005_SERVER_SOURCES_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are sources for locating MCP servers according to the reading material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Composio platform",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Smithery",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Pipedream",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. The reading material explicitly lists Composio, Smithery, and Pipedream as valid sources for locating MCP servers, along with the MCP GitHub repository and MCP.so.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8968d64f-cc7a-418d-9a03-e48ddc49d285",
+    "question_key": "MCP_005_SERVER_SOURCES_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a source for locating MCP servers according to the reading material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "MCP Servers List",
+        "UNDERSTAND",
+        "locating_mcp_servers_from_sources",
+        "MCP_005_SERVER_SOURCES_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "OpenAI's official plugin marketplace",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Docker Hub's MCP registry",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AWS Lambda function library",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are valid sources for MCP servers. The reading material lists Composio, Smithery, Pipedream, the MCP GitHub repository, and MCP.so as the actual sources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b97d1891-a405-438d-8f6a-d37bb5404b9f",
+    "question_key": "MCP_006_COMPOSIO_SETUP_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When setting up a Composio MCP server for Tavily Search, which action must you complete before configuring the MultiServerMCPClient?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Obtain the HTTP endpoint URL from the Composio dashboard",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Install the langchain-mcp-adapters package locally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Define the transport protocol as STDIO",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Create a new agent in LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Before configuring the MultiServerMCPClient, you must first get the Composio MCP server URL for Tavily Search from the Composio dashboard, which is then used in the client configuration.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "17d2887d-e80c-4df5-b6df-e1ccf4671e57",
+    "question_key": "MCP_006_COMPOSIO_SETUP_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The first step in configuring a Composio MCP server for Tavily Search is to \\_\\_\\_\\_\\_\\_\\_ from the Composio dashboard.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "get the Composio MCP server URL for Tavily Search",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "install the langchain-mcp-adapters package",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "select Dedicated Server and create a new server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "connect your Tavily API key to the account",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Getting the Composio MCP server URL for Tavily Search is the first step, which is then used to configure the MCP Client with the appropriate HTTP endpoint.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0cd971f8-dd32-4c39-8844-74a9c7bb63c8",
+    "question_key": "MCP_006_COMPOSIO_SETUP_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "To set up a Composio MCP server for Tavily Search, you must first obtain the Composio MCP server URL from the Composio dashboard.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. According to the material, the first step in configuring an MCP server with Composio is to get the Composio MCP server URL for Tavily Search, which is essential before configuring the MCP Client.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "987a8d84-8dc8-4c8a-8fe8-06a7fddfd67f",
+    "question_key": "MCP_006_COMPOSIO_SETUP_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The first step in setting up a Composio MCP server for Tavily Search is to install the langchain-mcp-adapters package.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Installing langchain-mcp-adapters is a prerequisite step done before setting up Composio, but it is not the first step of configuring the Composio MCP server itself. The first step is to get the Composio MCP server URL for Tavily Search.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "55bac81a-3d7d-4475-a590-9cfc43ed9e4b",
+    "question_key": "MCP_006_COMPOSIO_SETUP_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The first step in setting up a Composio MCP server for Tavily Search is to get the Composio MCP server URL. Statement II: After obtaining the URL, you must immediately install the langchain-mcp-adapters package.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true—getting the Composio MCP server URL is the first step in configuring the server. Statement II is false because langchain-mcp-adapters should be installed before setting up Composio, not after obtaining the URL.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9741b69-b9d1-4553-abed-db4cf8faa483",
+    "question_key": "MCP_006_COMPOSIO_SETUP_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are part of the process for setting up a Composio MCP server for Tavily Search? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Get the Composio MCP server URL for Tavily Search",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Go to MCP Composio dashboard and login",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Select Dedicated Server and create server for Tavily",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Use STDIO transport for all deployments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. These are all steps mentioned in the material for setting up a Composio MCP server. OPTION_4 is incorrect because STDIO is recommended for local deployments, not all deployments; HTTP is also a primary communication method supported by MCP.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f20c0863-b8be-466a-ba49-39173bb5a312",
+    "question_key": "MCP_006_COMPOSIO_SETUP_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following steps are involved in setting up a Composio MCP server for Tavily Search?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Get the Composio MCP server URL for Tavily Search",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Login to the Composio dashboard and navigate to MCP Configs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connect your Tavily API key to the account",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three steps—getting the URL, logging into the dashboard and accessing MCP Configs, and connecting the Tavily API key—are part of the complete process for setting up a Composio MCP server for Tavily Search as described in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4882f42e-6c98-4a94-be9c-47113fa0d87f",
+    "question_key": "MCP_006_COMPOSIO_SETUP_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is the first step when setting up a Composio MCP server for Tavily Search?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Using Composio for MCP Servers",
+        "UNDERSTAND",
+        "setting_up_composio_mcp_server",
+        "MCP_006_COMPOSIO_SETUP_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Download the Composio source code from GitHub",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Configure the MultiServerMCPClient with STDIO transport",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Create a new Python virtual environment for the project",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the given options represent the actual first step. According to the material, the first step is to get the Composio MCP server URL for Tavily Search from the Composio dashboard, which is not listed in the other options.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dc78f36c-3287-4617-a553-2af7dbd11c47",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When configuring MultiServerMCPClient for the SkillMap Agent, which of the following is NOT a required configuration parameter?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The database connection string for the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The transport method such as HTTP or STDIO",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The URL endpoint of the MCP server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Optional HTTP headers for requests",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the database connection string is not part of MultiServerMCPClient configuration. The required parameters are the transport method, URL endpoint, and optionally HTTP headers as shown in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fa4521bd-2737-49f7-b578-8a346975f05f",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The `langchain-mcp-adapters` package provides \\_\\_\\_\\_\\_\\_\\_ to manage simultaneous connections to multiple MCP servers in the SkillMap Agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MultiServerMCPClient",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "SingleServerMCPConnection",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCPServerManager",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChainMCPAdapter",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states that `langchain-mcp-adapters` provides `MultiServerMCPClient` to manage connections to MCP servers simultaneously.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d2c24b65-50b0-4953-9977-8bdb4969602f",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The MultiServerMCPClient configuration requires specifying a transport method and a URL endpoint for each MCP server connection.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material demonstrates that MultiServerMCPClient configuration requires both the transport method (such as \"http\") and the URL endpoint from Composio for each server connection.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "67327ed1-81e4-4d84-8980-f2ffe5d8544a",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "STDIO is the only communication method supported by MCP servers for integrating with the SkillMap Agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The material states that MCP supports two primary ways to communicate with MCP servers: Streamable HTTP and STDIO, not only STDIO.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "014684b7-c05f-4403-8665-50f00aaab75e",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Composio is a platform that provides MCP servers to connect tools to the agent. Statement II: HTTP headers are mandatory parameters in MultiServerMCPClient configuration.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true—Composio is described as a platform providing MCP servers. Statement II is false because the material indicates HTTP headers are optional, not mandatory.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4926904e-029d-49ef-ab01-fbd6d8df3935",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid sources for obtaining MCP servers? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Composio platform",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Smithery",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The official MCP GitHub repository",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Local file system only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. The material lists Composio, Smithery, Pipedream, the official MCP GitHub repository, and MCP.so as valid sources for MCP servers. OPTION_4 is incorrect because MCP servers are available from multiple online platforms, not just the local file system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3b9b7958-5606-4dfa-8d67-671535bebc54",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are components of the Model Context Protocol (MCP)?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Model refers to LLMs and AI Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context refers to information on how and when to use tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Protocol refers to the set of rules for communication",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three components are accurately described in the material: Model encompasses LLMs and AI Agents, Context provides information on tool usage, and Protocol defines communication rules.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "728cecd9-f96b-4695-883e-5dedcbde6883",
+    "question_key": "MCP_007_SKILLMAP_INTEGRATION_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a characteristic of MultiServerMCPClient configuration?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Integrate external tools using MCP",
+        "Integrating MCP in SkillMap Agent",
+        "UNDERSTAND",
+        "integrating_mcp_in_skillmap_agent",
+        "MCP_007_SKILLMAP_INTEGRATION_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires the LLM model version number",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It needs the agent's machine learning framework type",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It mandates the user's authentication password",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the given options describe actual characteristics of MultiServerMCPClient configuration. The material specifies that configuration requires transport method, URL, and optional HTTP headers—not model version, framework type, or user passwords.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

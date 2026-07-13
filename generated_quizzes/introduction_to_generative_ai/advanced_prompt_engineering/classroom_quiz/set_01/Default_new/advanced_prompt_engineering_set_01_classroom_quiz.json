@@ -1,0 +1,3730 @@
+[
+  {
+    "question_id": "683cf34a-96f4-430a-b946-4c400b04d5f8",
+    "question_key": "Q002_APPLY_ZEROSHOT",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "[EDITED@RUBRIC] [EDITED@GEN] Which scenario is most appropriate for using zero-shot prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Zero-shot Prompting",
+        "APPLY",
+        "applying_zero_shot_prompting",
+        "Q002_APPLY_ZEROSHOT"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A task requiring a specialized domain-specific pattern that needs multiple examples to establish consistency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A straightforward classification task where the AI has likely seen similar examples during training and you need a quick response",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A complex multi-step reasoning problem that requires the model to show its work before providing an answer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A task where you need to establish a very specific output format that the model has never encountered before",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Zero-shot prompting is best used when the task is straightforward, the AI has likely seen similar examples during training, and you need a quick response without providing any examples.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "de0cd508-5e1f-4a88-945c-0de9aec27b81",
+    "question_key": "Q003_APPLY_ONESHOT",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When should one-shot prompting be preferred over zero-shot prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "One-shot Prompting",
+        "APPLY",
+        "applying_one_shot_prompting",
+        "Q003_APPLY_ONESHOT"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "When you want to reduce the number of tokens used in your prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When you need a specific format or when the pattern is simple but requires an example to guide the model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "When the task involves highly specialized knowledge that only multiple examples can teach",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When you want to force the model to ignore its training data and follow only your instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "One-shot prompting is used when you need a specific format or when the pattern is simple but needs an example for the model to imitate and complete the task more effectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0004ac9-7e62-468f-acc9-906d7721544c",
+    "question_key": "Q004_APPLY_FEWSHOT",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does few-shot prompting differ from one-shot prompting in terms of its effect on model performance?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Few-shot Prompting",
+        "APPLY",
+        "applying_few_shot_prompting",
+        "Q004_APPLY_FEWSHOT"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Few-shot prompting uses fewer tokens, making it more efficient than one-shot prompting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Few-shot prompting provides multiple examples of the desired pattern, which increases the chance that the model follows the pattern consistently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Few-shot prompting eliminates the need for the model to understand the task context",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Few-shot prompting works only for simple tasks, whereas one-shot prompting handles complex tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Few-shot prompting is similar to one-shot but provides multiple examples of the desired pattern, which increases the likelihood that the model will follow the pattern correctly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "50f6c30e-ef40-41ce-a203-930c10802071",
+    "question_key": "Q005_APPLY_COT",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "For which type of task is Chain-of-Thought prompting most beneficial?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Chain-of-Thought",
+        "APPLY",
+        "applying_chain_of_thought",
+        "Q005_APPLY_COT"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Simple classification tasks where the model only needs to choose between two predefined categories",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Complex problems involving multi-step reasoning where the model must show its thinking process before providing a final answer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Tasks that require the model to generate creative content without any logical structure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Straightforward factual recall questions where the answer is a single word or number",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Chain-of-Thought is designed to guide the LLM to think step-by-step and produce reasoning steps before giving the final answer, enhancing output particularly for complex tasks involving multi-step reasoning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b51350a9-3a3b-46ff-a07d-819fcd815316",
+    "question_key": "Q006_RECOGNIZE_CUTOFF",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the knowledge cutoff limitation of an LLM mean?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Knowledge Cutoff",
+        "UNDERSTAND",
+        "recognizing_knowledge_cutoff_limitation",
+        "Q006_RECOGNIZE_CUTOFF"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The model can only process a limited number of words in a single prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model has been trained on data up to a certain date and does not know anything that happened after that date by default",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The model cannot generate responses longer than a specific character limit",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model loses information as it processes longer conversations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs are trained on data up to a certain date called the knowledge cutoff, and they do not know anything that happened after that date by default.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2d2faaeb-0a71-4a87-bcfd-eaeda8b6d944",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is hallucination in the context of large language models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Hallucination",
+        "UNDERSTAND",
+        "recognizing_hallucination_limitation",
+        "Q007_RECOGNIZE_HALLUCINATION"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The model's tendency to repeat the same response multiple times",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model generating incorrect or confusing information that does not match the facts or the given input",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The model's inability to process visual information alongside text",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model refusing to answer questions that are outside its training domain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hallucination occurs when an AI produces wrong or confusing information that does not match the facts or the given input.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b181efad-e019-4ca7-b913-e620b47b1296",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does it mean that LLMs are `passive`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering and LLM Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "recognize_llm_passivity",
+        "Q008_RECOGNIZE_PASSIVITY"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They cannot generate text as quickly as other AI systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They only respond when given a prompt and do not take actions on their own",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They are unable to learn from user interactions during a conversation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They cannot be used for real-time applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs are passive because they do not take actions on their own; they only respond when given a prompt such as a question or command.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "87435207-2d0c-468f-b490-091e08b91645",
+    "question_key": "Q009_CHOOSE_TECHNIQUE",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "You need to extract sentiment from customer reviews with a consistent format across many outputs, and the task involves recognizing subtle domain-specific language patterns. Which prompting technique should you use?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Choosing Appropriate Techniques",
+        "APPLY",
+        "choosing_appropriate_prompting_technique",
+        "Q009_CHOOSE_TECHNIQUE"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Zero-shot prompting, because it requires no examples and is the fastest approach",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "One-shot prompting, because a single example is sufficient for any formatting task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Few-shot prompting, because the task involves a complex pattern and requires consistent formatting across multiple outputs with specialized knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Chain-of-Thought prompting, because it always produces the most accurate results regardless of task type",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Few-shot prompting is best for tasks involving a more complex pattern, requiring consistent formatting across multiple outputs, and needing specialized or domain-specific knowledge.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "954ff362-971c-4c41-be9c-cfedd1889601",
+    "question_key": "Q002_APPLY_ZEROSHOT_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When would zero-shot prompting be the least suitable choice?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply understanding of zero-shot prompting to identify inappropriate use cases",
+        "Q002_APPLY_ZEROSHOT_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A task requiring consistent formatting with specialized domain knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A straightforward sentiment classification task needing quick results",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A simple summarization task on common topics the model has seen",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A basic question answering task on frequently discussed subjects",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because zero-shot prompting is unsuitable for tasks requiring consistent formatting with specialized domain knowledge—these require few-shot prompting with multiple examples. The other options describe straightforward tasks where zero-shot prompting works well.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "60c781d9-47bc-48b7-9cf4-a97367301e63",
+    "question_key": "Q002_APPLY_ZEROSHOT_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Zero-shot prompting is best used when the task is \\_\\_\\_\\_\\_\\_\\_ and the AI has likely seen similar examples during training without needing any provided examples.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Zero-shot Prompting",
+        "UNDERSTAND",
+        "applying_zero_shot_prompting",
+        "Q002_APPLY_ZEROSHOT_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "straightforward",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "complex and multi-step",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "domain-specific and specialized",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "requiring a unique output format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material states that zero-shot prompting is best when \"the task is straightforward\" and \"the AI likely has seen similar examples during training.\" Complex, domain-specific, or uniquely formatted tasks require other prompting techniques.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "648b9790-0ba5-499c-a02a-ca367001e3ba",
+    "question_key": "Q002_APPLY_ZEROSHOT_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer needs to classify customer feedback as positive, negative, or neutral without providing any examples. Is zero-shot prompting the appropriate technique for this task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply zero-shot prompting to appropriate real-world scenarios",
+        "Q002_APPLY_ZEROSHOT_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Zero-shot prompting is appropriate for this task because sentiment classification is straightforward, the model has likely encountered similar examples during training, and a quick response is needed—all conditions where zero-shot prompting works well.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fc0f1e4b-a4b7-4623-8f94-d5f2364ddf2e",
+    "question_key": "Q002_APPLY_ZEROSHOT_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Zero-shot prompting is the best choice when you need to establish a specific output format for a specialized domain that the model has never encountered before.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Distinguish between zero-shot and few-shot prompting based on task requirements",
+        "Q002_APPLY_ZEROSHOT_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Zero-shot prompting is not suitable for establishing specific formats in unfamiliar domains. Few-shot prompting, which provides multiple examples, is the appropriate technique for tasks requiring consistent formatting with specialized domain knowledge.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "68418751-0b12-4602-8949-51df552232e3",
+    "question_key": "Q002_APPLY_ZEROSHOT_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Zero-shot prompting instructs an LLM to perform a task without providing any examples. Statement II: Zero-shot prompting requires the model to have encountered similar patterns during its training data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Understand the defining characteristics and conditions for zero-shot prompting success",
+        "Q002_APPLY_ZEROSHOT_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are accurate. Statement I correctly defines zero-shot prompting as performing a task without examples. Statement II correctly identifies a key condition for zero-shot success—the model must have seen similar examples during training to perform well without explicit guidance.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "70a76f6a-5986-478d-a098-89631d5ff2e7",
+    "question_key": "Q002_APPLY_ZEROSHOT_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are appropriate use cases for zero-shot prompting? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Zero-shot Prompting",
+        "APPLY",
+        "applying_zero_shot_prompting",
+        "Q002_APPLY_ZEROSHOT_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Classifying a review as positive or negative when you need a quick response",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Summarizing a paragraph on a common topic the model has seen during training",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Establishing a specific output format the model has never encountered before",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Performing a straightforward task without providing any examples",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because they describe straightforward tasks where zero-shot prompting is appropriate. OPTION_3 is incorrect because establishing a specific new format requires one-shot or few-shot prompting with examples to guide the model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fb949d2b-89da-4b26-9738-ca2934bf2d60",
+    "question_key": "Q002_APPLY_ZEROSHOT_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of zero-shot prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Understand the defining characteristics of zero-shot prompting",
+        "Q002_APPLY_ZEROSHOT_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It instructs an LLM to perform a task without providing any examples",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is best used when the task is straightforward and quick response is needed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It works well when the AI has likely seen similar examples during training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are complete and independently accurate characteristics of zero-shot prompting. The technique performs no examples, works best for straightforward tasks, and relies on the model having encountered similar patterns during training.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f3af25cf-34ef-4b8a-933e-040f9df2e0f3",
+    "question_key": "Q002_APPLY_ZEROSHOT_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A company needs to extract structured data from legal contracts with domain-specific terminology and consistent output formatting. Which of the following best describes why zero-shot prompting would be unsuitable?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "ANALYZE",
+        "Analyze task requirements to determine when zero-shot prompting is inappropriate",
+        "Q002_APPLY_ZEROSHOT_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Zero-shot prompting cannot process text longer than a few sentences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Zero-shot prompting requires the model to have prior knowledge of legal terminology",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Zero-shot prompting cannot establish consistent formatting for specialized domains",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Zero-shot prompting is unsuitable because it cannot reliably establish consistent formatting for specialized domains like legal contracts. Few-shot prompting with multiple examples is the appropriate technique for this task.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aa42853f-81e6-42f0-8b48-da7aa3b433b2",
+    "question_key": "Q002_APPLY_ZEROSHOT_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "[EDITED@VAR] Match each prompting scenario with the most appropriate technique.\n**Scenarios**\nA. A straightforward classification task needing quick results\nB. A task requiring consistent formatting across multiple outputs\nC. A complex problem requiring step-by-step reasoning\n**Techniques**\n1. Few-shot prompting\n2. Zero-shot prompting\n3. Chain-of-Thought prompting",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply prompting techniques to appropriate scenarios",
+        "Q002_APPLY_ZEROSHOT_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Scenario A matches zero-shot prompting (2) for straightforward tasks needing quick results. Scenario B matches few-shot prompting (1) because consistent formatting requires multiple examples. Scenario C matches chain-of-thought (3) because complex problems need step-by-step reasoning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "218f6a78-974b-4f2f-84cb-e0a75cc13f4a",
+    "question_key": "Q003_APPLY_ONESHOT_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In which scenario would one-shot prompting be most appropriate to use?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply one-shot prompting to appropriate scenarios",
+        "Q003_APPLY_ONESHOT_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "You need the model to follow a specific format by seeing one example",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "You want to test whether the model can perform a task without guidance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "You need to teach the model multiple complex patterns requiring training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "You want to bypass the model's knowledge cutoff limitation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. One-shot prompting is appropriate when you need a specific format or when a simple pattern requires a single example to guide the model to imitate and complete the task effectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a9693033-b25a-4f97-bc79-775b82aa4820",
+    "question_key": "Q003_APPLY_ONESHOT_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "One-shot prompting involves providing \\_\\_\\_\\_\\_\\_\\_ to the model so it has something to imitate in order to complete the task more effectively.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Understand the defining characteristic of one-shot prompting",
+        "Q003_APPLY_ONESHOT_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "a single example",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "multiple examples",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "detailed instructions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "step-by-step guidance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. One-shot prompting is defined as providing a single example to the model to help it imitate and complete the task more effectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "19216d04-30ce-47b7-884d-432e8e8f5421",
+    "question_key": "Q003_APPLY_ONESHOT_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A customer service team needs to generate responses in a specific friendly tone. After showing the model one example of the desired tone, the model can generate similar responses. Is one-shot prompting suitable for this task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply one-shot prompting to real-world formatting scenarios",
+        "Q003_APPLY_ONESHOT_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. One-shot prompting is suitable because the task requires a specific format (friendly tone) and a single example can effectively guide the model to imitate that pattern.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d8adfc86-895f-49ca-bc8c-877b731177ae",
+    "question_key": "Q003_APPLY_ONESHOT_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "One-shot prompting requires providing multiple examples to the model in order to establish a reliable pattern for task completion.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Distinguish between one-shot and few-shot prompting",
+        "Q003_APPLY_ONESHOT_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. One-shot prompting involves providing only a single example, not multiple examples. Providing multiple examples is the defining characteristic of few-shot prompting, not one-shot prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "21c0c2d8-7ffb-40b6-9df0-0ecb55581e00",
+    "question_key": "Q003_APPLY_ONESHOT_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: One-shot prompting provides a single example to help the model imitate the desired pattern. Statement II: One-shot prompting is best used when you need to establish a specific format or simple pattern with one guiding example.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Understand the characteristics and appropriate use cases for one-shot prompting",
+        "Q003_APPLY_ONESHOT_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Both statements are accurate. Statement I correctly defines one-shot prompting as providing a single example. Statement II correctly identifies when one-shot prompting is best used—for specific formats or simple patterns that need one example to guide the model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4c0be484-e3b9-4d98-ac23-64a605feeabc",
+    "question_key": "Q003_APPLY_ONESHOT_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid use cases for one-shot prompting? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "One-shot Prompting",
+        "APPLY",
+        "applying_one_shot_prompting",
+        "Q003_APPLY_ONESHOT_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "When you need the model to follow a specific format with one guiding example",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "When a simple pattern requires an example to guide the model effectively",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "When the task is straightforward and requires no examples at all",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When you want to help the model imitate a desired output style",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct use cases for one-shot prompting as described in the material. Option 3 is incorrect because tasks that require no examples at all are best handled with zero-shot prompting, not one-shot prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "04f1377d-d25e-4cbe-b024-34bb04b35658",
+    "question_key": "Q003_APPLY_ONESHOT_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about one-shot prompting are accurate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Understand the defining characteristics of one-shot prompting",
+        "Q003_APPLY_ONESHOT_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "One-shot prompting provides a single example for the model to imitate",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "One-shot prompting is useful when you need a specific format or pattern",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "One-shot prompting helps the model complete tasks more effectively with one guiding example",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are complete and independently accurate. One-shot prompting provides a single example, is useful for specific formats, and helps the model complete tasks effectively by providing one guiding example.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b64d54c2-e89f-4521-932e-03344a71b4e0",
+    "question_key": "Q003_APPLY_ONESHOT_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following scenarios would require a different prompting technique than one-shot?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "ANALYZE",
+        "Analyze task complexity to determine when one-shot prompting is insufficient",
+        "Q003_APPLY_ONESHOT_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A task with a simple, straightforward pattern that needs one example",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A complex pattern requiring multiple examples to establish consistency",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A specific output format where one example can guide the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Complex patterns requiring multiple examples to establish consistency require few-shot prompting, not one-shot. One-shot is appropriate for simple patterns with one example, while few-shot is needed for complex patterns requiring multiple examples.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a3665fd7-a34c-4b8f-b404-a9a8c8b43c41",
+    "question_key": "Q003_APPLY_ONESHOT_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each prompting technique with its primary use case.\n**Techniques**\nA. Zero-shot prompting\nB. One-shot prompting\nC. Few-shot prompting\n**Use Cases**\n1. Task is straightforward and AI has seen similar examples during training\n2. Need a specific format or simple pattern with one example\n3. Task involves complex pattern requiring multiple examples",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply prompting techniques to appropriate use cases",
+        "Q003_APPLY_ONESHOT_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Zero-shot (A) matches use case 1 for straightforward tasks. One-shot (B) matches use case 2 for specific formats with one example. Few-shot (C) matches use case 3 for complex patterns requiring multiple examples.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6dd7c973-f58d-44be-a35e-4c5e89508a55",
+    "question_key": "Q004_APPLY_FEWSHOT_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When should you choose few-shot prompting over one-shot prompting for an LLM task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Few-shot Prompting",
+        "APPLY",
+        "applying_few_shot_prompting",
+        "Q004_APPLY_FEWSHOT_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "When the task involves a complex pattern and you need consistent formatting across multiple outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "When you want to reduce the total number of tokens sent to the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When the task is straightforward and the AI has likely seen similar examples during training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When you need the model to take independent actions without waiting for user input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because few-shot prompting is best used when the task involves a more complex pattern and you need consistent formatting across multiple outputs, as stated in the reading material's comparison table of prompting techniques.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "da5d517d-7c49-47d0-b6f4-c04cc3a78027",
+    "question_key": "Q004_APPLY_FEWSHOT_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Few-shot prompting is similar to one-shot prompting, but provides \\_\\_\\_\\_\\_\\_\\_ examples of the desired pattern to increase consistency in model responses.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Few-shot Prompting",
+        "APPLY",
+        "applying_few_shot_prompting",
+        "Q004_APPLY_FEWSHOT_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "multiple",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "single",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "zero",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "verified",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that few-shot prompting provides multiple examples of the desired pattern, which increases the chance that the model follows the pattern.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91e8d890-3c26-410f-9943-47c9e59558a7",
+    "question_key": "Q004_APPLY_FEWSHOT_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Few-shot prompting increases the likelihood that an LLM will follow a desired pattern by providing multiple examples rather than just one.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Few-shot Prompting",
+        "APPLY",
+        "applying_few_shot_prompting",
+        "Q004_APPLY_FEWSHOT_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material states that few-shot prompting provides multiple examples of the desired pattern, which increases the chance that the model follows the pattern.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "db67ebe6-4677-43bf-a857-d3e9343c5a8c",
+    "question_key": "Q004_APPLY_FEWSHOT_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Few-shot prompting is more efficient than one-shot prompting because it uses fewer tokens in the prompt.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Few-shot Prompting",
+        "APPLY",
+        "applying_few_shot_prompting",
+        "Q004_APPLY_FEWSHOT_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the reading material does not state that few-shot prompting uses fewer tokens; in fact, providing multiple examples would typically use more tokens than one example.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a3153a51-d010-4199-9ddb-311947f53e34",
+    "question_key": "Q004_APPLY_FEWSHOT_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Few-shot prompting requires providing multiple examples to establish a pattern for the model to follow. Statement II: Few-shot prompting is best used for simple tasks that require only a single demonstration.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Few-shot Prompting",
+        "APPLY",
+        "applying_few_shot_prompting",
+        "Q004_APPLY_FEWSHOT_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I accurately reflects that few-shot prompting provides multiple examples to increase pattern consistency. Statement II is false because few-shot prompting is best for complex patterns and specialized knowledge, not simple tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f6c99ca0-a464-4abf-88a6-04c207fd8f54",
+    "question_key": "Q004_APPLY_FEWSHOT_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are advantages of using few-shot prompting over one-shot prompting? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Few-shot Prompting",
+        "APPLY",
+        "applying_few_shot_prompting",
+        "Q004_APPLY_FEWSHOT_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It increases the chance that the model follows the desired pattern consistently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is effective for tasks involving complex patterns and specialized knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It eliminates the need for the model to understand task context entirely",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides multiple examples that help establish clearer expectations for output",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because the reading material states that few-shot prompting provides multiple examples which increases pattern consistency, is best for complex patterns and specialized knowledge, and helps establish clearer expectations. OPTION_3 is incorrect because no prompting technique eliminates the need for context understanding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "73784658-fefb-46b0-a120-b0d796877e5d",
+    "question_key": "Q004_APPLY_FEWSHOT_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key characteristics of few-shot prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Understand the defining characteristics of few-shot prompting",
+        "Q004_APPLY_FEWSHOT_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides multiple examples of the desired pattern to the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is particularly useful for tasks with complex patterns or specialized knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It increases the chance that the model follows the pattern correctly",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are complete and independently accurate characteristics of few-shot prompting. Few-shot provides multiple examples, is useful for complex patterns and specialized knowledge, and increases the likelihood the model follows the pattern correctly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fc256bb4-a00f-49c2-9eba-0b343a9a0434",
+    "question_key": "Q004_APPLY_FEWSHOT_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes when few-shot prompting should be used instead of one-shot or zero-shot?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "ANALYZE",
+        "Analyze task requirements to determine when few-shot prompting is appropriate",
+        "Q004_APPLY_FEWSHOT_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "When the task is straightforward and the model has seen similar examples during training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When you need to establish a specific format with only one guiding example",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When the task involves a complex pattern and you need consistent formatting across multiple outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct. Few-shot prompting is best when tasks involve complex patterns and require consistent formatting across multiple outputs. Option 1 describes zero-shot prompting, and Option 2 describes one-shot prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "22437b7a-16f9-4b03-b3fd-8bc9c33757eb",
+    "question_key": "Q004_APPLY_FEWSHOT_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each prompting technique characteristic with its corresponding technique.\n**Characteristics**\nA. Provides a single example to guide model behavior\nB. Offers multiple examples to establish a consistent pattern\nC. Instructs the model without any examples provided\n**Techniques**\n1. Few-shot prompting\n2. Zero-shot prompting\n3. One-shot prompting",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply prompting techniques based on their characteristics",
+        "Q004_APPLY_FEWSHOT_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. One-shot prompting provides a single example (A-3), few-shot prompting offers multiple examples (B-1), and zero-shot prompting instructs without examples (C-2).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d86a8d49-94a8-4a6b-b173-da489ed361f0",
+    "question_key": "Q005_APPLY_COT_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When should you use Chain-of-Thought prompting instead of Zero-shot prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Chain-of-Thought",
+        "APPLY",
+        "applying_chain_of_thought",
+        "Q005_APPLY_COT_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "When you need a quick response to a straightforward task",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When the task requires multi-step thinking and careful explanations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "When the AI has seen similar examples during training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When you need to classify content into predefined categories",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Chain-of-Thought is best for tasks requiring multi-step thinking and careful explanations, as it breaks complex problems into smaller logical steps and guides the LLM to produce reasoning steps before giving the final answer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "975f1bbf-5334-45e5-9fd9-20730ae04df9",
+    "question_key": "Q005_APPLY_COT_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Chain-of-Thought prompting enhances LLM output particularly for \\_\\_\\_\\_\\_\\_\\_ involving multi-step reasoning and logical problem-solving.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Chain-of-Thought",
+        "APPLY",
+        "applying_chain_of_thought",
+        "Q005_APPLY_COT_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "complex tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "creative content generation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "factual recall questions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "binary classification problems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material states that Chain-of-Thought \"enhances the output of large language models (LLMs), particularly for complex tasks involving multi-step reasoning.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6ce72ab1-8c9b-4c5f-aa1e-c1d9c9d87193",
+    "question_key": "Q005_APPLY_COT_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A student needs to solve a multi-step math problem. Using Chain-of-Thought prompting, the model can show each calculation step before providing the final answer. Does this approach help prevent the model from skipping steps or guessing?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply Chain-of-Thought prompting to complex reasoning tasks",
+        "Q005_APPLY_COT_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Chain-of-Thought prompting guides the model to produce reasoning steps before the final answer, which helps prevent skipping steps or guessing on complex problems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bc803f8c-5816-48c7-a70e-e7abdf525f67",
+    "question_key": "Q005_APPLY_COT_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Chain-of-Thought prompting is the most efficient technique for simple tasks like classifying a single review as positive or negative.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Distinguish appropriate use cases for Chain-of-Thought prompting",
+        "Q005_APPLY_COT_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Chain-of-Thought is designed for complex tasks involving multi-step reasoning, not simple straightforward tasks. Zero-shot or one-shot prompting is more appropriate for simple classification tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c3188c24-a16f-4333-a258-b0dfb25cbd49",
+    "question_key": "Q005_APPLY_COT_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Chain-of-Thought prompting guides the model to produce reasoning steps before providing the final answer. Statement II: Chain-of-Thought prompting is designed specifically for simple factual recall tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Understand the purpose and appropriate use cases for Chain-of-Thought prompting",
+        "Q005_APPLY_COT_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true—Chain-of-Thought guides step-by-step reasoning before the final answer. Statement II is false—Chain-of-Thought is designed for complex tasks requiring multi-step reasoning, not simple factual recall.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2fcf592a-de72-4c27-8061-1d006ad74f77",
+    "question_key": "Q005_APPLY_COT_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid approaches to implementing Chain-of-Thought prompting? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Chain-of-Thought",
+        "APPLY",
+        "applying_chain_of_thought",
+        "Q005_APPLY_COT_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Zero-Shot CoT, which includes a reasoning phrase without providing examples",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Few-Shot CoT, which provides the model with examples of reasoning steps",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automatic CoT, which is one of the ways to do CoT prompting",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Providing only the final answer without showing any intermediate steps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct. The reading material lists \"Zero Shot CoT,\" \"Few Shot CoT,\" and \"Automatic CoT\" as valid ways to do Chain-of-Thought prompting. OPTION_4 is incorrect because Chain-of-Thought specifically requires showing reasoning steps before the final answer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9f987341-1379-4f92-bdc6-4154dde2f441",
+    "question_key": "Q005_APPLY_COT_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about Chain-of-Thought prompting are accurate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "UNDERSTAND",
+        "Understand the characteristics and implementations of Chain-of-Thought prompting",
+        "Q005_APPLY_COT_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It guides the LLM to produce reasoning steps before the final answer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is particularly effective for complex tasks involving multi-step reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It can be implemented using Zero-Shot, Few-Shot, and Self-consistency approaches",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are accurate. Chain-of-Thought guides step-by-step thinking, is designed for complex multi-step tasks, and can be implemented through multiple approaches including Zero-Shot CoT, Few-Shot CoT, and Self-consistency CoT.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "19a0c555-8231-478a-b7f7-480759391431",
+    "question_key": "Q005_APPLY_COT_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A company needs to extract a single fact from a document, such as finding a customer's email address. Which of the following best explains why Chain-of-Thought prompting would be unnecessary for this task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "ANALYZE",
+        "Analyze task complexity to determine when Chain-of-Thought prompting is appropriate",
+        "Q005_APPLY_COT_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The task does not require multi-step reasoning or complex problem-solving",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Chain-of-Thought prompting is incompatible with factual information extraction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model cannot process simple retrieval tasks with step-by-step reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Chain-of-Thought prompting is designed for complex tasks requiring multi-step reasoning. Simple fact extraction does not require intermediate reasoning steps, making zero-shot or one-shot prompting more appropriate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "69bfd606-8bb9-41cc-a7f3-87e261b5f20d",
+    "question_key": "Q005_APPLY_COT_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each Chain-of-Thought implementation approach with its defining characteristic.\n**Approaches**\nA. Zero-Shot CoT\nB. Few-Shot CoT\nC. Self-consistency CoT\n**Characteristics**\n1. Provides the model with multiple examples of reasoning steps\n2. Includes a reasoning phrase without providing any examples\n3. Generates multiple reasoning paths to improve answer consistency",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Prompting Techniques",
+        "APPLY",
+        "Apply Chain-of-Thought implementations to their characteristics",
+        "Q005_APPLY_COT_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Zero-Shot CoT (A) includes a reasoning phrase without examples (2), Few-Shot CoT (B) provides multiple examples of reasoning steps (1), and Self-consistency CoT (C) generates multiple reasoning paths to improve consistency (3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "22dbc65a-3711-4d16-835a-5f0d762e2e06",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why might an LLM be unable to provide information about recent events without web search capabilities?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Knowledge Cutoff",
+        "UNDERSTAND",
+        "recognizing_knowledge_cutoff_limitation",
+        "Q006_RECOGNIZE_CUTOFF_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Because the model's training data only extends to a specific date in the past",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Because the model deliberately filters out current information for security reasons",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Because recent events are too complex for language models to understand",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Because the model requires special hardware to access real-time information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LLMs have a knowledge cutoff date—they are trained on data up to a certain date and do not know anything that happened after that date by default, which prevents them from providing information about recent events unless enhanced with web search.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e4aad7cd-9ac0-4d22-b08b-956e12c6199e",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An LLM's \\_\\_\\_\\_\\_\\_\\_ refers to the date up to which it was trained and beyond which it has no knowledge of events or information.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Knowledge Cutoff",
+        "UNDERSTAND",
+        "recognizing_knowledge_cutoff_limitation",
+        "Q006_RECOGNIZE_CUTOFF_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "knowledge cutoff",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "training limit",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "data boundary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "information threshold",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material specifically uses the term \"knowledge cutoff\" to describe the date up to which an LLM has been trained and beyond which it does not know anything by default.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a6f474c6-ffe9-4c86-b7da-4c81bf7728b9",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LLMs are trained on data up to a certain date and do not know anything that happened after that date by default.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Knowledge Cutoff",
+        "UNDERSTAND",
+        "recognizing_knowledge_cutoff_limitation",
+        "Q006_RECOGNIZE_CUTOFF_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that LLMs are trained on data up to a certain date called the knowledge cutoff and they do not know anything that happened after that date by default.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d8f1895-dd58-487b-abed-3272e506b817",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "All recent LLMs have unlimited access to current information without any need for web search capabilities.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Knowledge Cutoff",
+        "UNDERSTAND",
+        "recognizing_knowledge_cutoff_limitation",
+        "Q006_RECOGNIZE_CUTOFF_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the reading material indicates that LLMs have a knowledge cutoff limitation and do not know anything after their training date by default. The material also notes that recent LLMs are being enhanced with web search abilities, implying they do not inherently have unlimited current information access.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9b5ff4cc-c825-4108-be79-055c823976c3",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A knowledge cutoff is a date limit on the training data of an LLM. Statement II: Most recent LLMs are being enhanced with the ability to search the web in real-time to overcome the knowledge cutoff limitation.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Knowledge Cutoff",
+        "UNDERSTAND",
+        "recognizing_knowledge_cutoff_limitation",
+        "Q006_RECOGNIZE_CUTOFF_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are supported by the reading material. Statement I accurately describes the knowledge cutoff as a date limit on training data, and Statement II is directly stated in the material: \"Most of the recent LLMs are being enhanced with the ability to search the web in real-time.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8fa78a34-dfc9-4ec8-b137-baac1cc717e5",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describe the knowledge cutoff limitation of LLMs? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Knowledge Cutoff",
+        "UNDERSTAND",
+        "recognizing_knowledge_cutoff_limitation",
+        "Q006_RECOGNIZE_CUTOFF_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLMs are trained on data up to a specific date",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs cannot provide information about events after their training date by default",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Web search enhancement can help overcome the knowledge cutoff limitation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Knowledge cutoff refers to the maximum number of words an LLM can process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because the reading material states that LLMs are trained on data up to a certain date, do not know anything after that date by default, and that recent LLMs are being enhanced with web search to overcome this limitation. OPTION_4 is incorrect because knowledge cutoff refers to a date limit, not a word processing limit.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d8784569-2723-4254-b98f-1011daaca8b0",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes LLM knowledge cutoff?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Understand the knowledge cutoff limitation of LLMs",
+        "Q006_RECOGNIZE_CUTOFF_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLMs have a training date limit beyond which they lack knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Knowledge cutoff prevents LLMs from knowing about events after their training date",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Web search enhancements can help LLMs access information beyond their knowledge cutoff",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are fully supported by the reading material. LLMs are trained up to a specific date, they lack knowledge of events after that date by default, and recent LLMs are enhanced with web search to overcome this limitation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8085e74e-54ec-486b-8ef9-80459e053b16",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a characteristic of LLM knowledge cutoff?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Distinguish knowledge cutoff from other LLM limitations",
+        "Q006_RECOGNIZE_CUTOFF_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It limits the number of words an LLM can process in a single response",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It refers to a date limit on the training data used to build the LLM",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It prevents an LLM from generating creative content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Knowledge cutoff refers to a date limit on training data, not word processing limits or creative content restrictions. The reading material defines it specifically as the date up to which an LLM was trained.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1ea22e16-47ce-4df2-9563-b0382860ef55",
+    "question_key": "Q006_RECOGNIZE_CUTOFF_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LLM limitation with its correct description.\n**Limitations**\nA. Knowledge Cutoff\nB. Hallucination\nC. Passive Nature\n**Descriptions**\n1. LLM generates incorrect information not supported by facts\n2. LLM only responds when given a prompt or command\n3. LLM trained on data up to a specific date and lacks knowledge beyond it",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Recognize and distinguish between LLM limitations",
+        "Q006_RECOGNIZE_CUTOFF_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Knowledge Cutoff (A) matches description 3 (trained on data up to a specific date), Hallucination (B) matches description 1 (generates incorrect information), and Passive Nature (C) matches description 2 (only responds when prompted).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1621ffa6-3040-4771-b88e-b7bfee6cf298",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes when an LLM experiences hallucination?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Hallucination",
+        "UNDERSTAND",
+        "recognizing_hallucination_limitation",
+        "Q007_RECOGNIZE_HALLUCINATION_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "When the model produces information that contradicts facts or the provided input",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "When the model takes independent actions without being prompted by a user",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When the model lacks training data beyond a specific date",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "When the model refuses to answer questions on unfamiliar topics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Hallucination occurs when an AI generates incorrect or confusing information that does not match the facts or the given input. The other options describe different LLM limitations: passivity, knowledge cutoff, and domain restrictions respectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cb26b99d-f461-4162-9601-a21550132eed",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Hallucination in large language models refers to when an AI \\_\\_\\_\\_\\_\\_ information that is not supported by facts or the given input.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Understand the definition of hallucination in LLMs",
+        "Q007_RECOGNIZE_HALLUCINATION_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "produces incorrect or confusing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "accurately summarizes and verifies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "efficiently processes and retrieves",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "selectively filters and rejects",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The blank should be filled with \"produces incorrect or confusing\" because hallucination is defined as the model generating wrong or confusing information that does not match facts or the given input.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a970094a-439e-41fd-bfd3-5d0e22cf3d5d",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "An LLM generates a detailed response about a historical event, but the information contradicts well-documented facts. This is an example of hallucination. Is this statement accurate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Recognize hallucination in LLM outputs",
+        "Q007_RECOGNIZE_HALLUCINATION_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. This is an accurate example of hallucination, which occurs when an LLM produces wrong or confusing information that does not match facts or the given input.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "627695b5-a4f1-4638-9fa6-d721b795e8a4",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Hallucination occurs when an LLM refuses to answer questions that fall outside its specialized domain or training data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Hallucination",
+        "UNDERSTAND",
+        "recognizing_hallucination_limitation",
+        "Q007_RECOGNIZE_HALLUCINATION_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. This statement is false. Hallucination is the generation of incorrect or confusing information, not the refusal to answer questions. Refusing to answer outside one's domain is a different limitation, not hallucination.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f44fb65-0130-47aa-ae68-3c736fee2229",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Hallucination is when an LLM generates incorrect information that does not match facts or given input. Statement II: Hallucination occurs when an LLM lacks information because it was trained only up to a specific date.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Distinguish hallucination from other LLM limitations",
+        "Q007_RECOGNIZE_HALLUCINATION_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I accurately defines hallucination as the generation of incorrect information. Statement II describes knowledge cutoff, which is a separate LLM limitation, not hallucination.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3b309f2c-3787-4226-a526-c36ad508271c",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of hallucination in large language models? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Hallucination",
+        "UNDERSTAND",
+        "recognizing_hallucination_limitation",
+        "Q007_RECOGNIZE_HALLUCINATION_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The model produces information that contradicts factual accuracy",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The model generates content that does not match the given input",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The model refuses to process questions outside its training domain",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model generates confusing information without factual basis",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. These all describe hallucination as defined in the material: the generation of incorrect or confusing information that does not match facts or the given input. OPTION_3 describes a different limitation and is not a characteristic of hallucination.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "401bc9be-f2b0-492f-9aa2-b9bc26d38af3",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements correctly describe hallucination in LLMs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Understand hallucination as an LLM limitation",
+        "Q007_RECOGNIZE_HALLUCINATION_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Hallucination is when an AI produces wrong information that does not match facts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hallucination involves generating confusing information inconsistent with given input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hallucination is a limitation where the model creates inaccurate or misleading content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are complete and independently accurate descriptions of hallucination. Each statement describes a distinct aspect of how hallucination manifests in LLM outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "54a1dae8-c8ae-49a6-a7cf-6af1406d7f3e",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a characteristic of hallucination in large language models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "LLM Limitations",
+        "Hallucination",
+        "UNDERSTAND",
+        "recognizing_hallucination_limitation",
+        "Q007_RECOGNIZE_HALLUCINATION_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The model automatically performs actions without user prompts",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model lacks information about events after its training date",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The model repeats identical responses in succession",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the preceding options describe hallucination. OPTION_1 describes passivity, OPTION_2 describes knowledge cutoff, and OPTION_3 describes repetition. Hallucination is specifically the generation of incorrect or confusing information that does not match facts or the given input.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "246f96e5-4fb3-47a8-8e34-78cae34b161b",
+    "question_key": "Q007_RECOGNIZE_HALLUCINATION_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LLM limitation with its correct description.\n**Limitations**\nA. Hallucination\nB. Knowledge Cutoff\nC. Passive Nature\n**Descriptions**\n1. LLM only responds when given a prompt\n2. LLM generates incorrect information not supported by facts\n3. LLM lacks information beyond its training date",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Recognize and distinguish between LLM limitations",
+        "Q007_RECOGNIZE_HALLUCINATION_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Hallucination (A) matches description 2 (generates incorrect information), Knowledge Cutoff (B) matches description 3 (lacks information beyond training date), and Passive Nature (C) matches description 1 (only responds when prompted).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "58f6aaf3-e5b2-4710-9191-7d760648cdee",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes why LLMs cannot independently apply for jobs on behalf of a user?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering and LLM Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "recognize_llm_passivity",
+        "Q008_RECOGNIZE_PASSIVITY_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Because LLMs are passive and only respond to prompts, not take actions on their own",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Because LLMs lack the knowledge to understand job requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Because LLMs have a knowledge cutoff and don't know current job postings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Because LLMs cannot generate text fast enough for real-time job applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. LLMs are passive systems that only respond when given a prompt and cannot take actions on their own, which means they cannot independently apply for jobs or perform tasks without user instruction.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7677bb1e-b6c9-44ff-ab73-9fa85c82a3e1",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LLMs are \\_\\_\\_\\_\\_\\_\\_ systems that only respond when given a prompt and cannot perform actions without explicit user instruction.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering and LLM Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "recognize_llm_passivity",
+        "Q008_RECOGNIZE_PASSIVITY_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "passive",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "reactive",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "independent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "autonomous",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly states that LLMs are passive, meaning they do not take actions on their own and only respond when given a prompt or command.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "01ad35c2-d8cf-4494-9bc5-902cdba4b785",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LLMs can only respond when given a prompt and cannot take actions on their own.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering and LLM Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "recognize_llm_passivity",
+        "Q008_RECOGNIZE_PASSIVITY_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. This statement is true according to the reading material, which defines LLM passivity as the inability to take actions independently; they only respond when prompted.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b9d57a68-3892-4164-a6be-e3c9939656fa",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LLMs can independently send emails and apply to jobs without receiving any user prompt or instruction.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering and LLM Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "recognize_llm_passivity",
+        "Q008_RECOGNIZE_PASSIVITY_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. This statement is false. The reading material explicitly states that LLMs are passive and cannot take actions on their own; they only respond when given a prompt.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e083389-0c9b-4081-8f6c-ab0d2fe8e121",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LLMs can initiate actions independently without user input. Statement II: LLMs only respond when given a prompt or command by a user.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Understand the passive nature of LLMs",
+        "Q008_RECOGNIZE_PASSIVITY_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Statement I is false because LLMs cannot initiate actions independently. Statement II is true because the reading material defines LLM passivity as the characteristic that LLMs only respond when given a prompt or command.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e442c57e-e1e2-440d-860b-4c393041d1cb",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements accurately describe LLM passivity? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering and LLM Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "recognize_llm_passivity",
+        "Q008_RECOGNIZE_PASSIVITY_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLMs do not take actions on their own",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs only respond when given a prompt or command",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs cannot send emails or apply to jobs independently",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs generate text faster than other AI systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. All three accurately describe LLM passivity as defined in the reading material. OPTION_4 is incorrect because it relates to processing speed, not passivity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c361ded8-6a36-4c6b-8366-dcd748ce5a85",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly characterizes LLM passivity?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Understand the passive nature of LLMs",
+        "Q008_RECOGNIZE_PASSIVITY_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLMs do not take actions on their own",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs only respond when given a prompt or command",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs cannot independently perform tasks without user instruction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are complete and independently accurate descriptions of LLM passivity. Each statement describes a distinct aspect of how LLMs are passive systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1556d4b4-a8ce-4196-9826-89b5bdfc96d5",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a characteristic of LLM passivity?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering and LLM Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "recognize_llm_passivity",
+        "Q008_RECOGNIZE_PASSIVITY_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LLMs can perform tasks without receiving any user input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs automatically monitor and respond to real-time events",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LLMs independently execute actions on external systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three preceding options are false. LLMs are passive and cannot perform any of these actions. They only respond when given a prompt and do not take actions on their own.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b6536326-e487-4699-bb10-bc0aeb550917",
+    "question_key": "Q008_RECOGNIZE_PASSIVITY_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LLM characteristic with its correct description.\n**Characteristics**\nA. Passivity\nB. Hallucination\nC. Knowledge Cutoff\n**Descriptions**\n1. LLMs do not take actions on their own and only respond when prompted\n2. LLMs produce wrong or confusing information that does not match facts\n3. LLMs are trained on data only up to a certain date",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "LLM Limitations",
+        "UNDERSTAND",
+        "Recognize and distinguish between LLM limitations",
+        "Q008_RECOGNIZE_PASSIVITY_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Passivity (A) matches description 1 (only respond when prompted), Hallucination (B) matches description 2 (wrong information), and Knowledge Cutoff (C) matches description 3 (trained data has a date limit).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "84e24df7-a99d-43f3-8257-cb5049c73499",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A software team needs to classify bug reports into categories (critical, high, medium, low) with consistent labeling using technical terminology specific to their codebase. Which prompting technique is most appropriate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Choosing Appropriate Techniques",
+        "APPLY",
+        "Apply prompting techniques to real-world scenarios requiring consistent formatting and domain knowledge",
+        "Q009_CHOOSE_TECHNIQUE_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Zero-shot prompting, since bug classification is straightforward",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Few-shot prompting, because consistent formatting and domain knowledge are required",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "One-shot prompting, since one example demonstrates the classification pattern",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Chain-of-Thought prompting, because it guarantees the most accurate categorization",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Few-shot prompting is best for this task because it involves consistent formatting across multiple outputs and specialized domain-specific knowledge about codebase terminology, which requires multiple examples to establish the pattern reliably.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b2a7d108-e2df-4019-9a7e-1e3e7c7924b7",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When a task involves a more complex pattern and you need consistent formatting across multiple outputs with specialized knowledge, \\_\\_\\_\\_\\_\\_\\_ prompting is the best choice.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Choosing Appropriate Techniques",
+        "APPLY",
+        "choosing_appropriate_prompting_technique",
+        "Q009_CHOOSE_TECHNIQUE_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Few-shot",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Zero-shot",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "One-shot",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Chain-of-Thought",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Few-shot prompting is the correct fill-in because it is specifically designed for tasks involving complex patterns, consistent formatting requirements, and specialized or domain-specific knowledge.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ab5a45f0-c563-4ed6-aa58-91cce1e7b91b",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A data analyst needs to extract structured information from customer feedback with consistent formatting and domain-specific terminology. Is few-shot prompting the appropriate technique for this task?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Choosing Appropriate Techniques",
+        "APPLY",
+        "Apply few-shot prompting to scenarios requiring consistent formatting and specialized knowledge",
+        "Q009_CHOOSE_TECHNIQUE_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Few-shot prompting is appropriate because the task requires consistent formatting across multiple outputs and specialized domain knowledge, which benefits from multiple examples to establish the pattern.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "41ed2454-1784-41b2-a4ed-075259ac5fb4",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Zero-shot prompting is the best technique when you need consistent formatting across multiple outputs and the task involves complex domain-specific patterns.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Choosing Appropriate Techniques",
+        "APPLY",
+        "Distinguish between zero-shot and few-shot prompting for complex tasks",
+        "Q009_CHOOSE_TECHNIQUE_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Zero-shot prompting is best for straightforward tasks. Few-shot prompting is the appropriate technique for complex patterns requiring consistent formatting and domain-specific knowledge.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "58ebfb26-842f-49b1-906a-455e582f9bc6",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: One-shot prompting is sufficient for any task requiring consistent formatting across multiple outputs. Statement II: Few-shot prompting provides multiple examples to establish patterns for complex domain-specific tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Choosing Appropriate Techniques",
+        "APPLY",
+        "Distinguish between one-shot and few-shot prompting for different task complexities",
+        "Q009_CHOOSE_TECHNIQUE_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Statement I is false because one-shot provides only a single example, which is insufficient for complex patterns requiring consistent formatting. Statement II is true—few-shot provides multiple examples for complex domain-specific tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "78ff8460-8996-4923-8b0c-872f4b2c85b6",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following scenarios would benefit from few-shot prompting? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Choosing Appropriate Techniques",
+        "APPLY",
+        "choosing_appropriate_prompting_technique",
+        "Q009_CHOOSE_TECHNIQUE_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A task requiring consistent formatting across multiple outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A task involving specialized or domain-specific knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A task with a complex pattern that needs multiple examples",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A straightforward task where the AI has seen similar examples during training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Few-shot prompting is best for tasks requiring consistent formatting across multiple outputs, specialized or domain-specific knowledge, and complex patterns that need multiple examples to establish the desired behavior. Option 4 is incorrect because straightforward tasks are better suited for zero-shot prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b938a150-a7cf-41f6-8bc1-637b8bd79129",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of few-shot prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Choosing Appropriate Techniques",
+        "UNDERSTAND",
+        "Understand the characteristics of few-shot prompting",
+        "Q009_CHOOSE_TECHNIQUE_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides multiple examples to establish a pattern",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is used for tasks involving complex patterns and specialized knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It helps ensure consistent formatting across multiple outputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are complete and independently accurate characteristics of few-shot prompting. Few-shot provides multiple examples, is designed for complex patterns and specialized knowledge, and ensures consistent formatting across outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c627c548-b474-4288-9243-fa2a8f16f16a",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following scenarios would benefit from few-shot prompting?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompt Engineering Fundamentals",
+        "Choosing Appropriate Techniques",
+        "ANALYZE",
+        "Analyze task requirements to determine when few-shot prompting is appropriate",
+        "Q009_CHOOSE_TECHNIQUE_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A straightforward task where the model has seen similar examples during training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A complex task requiring consistent formatting with specialized domain knowledge",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A simple task requiring only one example to demonstrate the desired format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. Few-shot prompting is appropriate for complex tasks requiring consistent formatting with specialized domain knowledge. Option 1 describes zero-shot prompting, and Option 3 describes one-shot prompting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d71dfe65-2dce-482b-a505-e7619aae0f33",
+    "question_key": "Q009_CHOOSE_TECHNIQUE_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each prompting technique with its best use case.\n**List I**\nA. Zero-shot prompting\nB. One-shot prompting\nC. Few-shot prompting\n**List II**\n1. Tasks with complex patterns requiring consistent formatting and specialized knowledge\n2. Straightforward tasks where the AI has seen similar examples during training\n3. Tasks needing a specific format with a simple pattern that requires one example",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Prompting Techniques",
+        "Choosing Appropriate Techniques",
+        "APPLY",
+        "choosing_appropriate_prompting_technique",
+        "Q009_CHOOSE_TECHNIQUE_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct matching is A-2, B-3, C-1. Zero-shot prompting is best for straightforward tasks, one-shot prompting is for simple patterns needing one example, and few-shot prompting is for complex patterns requiring consistent formatting and specialized knowledge.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,1382 @@
+[
+  {
+    "question_id": "7b67cccc-abf5-4d52-b1af-cc1865f2a47b",
+    "question_key": "real_time_info_access_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is real-time information access important for Gen AI tools like ChatGPT?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Real-Time Information Access",
+        "UNDERSTAND",
+        "understanding_real_time_information_access",
+        "real_time_info_access_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It allows the AI to generate creative content without external input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It ensures the AI provides up-to-date answers by searching live on the internet",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It helps the AI process user inputs faster by reducing latency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It enables the AI to function offline without requiring internet access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Real-time information access allows Gen AI tools to search the internet live, ensuring they provide current and accurate answers, especially for recent events or unfamiliar topics.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ff15e915-cc82-45fe-a5c9-1c1dca5943a3",
+    "question_key": "search_definition_q2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary purpose of the search capability in Gen AI tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "defination_of_serach_in_gen_ai",
+        "search_definition_q2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To generate creative content like stories or poems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To retrieve up-to-date information from the internet for answering questions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To simulate human-like conversations without external data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To perform deep research by analyzing multiple sources over time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The search capability in Gen AI tools is designed to retrieve live, up-to-date information from the internet to answer user queries accurately.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7d3b2a6c-44b5-491c-a7c2-a5de5218fc18",
+    "question_key": "deep_research_definition_q3",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does deep research differ from basic search in Gen AI tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "UNDERSTAND",
+        "defining_deep_research",
+        "deep_research_definition_q3"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Deep research only works offline, while basic search requires internet",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Deep research provides a detailed, organized report by analyzing multiple sources, unlike basic search which answers quick questions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Deep research is faster than basic search in retrieving information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Deep research focuses exclusively on creative tasks, while basic search retrieves factual data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Deep research involves analyzing multiple sources and providing a comprehensive, organized report, while basic search answers quick questions without detailed analysis.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0d07335f-2cf2-4959-9242-b8b6fe78ac80",
+    "question_key": "deep_research_use_cases_q8",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a suitable use case for deep research in Gen AI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Use Cases for Deep Research",
+        "UNDERSTAND",
+        "use_cases_for_deep_research",
+        "deep_research_use_cases_q8"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing creative poetry",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comparing laptops for a major purchase decision",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Academic research",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Investment research",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the above",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Deep research is versatile and can support a wide range of use cases, including creative tasks like poetry, major purchase decisions, academic research, and investment analysis, as it gathers and synthesizes detailed insights from multiple sources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b6ccb786-02af-40c0-b8f8-7746415e1cb8",
+    "question_key": "real_time_info_access_q1_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key benefit of enabling real-time information access in Gen AI tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Real-Time Information Access",
+        "UNDERSTAND",
+        "understanding_real_time_information_access",
+        "real_time_info_access_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It allows the AI to provide up-to-date and accurate responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It enables the AI to operate without requiring internet access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It helps the AI generate creative content independently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reduces the time needed to process user queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1. Real-time information access allows Gen AI tools to search the internet live, ensuring their responses are current and accurate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3b44d9a2-d172-4071-ac74-d52fa9966935",
+    "question_key": "real_time_info_access_q1_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "Real-time information access ensures Gen AI tools provide up-to-date answers by \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Real-Time Information Access",
+        "UNDERSTAND",
+        "understanding_real_time_information_access",
+        "real_time_info_access_q1_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "searching live on the internet",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "storing offline data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "reducing response latency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "generating creative content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1. Real-time information access allows Gen AI tools to search live on the internet, ensuring responses are current and accurate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4587f6be-2ddc-466f-b2c0-7f0b5c0f107b",
+    "question_key": "real_time_info_access_q1_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Real-time information access allows Gen AI tools to provide source-backed responses by searching the internet live.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Real-Time Information Access",
+        "UNDERSTAND",
+        "understanding_real_time_information_access",
+        "real_time_info_access_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is True. Real-time information access enables Gen AI tools to search the internet live and provide source-backed, up-to-date responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0b6fc178-ea6c-4e9a-afd9-a91570194691",
+    "question_key": "real_time_info_access_q1_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Real-time information access allows Gen AI tools to function offline without needing an internet connection.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Real-Time Information Access",
+        "UNDERSTAND",
+        "understanding_real_time_information_access",
+        "real_time_info_access_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is False. Real-time information access requires an internet connection for Gen AI tools to search live and provide current answers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cd353832-c2ff-43fb-9de5-36c69fe9e4a0",
+    "question_key": "real_time_info_access_q1_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: Real-time information access enables Gen AI tools to search live for current events.\nStatement II: Real-time information access allows Gen AI tools to function without internet connectivity.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Real-Time Information Access",
+        "UNDERSTAND",
+        "understanding_real_time_information_access",
+        "real_time_info_access_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1. Statement I is true as real-time information access enables live searches. Statement II is false as it requires internet connectivity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d9de6f7-f174-4a92-8ac9-b484b89f010f",
+    "question_key": "real_time_info_access_q1_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are benefits of real-time information access in Gen AI tools? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Real-Time Information Access",
+        "UNDERSTAND",
+        "understanding_real_time_information_access",
+        "real_time_info_access_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Providing up-to-date answers by searching live on the internet",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Offering source-backed responses for better reliability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Functioning offline without requiring internet connectivity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting research into current events and trends",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct options are OPTION_1, OPTION_2, and OPTION_4. Real-time information access ensures current, reliable responses, supports research into current events and trends, but it requires internet connectivity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "109eb17d-b691-4ff4-aab3-8a02388d90c0",
+    "question_key": "real_time_info_access_q1_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the advantages of enabling real-time information access in Gen AI tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Exploring Gen AI Capabilities",
+        "Real-Time Information Access",
+        "Understand",
+        "Understand the benefits of real-time information access in Gen AI tools",
+        "real_time_info_access_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Providing up-to-date answers by searching live on the internet",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Offering source-backed responses for better reliability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting exploration of unfamiliar or niche topics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_4. Real-time information access ensures current answers, reliable responses, and supports exploring niche topics, making all the options correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1a6f3f58-e1d9-4bec-8e85-10f23be1c829",
+    "question_key": "search_definition_q2_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "The search capability in Gen AI tools enables them to retrieve \\_\\_\\_\\_\\_\\_\\_ information from the internet.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "defination_of_serach_in_gen_ai",
+        "search_definition_q2_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "up-to-date",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "creative",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "simulated",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "historical",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because the search capability is designed to retrieve live, up-to-date information from the internet.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a0cc6ae9-4b4f-47a7-ac9a-fc2886f46672",
+    "question_key": "search_definition_q2_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The search capability in Gen AI tools allows access to real-time information from the internet.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "defination_of_serach_in_gen_ai",
+        "search_definition_q2_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is True because the search capability enables Gen AI tools to retrieve real-time, up-to-date information from the internet.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c03a8871-d9a4-4a52-bb36-0433bb9bb5ed",
+    "question_key": "search_definition_q2_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The search capability in Gen AI tools is used to perform deep research by analyzing multiple sources over time.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "defination_of_serach_in_gen_ai",
+        "search_definition_q2_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is False because deep research involves analyzing multiple sources, while the search capability focuses on retrieving up-to-date information quickly.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2c61a900-036e-4175-8f28-2c3547949aae",
+    "question_key": "search_definition_q2_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The search capability in Gen AI tools retrieves live information from the internet.\nStatement II: The search capability is used to generate creative content like poems.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "defination_of_serach_in_gen_ai",
+        "search_definition_q2_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because Statement I is true, while Statement II is false as the search capability is not used for generating creative content.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4629b17d-eb8a-46e2-99c2-c9ed538add7d",
+    "question_key": "search_definition_q2_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are purposes of the search capability in Gen AI tools? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "defination_of_serach_in_gen_ai",
+        "search_definition_q2_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Retrieving real-time information from the internet",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Providing source-backed responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Simulating human-like conversations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Accessing current events and niche topics",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct options are OPTION_1, OPTION_2, and OPTION_4 because the search capability is designed to retrieve real-time information, provide source-backed responses, and access current or niche topics.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e014e5e6-e24e-4dba-ac92-afa91c610ec6",
+    "question_key": "search_definition_q2_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the search capability in Gen AI tools allow users to do?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "defination_of_serach_in_gen_ai",
+        "search_definition_q2_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Retrieve up-to-date information",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Access current events and niche topics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Provide source-backed responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_4 because the search capability allows users to retrieve up-to-date information, access current events, and provide source-backed responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d898f581-e847-420f-8428-9c3678e6167f",
+    "question_key": "search_definition_q2_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following features of Gen AI tools with their descriptions:\nList I:\nA. Search capability\nB. Deep research capability\nC. Creative generation capability\nList II:\n1. Produces imaginative content like stories\n2. Retrieves real-time information from the internet\n3. Analyzes multiple sources to create detailed reports",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Search (Web Browsing)",
+        "UNDERSTAND",
+        "defination_of_serach_in_gen_ai",
+        "search_definition_q2_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because the search capability retrieves real-time information, deep research analyzes multiple sources, and creative generation produces imaginative content.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "40dd7536-4423-469c-a81b-f499efbc706f",
+    "question_key": "deep_research_definition_q3_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Deep research in Gen AI tools provides a detailed, organized report by analyzing \\_\\_\\_\\_\\_\\_\\_ sources.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "UNDERSTAND",
+        "defining_deep_research",
+        "deep_research_definition_q3_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "multiple",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "single",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "outdated",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "creative",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because deep research analyzes multiple sources to create a comprehensive report, unlike basic search which answers quick questions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "73b51641-f4c3-4c65-add6-0b7022eb6aae",
+    "question_key": "deep_research_definition_q3_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Deep research in Gen AI tools provides comprehensive reports by analyzing and summarizing information from multiple sources.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "UNDERSTAND",
+        "defining_deep_research",
+        "deep_research_definition_q3_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because deep research involves analyzing and summarizing information from multiple sources to create a detailed report.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d07a73d-c984-46b8-b775-13a62162e7cb",
+    "question_key": "deep_research_definition_q3_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Deep research in Gen AI tools is faster than basic search for retrieving information.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "UNDERSTAND",
+        "defining_deep_research",
+        "deep_research_definition_q3_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because deep research takes more time than basic search as it analyzes multiple sources to provide a detailed report.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e8645992-26e9-4c4d-ade6-fda57cee74a6",
+    "question_key": "deep_research_definition_q3_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Deep research provides a detailed report by analyzing multiple sources.\nStatement II: Basic search answers quick questions without detailed analysis.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "UNDERSTAND",
+        "defining_deep_research",
+        "deep_research_definition_q3_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct as deep research provides detailed reports by analyzing multiple sources, whereas basic search answers quick questions without detailed analysis.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "44a7fd58-00fb-452e-8dbd-fa985322c950",
+    "question_key": "deep_research_definition_q3_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of deep research in Gen AI tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "UNDERSTAND",
+        "defining_deep_research",
+        "deep_research_definition_q3_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It analyzes multiple sources",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It provides a detailed, organized report",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It answers quick questions in seconds",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It compares different viewpoints before summarizing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct because deep research analyzes multiple sources, compares viewpoints, and provides detailed reports, unlike basic search which answers quick questions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bb2c4f5c-0d70-4417-9e16-ce4046af330e",
+    "question_key": "deep_research_definition_q3_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does deep research in Gen AI tools involve?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "UNDERSTAND",
+        "defining_deep_research",
+        "deep_research_definition_q3_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Analyzing multiple sources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Comparing different viewpoints",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Providing a detailed, organized report",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All options are correct because deep research involves analyzing multiple sources, comparing viewpoints, and providing a detailed report.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f1d7c6e3-2b56-4cce-b18f-09f7c1e56380",
+    "question_key": "deep_research_definition_q3_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following features with the correct type of Gen AI capability:\nList I (Features):\nA. Provides a detailed, organized report\nB. Answers quick questions in seconds\nC. Analyzes multiple sources\nList II (Capabilities):\n1. Basic Search\n2. Deep Research",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Deep Research",
+        "UNDERSTAND",
+        "defining_deep_research",
+        "deep_research_definition_q3_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because deep research provides detailed reports and analyzes multiple sources, while basic search answers quick questions in seconds.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c808dbfb-b0d9-4565-a51f-8e59b7fbb1f0",
+    "question_key": "deep_research_use_cases_q8_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Deep research in Gen AI can assist with major purchase decisions by comparing information from multiple sources.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Use Cases for Deep Research",
+        "UNDERSTAND",
+        "use_cases_for_deep_research",
+        "deep_research_use_cases_q8_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true because deep research is designed to gather, analyze, and summarize information from multiple sources, making it ideal for major purchase decisions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "43aa4bea-cc68-4fbf-87a2-48dfda04ef90",
+    "question_key": "deep_research_use_cases_q8_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Deep research in Gen AI is primarily used for quick, single-answer responses to simple questions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Use Cases for Deep Research",
+        "UNDERSTAND",
+        "use_cases_for_deep_research",
+        "deep_research_use_cases_q8_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false because deep research is meant for comprehensive analysis and detailed decision-making, not for quick, single-answer responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "62c47051-3f27-4521-b011-80f46b752f22",
+    "question_key": "deep_research_use_cases_q8_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Deep research is ideal for investment analysis and career planning.\nStatement II: Deep research is only useful for creative writing tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Use Cases for Deep Research",
+        "UNDERSTAND",
+        "use_cases_for_deep_research",
+        "deep_research_use_cases_q8_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because deep research is suitable for tasks like investment analysis and career planning, but it is not limited to creative writing tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ff06e8de-b65f-45ff-8e7a-abac22f99968",
+    "question_key": "deep_research_use_cases_q8_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following tasks can Gen AI's deep research capability assist with?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Use Cases for Deep Research",
+        "UNDERSTAND",
+        "use_cases_for_deep_research",
+        "deep_research_use_cases_q8_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Academic research",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Career planning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Major purchase decisions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because deep research can assist with academic research, career planning, and major purchase decisions by gathering and analyzing information from multiple sources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "248fe0ea-018f-4e06-b84f-f8e9ff81d244",
+    "question_key": "deep_research_use_cases_q8_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following tasks cannot be assisted by Gen AI's deep research capability?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gen AI Capabilities",
+        "Use Cases for Deep Research",
+        "UNDERSTAND",
+        "use_cases_for_deep_research",
+        "deep_research_use_cases_q8_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Academic research",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Career planning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Major purchase decisions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct because deep research is suitable for academic research, career planning, and major purchase decisions, as it gathers and synthesizes detailed insights.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

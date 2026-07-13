@@ -1,0 +1,726 @@
+[
+  {
+    "question_id": "648e4bb3-fbfa-4be8-a2bb-f3409d6bddc3",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which component of an AI workflow serves as the starting point where data or a trigger enters the system?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "Workflow Structure",
+        "UNDERSTAND",
+        "understanding_ai_workflow_structure",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Input",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Output",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connection",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The input is the starting point of an AI workflow where data or a trigger enters the system.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "89fd4ff9-e607-4896-9fb0-8c9167e9d2ae",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_\\_ are predefined sequences of steps that use artificial intelligence to complete tasks automatically.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "Definition",
+        "REMEMBER",
+        "definantion_of_ai_workflows",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "AI workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automated processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "AI triggers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Workflow nodes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI workflows are predefined sequences of steps that use artificial intelligence to complete tasks automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cf60430b-a838-4981-ae06-63398bea5278",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI workflows can be applied to customer service, social media content creation, and e-commerce operations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "Applications",
+        "APPLY",
+        "identifying_ai_workflow_applications",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI workflows are versatile and can be used in customer service, social media content creation, and e-commerce operations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e1f42fda-6c94-4f6f-8ca7-f6cfd5e39bdc",
+    "question_key": "q04_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI workflows take more time than manual processes for repetitive tasks like social media posting.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "Workflow vs Manual Process",
+        "ANALYZE",
+        "comparing_manual_vs_ai_workflows",
+        "q04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI workflows significantly reduce the time required for repetitive tasks compared to manual processes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7f10a7eb-10e5-41e7-b63d-b18c88e15a0b",
+    "question_key": "q05_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: n8n allows integration with Google Sheets, Slack, and Twitter. Statement II: n8n workflows cannot be triggered manually.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Platform",
+        "Capabilities",
+        "UNDERSTAND",
+        "exploring_n8n_platform_capabilities",
+        "q05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct, but Statement II is false because n8n workflows can be triggered manually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f42da2ab-5bb7-483a-8811-54a0d2a340d8",
+    "question_key": "q06_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are examples of nodes in n8n workflows?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Platform",
+        "Nodes",
+        "APPLY",
+        "using_nodes_in_workflows",
+        "q06_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Google Sheets Trigger",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Slack Node",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "HTTP Request Node",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Manual Trigger Node",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Nodes like Google Sheets Trigger, Slack Node, HTTP Request Node, and Manual Trigger Node are examples of nodes used in n8n workflows. Each performs specific actions or initiates workflows based on predefined conditions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3b20e65c-6761-4c91-a4fa-131f0870c635",
+    "question_key": "q07_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Predefined paths in AI workflows are fixed sequences that follow the exact steps set by the user. Which of the following statements are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "Predefined Paths",
+        "UNDERSTAND",
+        "understanding_predefined_paths_in_ai",
+        "q07_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They ensure consistency in task execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They allow deviations only when changed by the user",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They are essential for automation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All statements describe the characteristics of predefined paths in AI workflows.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "08363d77-487b-4462-b47a-4727d224d432",
+    "question_key": "q10_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does the Google Sheets Trigger node do in an n8n workflow?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Platform",
+        "Google Sheets Trigger",
+        "APPLY",
+        "utilizing_google_sheets_trigger",
+        "q10_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Sends messages to Slack",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reads from and writes data to Google Sheets automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Posts content on social media",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Creates HTTP requests to APIs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Google Sheets Trigger node reads from and writes data to Google Sheets automatically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bb4022a0-1439-4673-ae2f-15d629688f61",
+    "question_key": "q11_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "One common application of AI workflows is \\_\\_\\_\\_\\_\\_\\_ content for social media platforms.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "Applications",
+        "APPLY",
+        "ai_work_flow_application",
+        "q11_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "analyzing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "adapting",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "deleting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "storing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI workflows are commonly used to adapt content for different social media platforms.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "38982555-654a-4167-969a-18df30092773",
+    "question_key": "q12_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The SplitInBatches node in n8n is used to break large sets of data into smaller, manageable chunks for processing.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Platform",
+        "Nodes Examples",
+        "UNDERSTAND",
+        "n8n_nodes_examples",
+        "q12_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The SplitInBatches node is designed to divide large sets of data into smaller chunks for easier processing.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d30c007c-b9fc-4f53-bded-3511b4c86539",
+    "question_key": "q13_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Time-based scheduling triggers workflows for every row in a Google Sheet regardless of updates.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Platform",
+        "Scheduling",
+        "APPLY",
+        "implementing_time_based_scheduling",
+        "q13_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Time-based scheduling triggers workflows only for new or updated rows since the last check.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "40967bd9-6e0c-4029-a155-752bf41b5830",
+    "question_key": "q14_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: AI workflows are designed to optimize repetitive tasks. Statement II: Human setup is not required in AI workflows.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "Workflow Design",
+        "UNDERSTAND",
+        "designing_ai_workflow_steps",
+        "q14_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct, but Statement II is false because human setup is required for certain steps in AI workflows.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1d8f95b4-5105-4c05-b471-2f3803a84431",
+    "question_key": "q16_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of connections in n8n workflows?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Platform",
+        "Connections",
+        "UNDERSTAND",
+        "connecting_nodes_in_n8n",
+        "q16_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Establish links between nodes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Route data through workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Enable seamless communication between steps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Connections in n8n workflows establish links between nodes, route data, and enable seamless communication.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d5fb9699-cc17-4160-af54-fe10ead02681",
+    "question_key": "q17_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is not a valid trigger type in n8n workflows?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Platform",
+        "Workflow Triggers",
+        "APPLY",
+        "triggering_workflows_with_events",
+        "q17_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Manual Trigger",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Time-based Schedule",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Event-based Trigger",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All listed trigger types are valid in n8n workflows.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "62b1af51-ac83-43e8-93f9-c44fe26dee8e",
+    "question_key": "q19_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI workflows reduce human effort by automating \\_\\_\\_\\_\\_\\_\\_ tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "AI vs Human Effort",
+        "UNDERSTAND",
+        "analyzing_ai_vs_human_effort",
+        "q19_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "repetitive",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "creative",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "strategic",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "manual",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI workflows are designed to automate repetitive tasks, reducing human effort.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "48c18815-b355-4d53-abab-db1b3e2eb8b3",
+    "question_key": "q20_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "AI workflows can tailor content for specific social media platforms automatically.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Workflows",
+        "Content Adaptation",
+        "APPLY",
+        "adapting_content_for_platforms",
+        "q20_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "AI workflows can automatically adapt content for different social media platforms.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

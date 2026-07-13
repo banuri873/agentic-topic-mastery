@@ -1,0 +1,1793 @@
+[
+  {
+    "question_id": "e8deecc7-423a-4054-8da5-ac067e716396",
+    "question_key": "llm_definition_q1",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary function of a Large Language Model (LLM)?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Definition and role in generative AI",
+        "UNDERSTAND",
+        "llm_defination",
+        "llm_definition_q1"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To store vast amounts of data for retrieval",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To understand, generate, and process human language",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To act as a database management system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To perform hardware-level computations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "An LLM is an advanced AI model trained on vast text data to understand, generate, and process human language, making it the core of generative AI applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b0b09daa-7ec0-489b-b42a-5e552aa59b27",
+    "question_key": "open_vs_closed_q3",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key difference between `open source` and `closed source` models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Open source models are free and customizable, while closed source models are proprietary and require payment",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Open source models are always less accurate than closed source models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Closed source models are proprietary and restrict access to their source code, while open source models provide full access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Open source models require powerful hardware, while closed source models do not",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because open source models are publicly available, free to use, and customizable, while closed source models are proprietary and often require payment for access. Options 2, 3, and 4 are incorrect because they either make unsupported claims about accuracy, misrepresent the nature of proprietary restrictions, or generalize hardware requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c0817c7f-d52a-43ec-a201-3ca4b85370ca",
+    "question_key": "multimodal_llms_q6",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How do `multimodal LLMs` differ from traditional LLMs in their capabilities?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "multimodal_llms",
+        "capabilities_and_differences",
+        "UNDERSTAND",
+        "differentiate_multimodal_and_traditional_llms",
+        "multimodal_llms_q6"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They only generate outputs in text format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They process and generate data across formats like text, images, audio, and video",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They require fewer computational resources to train",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They are exclusively developed as open source models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because multimodal LLMs can handle multiple data formats, such as text, images, audio, and video, unlike traditional LLMs that focus solely on text. Options 1, 3, and 4 are incorrect as they misrepresent the capabilities or development of multimodal LLMs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8277dcd3-060e-4b15-bcbb-cb18007cd987",
+    "question_key": "fine_tuned_q8",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does fine-tuning a pre-trained LLM model improve its performance?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Fine-Tuned Models",
+        "Definition and use",
+        "APPLY",
+        "explaining_fine_tuned_models",
+        "fine_tuned_q8"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "By increasing the number of parameters in the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By training the model on additional task-specific data",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "By reducing the model's computational requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By making the model open source",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Fine-tuning involves training a pre-trained LLM with additional task-specific data to improve its performance for specialized tasks or domains.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d7a05a3-77f9-452f-99ec-9c88e87b7991",
+    "question_key": "hugging_face_q10",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What makes Hugging Face a unique platform for machine learning practitioners?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face Platform",
+        "Features and ecosystem",
+        "UNDERSTAND",
+        "exploring_hugging_face_platform",
+        "hugging_face_q10"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It only hosts models for text generation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides a collaborative ecosystem for models, datasets, and applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is exclusively for programmers to build software",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is a closed source platform for AI research",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hugging Face offers a collaborative ecosystem where the machine learning community shares models, datasets, and applications, making it accessible to all.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3a6dc4bf-fe3c-4fc6-b296-71c7bf188863",
+    "question_key": "llm_definition_q1_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the core role of a Large Language Model (LLM) in generative AI?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Definition and role in generative AI",
+        "UNDERSTAND",
+        "llm_defination",
+        "llm_definition_q1_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To understand, generate, and process human language",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To perform hardware-level computations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To store and retrieve structured data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To manage cloud-based storage systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The core role of an LLM is to understand, generate, and process human language, making it essential for generative AI applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e989cf81-4e46-465d-86c2-85118a54c79d",
+    "question_key": "llm_definition_q1_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Large Language Models (LLMs) are trained on vast text data to understand, generate, and process human language.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Definition and role in generative AI",
+        "UNDERSTAND",
+        "llm_defination",
+        "llm_definition_q1_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs are advanced AI models trained on large text datasets to understand, generate, and process human language, which is their primary function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fe15d404-4da2-4aa5-bd47-e39445785646",
+    "question_key": "llm_definition_q1_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The primary function of a Large Language Model (LLM) is to perform hardware-level computations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Definition and role in generative AI",
+        "UNDERSTAND",
+        "llm_defination",
+        "llm_definition_q1_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs are not designed for hardware-level computations; their primary function is to understand, generate, and process human language.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91fdae11-0351-4dd2-b646-662b8988cf59",
+    "question_key": "llm_definition_q1_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Large Language Models (LLMs) are trained on vast amounts of text data.\nStatement II: LLMs are primarily used to manage databases and hardware systems.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Definition and role in generative AI",
+        "UNDERSTAND",
+        "llm_defination",
+        "llm_definition_q1_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct as LLMs are trained on vast text data, but Statement II is incorrect because LLMs are not designed for managing databases or hardware systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "09778ab9-5943-488e-bf02-e01572700845",
+    "question_key": "llm_definition_q1_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are functions of a Large Language Model (LLM)? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Definition and role in generative AI",
+        "UNDERSTAND",
+        "llm_defination",
+        "llm_definition_q1_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Text generation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Language understanding",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Hardware-level computation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Summarization",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs are designed for tasks like text generation, language understanding, and summarization, but not for hardware-level computation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5a1941d9-ba60-47a0-9845-cf8ee3774c3e",
+    "question_key": "llm_definition_q1_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the primary capabilities of a Large Language Model (LLM)?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Definition and role in generative AI",
+        "UNDERSTAND",
+        "llm_defination",
+        "llm_definition_q1_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Text generation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Language understanding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Summarization",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs are capable of text generation, language understanding, and summarization, making all of the given options correct.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f954622-ff58-4ed4-91c6-9e803da836fd",
+    "question_key": "llm_definition_q1_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a primary function of a Large Language Model (LLM)?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Definition and role in generative AI",
+        "UNDERSTAND",
+        "llm_defination",
+        "llm_definition_q1_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Managing hardware systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Acting as a database",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Performing low-level computations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the listed options represent a primary function of an LLM, which is to understand, generate, and process human language.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f55f3307-41ac-442f-9d96-fcb71c94e752",
+    "question_key": "llm_definition_q1_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following LLM capabilities with their descriptions:\nList I (Capabilities):\nA. Text generation\nB. Summarization\nC. Language understanding\nList II (Descriptions):\n1. Producing coherent and contextually relevant text from prompts\n2. Extracting and condensing key information from lengthy texts\n3. Interpreting and processing the meaning of human language",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "LLM Capabilities",
+        "UNDERSTAND",
+        "Understand the core capabilities of LLMs",
+        "llm_definition_q1_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Text generation involves producing coherent text (A-1), summarization focuses on condensing information (B-2), and language understanding relates to interpreting human language (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "27233493-bde8-4f47-940c-54077898eab4",
+    "question_key": "open_vs_closed_q3_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement best describes open source models compared to closed source models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Open source models are free and modifiable, while closed source models are proprietary",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Open source models are always faster than closed source models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Closed source models are easier to customize than open source models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Open source models always provide better customer support than closed source models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because open source models are free to use and modify, while closed source models are proprietary and restrict access. The other options are incorrect as they make unsupported or false claims.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b70cc033-0c60-4dc6-b84f-3cd3d5d56360",
+    "question_key": "open_vs_closed_q3_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Open source models are free and customizable, while closed source models are \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "proprietary",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "open to everyone",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "always free",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "fully modifiable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct answer is \"proprietary\" because closed source models are not publicly accessible and are developed by organizations or companies. Other options do not accurately describe closed source models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7717b37c-ed97-4a78-a88d-a9d0b4900443",
+    "question_key": "open_vs_closed_q3_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Open source models allow users to modify and distribute the software freely.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because open source models are publicly available and allow users to modify and distribute the software freely.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b8c41bf9-c80e-4e66-be19-5f6bc1080aa4",
+    "question_key": "open_vs_closed_q3_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Closed source models are always free and fully customizable",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Open vs Closed Source Models",
+        "Closed Source Models",
+        "REMEMBER",
+        "Identify the limitations of closed source models",
+        "open_vs_closed_q3_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because closed source models are proprietary, often require payment, and do not allow full customization.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b207e368-b577-4436-abac-8955805a5894",
+    "question_key": "open_vs_closed_q3_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Open source models provide full access to their source code.\nStatement II: Closed source models are proprietary and restrict access to their source code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct because open source models provide full access to their source code, while closed source models are proprietary and restrict access.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "af658a7e-73b2-435e-8cf5-0dcbd1396b6c",
+    "question_key": "open_vs_closed_q3_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select all characteristics of open source models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Free to use and modify",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Requires technical knowledge to set up",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Provides complete control over the model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Always requires payment for access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are correct because open source models are free, modifiable, and provide full control but may require technical expertise. Option 4 is incorrect as open source models are free.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "07045df1-b398-487f-a309-26f9601115e4",
+    "question_key": "open_vs_closed_q3_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about open source models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They are free to use and modify",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They provide complete control over the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They can be run locally for privacy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All options are correct because open source models are free, modifiable, provide control, and can be run locally for privacy.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "402cbe68-24ef-472d-873b-15e2a609ec35",
+    "question_key": "open_vs_closed_q3_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about closed source models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They are always free to use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They allow unrestricted access to source code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They are fully customizable by users",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the options are correct because closed source models are proprietary, often require payment, restrict access, and do not allow full customization.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "705e5873-0777-4863-aedd-4866e80de1e0",
+    "question_key": "open_vs_closed_q3_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following characteristics to the correct model type:\nList I:\nA. Free to use and modify\nB. Proprietary and restricts access\nC. Provides complete control over the model\nList II:\n1. Open source models\n2. Closed source models",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "open_vs_closed_models",
+        "differences_and_characteristics",
+        "UNDERSTAND",
+        "compare_open_and_closed_models",
+        "open_vs_closed_q3_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-1, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because open source models are free and modifiable, provide complete control, while closed source models are proprietary and restrict access.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e3f0b44d-9756-4b5a-9aaf-b34847183733",
+    "question_key": "multimodal_llms_q6_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "Multimodal LLMs can process and generate outputs in formats such as text, images, audio, and \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "multimodal_llms",
+        "capabilities_and_differences",
+        "UNDERSTAND",
+        "differentiate_multimodal_and_traditional_llms",
+        "multimodal_llms_q6_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "video",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "spreadsheets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "tables",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "all of the given",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 4 is correct because multimodal LLMs are capable of processing and generating outputs in multiple formats, including text, images, audio, and video. The other options represent specific formats that are encompassed within the capabilities of multimodal LLMs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ace73a68-f7ef-4f55-bd16-62009b8f05ce",
+    "question_key": "multimodal_llms_q6_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Multimodal LLMs can process and generate outputs across multiple formats, including images and audio.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "multimodal_llms",
+        "capabilities_and_differences",
+        "UNDERSTAND",
+        "differentiate_multimodal_and_traditional_llms",
+        "multimodal_llms_q6_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because multimodal LLMs are explicitly described as being capable of handling data formats like text, images, audio, and video, unlike traditional LLMs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8e25e55f-0b50-4112-a45f-c9e4b6fb29fd",
+    "question_key": "multimodal_llms_q6_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Multimodal LLMs are limited to processing and generating text-based content only.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "multimodal_llms",
+        "capabilities_and_differences",
+        "UNDERSTAND",
+        "differentiate_multimodal_and_traditional_llms",
+        "multimodal_llms_q6_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because multimodal LLMs are explicitly capable of handling multiple data formats, including text, images, audio, and video, unlike traditional LLMs that focus only on text.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "15104c6f-78ac-4cb0-aa94-86023725963a",
+    "question_key": "multimodal_llms_q6_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Multimodal LLMs can process and generate outputs in text, images, audio, and video formats.\nStatement II: Traditional LLMs are designed to handle multiple data formats, including video and audio.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "multimodal_llms",
+        "capabilities_and_differences",
+        "UNDERSTAND",
+        "differentiate_multimodal_and_traditional_llms",
+        "multimodal_llms_q6_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 1 is correct because Statement I accurately describes multimodal LLMs, while Statement II is incorrect as traditional LLMs are limited to text-based data formats.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3355b6b2-eca0-48c4-acc9-caead32bcf4f",
+    "question_key": "multimodal_llms_q6_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are capabilities of multimodal LLMs? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "multimodal_llms",
+        "capabilities_and_differences",
+        "UNDERSTAND",
+        "differentiate_multimodal_and_traditional_llms",
+        "multimodal_llms_q6_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Generating outputs in text format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Processing and generating video content",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Translating between multiple languages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Handling audio-based data",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, 3, and 4 are correct because multimodal LLMs can process and generate data in text, video, audio formats, and also translate between multiple languages as part of their advanced capabilities across diverse modalities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f0471ebe-2e14-4216-93ba-77fce06017dc",
+    "question_key": "multimodal_llms_q6_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the capabilities of multimodal LLMs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "multimodal_llms",
+        "capabilities_and_differences",
+        "UNDERSTAND",
+        "differentiate_multimodal_and_traditional_llms",
+        "multimodal_llms_q6_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Processing and generating text-based data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Handling audio and video content",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Generating outputs across multiple formats",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 4 is correct because all the listed capabilities — processing text, handling audio and video, and generating outputs across formats — are features of multimodal LLMs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1a349ef6-79de-42b7-ae62-bc75de057a96",
+    "question_key": "fine_tuned_q8_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Fine-tuning a pre-trained LLM involves training it with \\_\\_\\_\\_\\_\\_\\_ to improve its performance for specialized tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Fine-Tuned Models",
+        "Definition and use",
+        "UNDERSTAND",
+        "explaining_fine_tuned_models",
+        "fine_tuned_q8_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "task-specific data",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "multimodal inputs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "additional parameters",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "reduced resources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Fine-tuning involves training a pre-trained LLM with task-specific data to enhance its performance for specialized tasks or domains.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ecbf9111-76c6-4ea1-aacc-c05224746cf8",
+    "question_key": "fine_tuned_q8_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Fine-tuning a pre-trained LLM improves its performance by training it with additional task-specific data.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Fine-Tuned Models",
+        "Definition and use",
+        "UNDERSTAND",
+        "explaining_fine_tuned_models",
+        "fine_tuned_q8_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Fine-tuning enhances a pre-trained LLM's performance by training it with additional task-specific data for specialized tasks or domains.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3fcdb7da-c2a2-4bfe-8536-6d8738990694",
+    "question_key": "fine_tuned_q8_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Fine-tuning a pre-trained LLM increases the number of parameters in the model.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Fine-Tuned Models",
+        "Definition and use",
+        "UNDERSTAND",
+        "explaining_fine_tuned_models",
+        "fine_tuned_q8_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Fine-tuning does not increase the number of parameters; it trains the model with task-specific data to improve performance for specialized tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5b19b89b-2f20-422f-bd38-b3e41bab5c97",
+    "question_key": "fine_tuned_q8_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Fine-tuning a pre-trained LLM involves training it with additional task-specific data.\nStatement II: Fine-tuning increases the number of parameters in the model.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Fine-Tuned Models",
+        "Definition and use",
+        "UNDERSTAND",
+        "explaining_fine_tuned_models",
+        "fine_tuned_q8_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct as fine-tuning uses task-specific data to improve performance. Statement II is incorrect as fine-tuning does not increase the number of parameters.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "325267c4-a30a-47e7-9196-9324930140e5",
+    "question_key": "fine_tuned_q8_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What are the benefits of fine-tuning a pre-trained LLM model?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Fine-Tuned Models",
+        "Definition and use",
+        "UNDERSTAND",
+        "explaining_fine_tuned_models",
+        "fine_tuned_q8_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It enhances performance for specialized tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It uses task-specific data for training",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It builds on pre-existing knowledge in the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Fine-tuning enhances performance for specialized tasks by using task-specific data and leveraging the pre-existing knowledge of the pre-trained model.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a34f60f-6251-42b6-a197-1785d908476d",
+    "question_key": "fine_tuned_q8_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following aspects of fine-tuning with their descriptions:\nList I (Aspects):\nA. Task-specific data\nB. Pre-trained knowledge\nC. Specialized tasks\nList II (Descriptions):\n1. Builds on this to improve performance\n2. Used to train the model further\n3. Performance is optimized for these",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Fine-Tuning LLMs",
+        "Process of Fine-Tuning",
+        "UNDERSTAND",
+        "Understand the components and process of fine-tuning LLMs",
+        "fine_tuned_q8_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Task-specific data (A) is used to train the model further (2), pre-trained knowledge (B) is built upon to improve performance (1), and specialized tasks (C) are the focus for optimization (3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bcf10aab-d468-4db1-bfce-08095c3e008e",
+    "question_key": "hugging_face_q10_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Hugging Face allows the machine learning community to collaborate on models, datasets, and applications.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face Platform",
+        "Features and ecosystem",
+        "UNDERSTAND",
+        "exploring_hugging_face_platform",
+        "hugging_face_q10_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "True is correct because Hugging Face provides a collaborative ecosystem for sharing models, datasets, and applications, as stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c9d4b6dc-013a-47bc-bb5e-8d58fb5dda9a",
+    "question_key": "hugging_face_q10_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Hugging Face is exclusively for programmers to collaborate on software development.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face Platform",
+        "Features and ecosystem",
+        "UNDERSTAND",
+        "exploring_hugging_face_platform",
+        "hugging_face_q10_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "False is correct because Hugging Face is open to everyone, not just programmers, and focuses on models, datasets, and applications for machine learning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5e1ec3f7-0d51-4216-a762-98e6542ac24e",
+    "question_key": "hugging_face_q10_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Hugging Face is a platform for sharing AI models, datasets, and applications.\nStatement II: Hugging Face is exclusively focused on closed-source AI research.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face Platform",
+        "Features and ecosystem",
+        "UNDERSTAND",
+        "exploring_hugging_face_platform",
+        "hugging_face_q10_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because Hugging Face provides a collaborative ecosystem for sharing AI resources, while it is not focused exclusively on closed-source research.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0dc97f7b-23d7-4b2e-82aa-dd004441bfd2",
+    "question_key": "hugging_face_q10_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are features of Hugging Face? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face Platform",
+        "Features and ecosystem",
+        "UNDERSTAND",
+        "exploring_hugging_face_platform",
+        "hugging_face_q10_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Hosting pre-trained models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Providing a collaborative ecosystem for AI resources",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting closed-source AI research only",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Allowing users to share datasets and applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 4 are correct because Hugging Face hosts pre-trained models, fosters collaboration, and allows sharing of datasets and applications, as stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "05a2d640-f924-4910-a15f-84ec1e0ac0ce",
+    "question_key": "hugging_face_q10_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Hugging Face offer to the machine learning community?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face Platform",
+        "Features and ecosystem",
+        "UNDERSTAND",
+        "exploring_hugging_face_platform",
+        "hugging_face_q10_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A platform for sharing models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A repository for datasets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools for building applications",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct because Hugging Face provides a collaborative ecosystem for sharing models, datasets, and applications, as described in the material.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

@@ -1,0 +1,668 @@
+[
+  {
+    "question_id": "e231dc56-e3f8-4cf3-83c2-5becbbfcee7b",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is systematic evaluation of a RAG system critical for a Personal Finance AI Advisor?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAG Evaluation Fundamentals",
+        "UNDERSTAND",
+        "understanding_rag_evaluation_need",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To measure how quickly the system responds to user queries",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Because incorrect financial advice can result in real money loss and users need reliable information",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To ensure the system uses the latest machine learning algorithms",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To reduce the cost of running the application in production",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material emphasizes that when a financial advisor gives wrong information (like an incorrect GST rate or a non-existent tax scheme), it causes real financial harm to users, making systematic evaluation essential.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "80eb7b76-50c6-4407-b152-3fd16b6234e1",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "RAG systems require their own evaluation approach because there are two things to check: did the `retriever` find the right documents, and did the `LLM` use them correctly?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAG Evaluation Frameworks",
+        "UNDERSTAND",
+        "understand_rag_evaluation_components",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True — the retriever and LLM are the two core components evaluated in RAG systems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False — RAG evaluation only checks if the LLM generates correct answers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False — RAG evaluation only checks if documents are retrieved, not how they are used",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False — RAG systems do not require separate evaluation from standard LLM evaluation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly states that RAG evaluation must check both retriever performance (finding the right documents) and LLM generation performance (using them correctly), distinguishing RAG evaluation from general LLM evaluation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "953e428e-920e-4b97-bcf4-2365f4520f53",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "RAGAS is an open-source library that automatically evaluates RAG systems by using an LLM to judge both retrieval and generation quality.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Framework",
+        "UNDERSTAND",
+        "identifying_ragas_framework_purpose",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material defines RAGAS as an open-source library that automatically evaluates RAG systems using an LLM as judge to assess both document retrieval and LLM usage.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6ea9d1af-3117-4d8f-8536-6a32e3927765",
+    "question_key": "q04_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Context Precision evaluates whether relevant chunks are ranked higher than irrelevant ones in the retrieved results. Statement II: Context Precision measures the total number of relevant documents that were successfully retrieved.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Metrics",
+        "UNDERSTAND",
+        "explaining_context_precision_metric",
+        "q04_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Context Precision assesses ranking quality (whether relevant chunks are placed at the top), not the total count of retrieved documents; measuring total count is the purpose of Context Recall.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a91bdfac-4273-4b87-9b55-7465f47846b5",
+    "question_key": "q05_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does Context Recall measure in a RAG system?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Metrics",
+        "UNDERSTAND",
+        "explaining_context_recall_metric",
+        "q05_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "How well the LLM generates responses that match the user's question",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "How many of the relevant documents were successfully retrieved and not missed",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "How quickly the retriever returns results from the vector store",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "How accurately the embedding model represents document semantics",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material defines Context Recall as a metric that measures how many relevant documents were successfully retrieved, focusing on not missing important results.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "21d9007e-c913-4747-91c6-ed89831bcb5e",
+    "question_key": "q06_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_ measures how factually consistent a response is with the retrieved context, checking whether the LLM used the provided documents correctly or hallucinated extra information.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Metrics",
+        "UNDERSTAND",
+        "explaining_faithfulness_metric",
+        "q06_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Answer Relevancy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Faithfulness",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Context Precision",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Context Recall",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material explicitly defines Faithfulness as the metric that evaluates factual consistency between the response and retrieved context, detecting hallucinations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ff16868e-94cf-497a-a73d-24f2d47ef8e0",
+    "question_key": "q07_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Answer Relevancy measures how well the retriever ranked relevant documents higher than irrelevant ones.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Metrics",
+        "UNDERSTAND",
+        "explaining_answer_relevancy_metric",
+        "q07_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Answer Relevancy measures how relevant a response is to the user input, not retriever ranking; Context Precision measures retriever ranking quality.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0bc1889f-3b31-4a99-a78e-8d4b58dace45",
+    "question_key": "q08_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are the four fields that RAGAS requires when collecting RAG outputs for evaluation?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "Evaluating with RAGAS",
+        "UNDERSTAND",
+        "collecting_rag_outputs_for_evaluation",
+        "q08_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "user_input (the question asked)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "response (the answer generated by the RAG bot)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "retrieved_contexts (the document chunks that were retrieved)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "reference (the ground truth expected correct answer)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material specifies that the four fields collected for each question are user_input, response, retrieved_contexts, and reference. These are the exact four fields that RAGAS expects in the evaluation dataset.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0064c0e1-943e-49b3-ae13-f804cdb4282f",
+    "question_key": "q09_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Given the code snippet below, what type of object is assigned to `evaluator_llm`?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Evaluator LLM Configuration",
+        "UNDERSTAND",
+        "understand_llm_factory_output",
+        "q09_co"
+      ],
+      "multimedia": [],
+      "code": "|\n  import os\n  from google import genai\n  from google.colab import userdata\n  from ragas.llms import llm_factory\n  os.environ[\"GOOGLE_API_KEY\"] = userdata.get(\"GEMINI_API_KEY\")\n  client = genai.Client(api_key=os.environ.get(\"GOOGLE_API_KEY\"))\n  evaluator_llm = llm_factory(\"gemini-2.5-flash\", provider=\"google\", client=client)",
+      "code_language": "python"
+    },
+    "options": [
+      {
+        "content": "A `Client` object from the genai library",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An `LLM` object compatible with RAGAS metrics",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A string containing the model name",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A NoneType object (the function returns nothing)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the material explains that `llm_factory()` converts a model name, provider, and client into a format that RAGAS can use — specifically, it returns an LLM object that any RAGAS metric can use as a judge.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "592ba03e-8913-4ec7-8999-318fe26b469f",
+    "question_key": "q10_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly instantiates a RAGAS metric with an evaluator LLM?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Metrics Instantiation",
+        "UNDERSTAND",
+        "create_ragas_metric_instances",
+        "q10_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`faithfulness = Faithfulness(llm=evaluator_llm)`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`context_precision = ContextPrecision(llm=evaluator_llm)`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`context_recall = ContextRecall(llm=evaluator_llm)`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three options (1, 2, and 3) are valid instantiations. The material shows that each RAGAS metric — `Faithfulness`, `ContextPrecision`, and `ContextRecall` — is instantiated as a class with the evaluator LLM passed as a parameter, and all three are used together in the evaluation workflow.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7bf43749-67e0-4a42-afc0-2c556ba1ed76",
+    "question_key": "q11_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each RAGAS evaluation dataset field with its definition.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Evaluation Dataset Structure",
+        "UNDERSTAND",
+        "map_ragas_fields_to_definitions",
+        "q11_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`user_input` = question asked; `retrieved_contexts` = document chunks; `reference` = ground truth answer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`user_input` = ground truth answer; `retrieved_contexts` = question asked; `reference` = document chunks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`user_input` = document chunks; `retrieved_contexts` = ground truth answer; `reference` = question asked",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`user_input` = ground truth answer; `retrieved_contexts` = document chunks; `reference` = question asked",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material specifies that `user_input` is the question asked, `retrieved_contexts` are the document chunks returned by the retriever, and `reference` is the ground truth expected correct answer, as shown in the eval_data structure example.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8230a06a-fa9f-4544-9748-a2d0caecedc9",
+    "question_key": "q12_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the RAGAS score interpretation guide, what does a score between 0.5 and 0.7 indicate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "Understanding Results",
+        "UNDERSTAND",
+        "interpreting_ragas_score_ranges",
+        "q12_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Excellent performance with no issues to address",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Good performance with minor issues to address",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Needs improvement and investigation of weak areas",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Serious issues indicating the advisor is unreliable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The material's score range table shows that 0.5-0.7 means \"Needs improvement — investigate the weak areas.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "408f4126-5366-4a2b-ac48-b724f3154db7",
+    "question_key": "q13_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Low `Faithfulness` scores indicate that the LLM is hallucinating information beyond what is in the retrieved documents. Statement II: Low `Faithfulness` scores are fixed by increasing the `k` parameter to retrieve more documents.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Metrics Debugging",
+        "UNDERSTAND",
+        "distinguish_ragas_metric_fixes",
+        "q13_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both statements are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither statement is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is accurate — the material states that low Faithfulness means the LLM is hallucinating beyond the documents. Statement II is incorrect — the material specifies that to fix low Faithfulness, you should strengthen the system prompt and lower temperature, not increase `k`. Increasing `k` addresses low `Context Recall`, not low `Faithfulness`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f8888abd-df9a-457b-a30b-ed4d30aa0f06",
+    "question_key": "q14_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Given the code snippet below, what does it accomplish?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to RAG Evaluation",
+        "RAGAS Metrics and Debugging",
+        "UNDERSTAND",
+        "interpret_ragas_debugging_code",
+        "q14_cfun"
+      ],
+      "multimedia": [],
+      "code": "|\n  from ragas import evaluate, EvaluationDataset\n  eval_dataset = EvaluationDataset.from_list(eval_data)\n  results = evaluate(\n      dataset=eval_dataset,\n      metrics=[faithfulness, context_precision, context_recall],\n      llm=evaluator_llm,\n  )\n  print(results)",
+      "code_language": "python"
+    },
+    "options": [
+      {
+        "content": "It retrieves documents and prints the ground truth answers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It runs all RAGAS metrics over the evaluation dataset and prints the combined scores",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It measures only the Context Precision score of the retriever",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It calculates the Faithfulness metric for a single response",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The material explains that the `evaluate()` function runs all provided metrics over the entire dataset in a single call, scoring every question against every metric and returning combined results. This code passes the dataset, three metrics (faithfulness, context_precision, context_recall), and the evaluator LLM to `evaluate()`, then prints the results.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

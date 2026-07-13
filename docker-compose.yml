@@ -1,0 +1,48 @@
+# Production topology (Docker Compose on a VM). Postgres stays external (Neon) via DSNs in .env.
+#
+#   docker compose up -d --build              # 1 api + 1 worker + redis + web
+#   docker compose up -d --scale worker=3     # scale run throughput by worker count
+#
+# .env must supply: POSTGRES_STORE_DSN (+ optional agent/checkpoint DSNs), OPENAI_/OPENROUTER keys,
+# and for SSO: OIDC_CLIENT_ID / OIDC_CLIENT_SECRET / OIDC_ALLOWED_DOMAIN / SESSION_SECRET /
+# PUBLIC_BASE_URL / FRONTEND_ORIGIN. Auth stays OFF until the OIDC creds are set.
+services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redis-data:/data
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      RUN_BACKEND: redis
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      - redis
+    restart: unless-stopped
+    expose:
+      - "5001"          # reached via the `web` reverse proxy (same-origin → cookies + SSE work)
+
+  worker:
+    build: .
+    command: ["python", "-m", "backend.worker"]
+    env_file: .env
+    environment:
+      RUN_BACKEND: redis
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      - redis
+    restart: unless-stopped
+
+  web:
+    build: ./frontend
+    depends_on:
+      - api
+    ports:
+      - "80:80"         # public entrypoint: serves the built SPA + proxies /api → api:5001
+    restart: unless-stopped
+
+volumes:
+  redis-data:

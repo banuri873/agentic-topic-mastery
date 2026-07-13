@@ -1,0 +1,688 @@
+[
+  {
+    "question_id": "fa83137b-e9d4-43a2-a652-baf3344f58ca",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary role of a `Large Language Model (LLM)` in generative AI applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "large_language_models",
+        "role_of_llms",
+        "UNDERSTAND",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To store and manage large datasets",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To serve as the core engine for language understanding and generation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To fully automate human decision-making processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To allocate and optimize hardware resources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Option 2 is correct because an LLM acts as the core engine in generative AI applications, enabling advanced language understanding and generation capabilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac4a331d-af51-4ccd-b3c2-4dc29efc253b",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Large Language Models (LLMs) are capable of text generation, language translation, summarization, and \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Capabilities of LLMs",
+        "REMEMBER",
+        "explaining_llm_capabilities",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "data encryption",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "language understanding",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "image recognition",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "video processing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LLMs are capable of language understanding, which allows them to process and interpret human language.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e8805f22-205f-4271-beb0-9419d3659269",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Building an LLM requires significant compute resources, including CPUs, GPUs, and TPUs.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Resource Requirements",
+        "REMEMBER",
+        "identifying_llm_resource_requirements",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Building an LLM requires substantial compute resources such as CPUs, GPUs, and TPUs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7be4b5fc-472b-4b6c-a578-4e1df2322a4c",
+    "question_key": "q04_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Fine-tuned LLMs are trained from scratch without any pre-existing knowledge.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Pre-trained vs Fine-tuned Models",
+        "UNDERSTAND",
+        "differentiating_pretrained_and_finetuned_models",
+        "q04_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Fine-tuned models build on pre-trained models by adding specific context for specialized tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "02a5b4fe-c052-466a-8819-02a8a16dbf48",
+    "question_key": "q05_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: Multimodal LLMs can process and generate text, images, audio, and video.\nStatement II: Multimodal LLMs are limited to text-based data only.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Multimodal LLMs",
+        "UNDERSTAND",
+        "understanding_multimodal_llms",
+        "q05_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Multimodal LLMs can process and generate multiple data types, including text, images, audio, and video.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c5fce4f2-9162-4b53-a827-a0f889ddd44e",
+    "question_key": "q06_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of closed source models? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Open vs Closed Source Models",
+        "ANALYZE",
+        "comparing_open_and_closed_source_models",
+        "q06_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Not publicly accessible",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Developed and maintained by organizations or companies",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Free to use and modify",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Regular updates and improvements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Closed source models are not publicly accessible, are developed by organizations, and often provide regular updates and improvements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "95be8ca6-29af-45d5-a7b5-ad4ff9db744a",
+    "question_key": "q07_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are advantages of open source models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Open Source Models",
+        "REMEMBER",
+        "listing_pros_and_cons_of_open_source",
+        "q07_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They are free to use and modify",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They allow complete control over the model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They can be run locally for better privacy",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Open source models are free, offer complete control, and can be run locally for enhanced privacy.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b04aad48-fe7c-412a-9ec8-0a87e2803a67",
+    "question_key": "q08_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a disadvantage of closed source models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Large Language Models (LLMs)",
+        "Closed Source Models",
+        "REMEMBER",
+        "listing_pros_and_cons_of_closed_source",
+        "q08_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They lack regular updates",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They are difficult to use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They do not provide customer support",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Closed source models are regularly updated, easy to use, and provide customer support, but they can be expensive and raise privacy concerns.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d287029a-f70c-4139-bc6e-0711c07cf99b",
+    "question_key": "q09_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the organization with its description:\nList I:\nA. Meta\nB. Hugging Face\nC. Stability AI\nD. Mistral AI\nList II:\n1. Specializes in high-performance, open-weight LLMs\n2. Focuses on open generative AI for images and text\n3. Leading hub for AI models, datasets, and tools\n4. Releases state-of-the-art open models",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Open Source Ecosystem",
+        "Open Source AI Research",
+        "ANALYZE",
+        "exploring_open_source_ai_research",
+        "q09_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-4, B-3, C-2, D-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-4, C-1, D-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-4, D-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3, D-4",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Meta releases state-of-the-art open models, Hugging Face is the leading hub for AI models, Stability AI focuses on generative AI, and Mistral AI specializes in high-performance LLMs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "24396499-da34-4f98-a889-ef3f9f014052",
+    "question_key": "q10_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a platform for hosting open-source AI models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Open Source Ecosystem",
+        "Model Hosting Platforms",
+        "REMEMBER",
+        "identifying_open_source_model_platforms",
+        "q10_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "TensorFlow Hub",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Amazon Web Services",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Microsoft Azure",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "IBM Watson",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "TensorFlow Hub is a platform for hosting open-source AI models.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7bdae614-2d6f-4fe1-81cc-82f5108831b3",
+    "question_key": "q11_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Hugging Face is a platform where the machine learning community collaborates on \\_\\_\\_\\_\\_\\_\\_, datasets, and applications.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face",
+        "Understanding Hugging Face",
+        "REMEMBER",
+        "understanding_hugging_face_platform",
+        "q11_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "hardware",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "programming languages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "cloud services",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hugging Face is a platform for collaboration on models, datasets, and applications.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e82d574-5933-4157-b75c-e6670df1a602",
+    "question_key": "q12_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "GitHub is primarily built for programmers to collaborate on software development.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face",
+        "GitHub vs Hugging Face",
+        "REMEMBER",
+        "comparing_github_and_hugging_face",
+        "q12_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "GitHub is a platform designed for programmers to collaborate on software projects.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b57e497f-81f8-41f8-81da-7cc64d084002",
+    "question_key": "q13_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Hugging Face only provides models and does not host datasets or applications.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face",
+        "Hugging Face Resources",
+        "REMEMBER",
+        "explaining_hugging_face_resources",
+        "q13_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hugging Face provides models, datasets, and applications as part of its resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "76e6bc90-5ba5-4f9e-8a03-e27fa44911aa",
+    "question_key": "q14_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: Hugging Face models can be run locally on your machine.\nStatement II: Hugging Face integrates with inference providers like Together AI and Cohere.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Hugging Face",
+        "Using Hugging Face Models",
+        "APPLY",
+        "using_hugging_face_models",
+        "q14_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Hugging Face models can be run locally or via integration with inference providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2d15feae-9681-43d3-9a6d-9c48e3d64278",
+    "question_key": "q15_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about the Meta Llama model? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Meta Llama Model",
+        "Exploring Meta Llama",
+        "APPLY",
+        "exploring_meta_llama_model",
+        "q15_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is an open-source model",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is hosted on Hugging Face",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires fine-tuning for specific tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is a closed-source model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Meta Llama model is an open-source model hosted on Hugging Face and can be fine-tuned for specific tasks.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

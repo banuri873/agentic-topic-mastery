@@ -1,0 +1,328 @@
+[
+  {
+    "question_key": "Q001_AGENT_INVOKE_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "When LANGSMITH_TRACING is set to \"true\", LangChain automatically records every step of the agent's execution—including all tool calls and intermediate steps—in LangSmith without requiring manual instrumentation or additional code changes.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "Given the code snippet that runs the Stock Trading Agent with LangSmith tracing enabled, what happens when the agent processes the user query?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangSmith Observability and Tracing",
+      "Running Agents with Tracing",
+      "UNDERSTAND",
+      "running_agent_with_tracing",
+      "Q001_AGENT_INVOKE_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "7dbf40c9-f467-4ceb-af73-765b33ca54c6",
+        "wrong_answers": [
+          "The agent runs but nothing is recorded because LANGSMITH_TRACING only enables logging, not tracing",
+          "The agent fails because the code does not explicitly call a trace function for each step",
+          "Only the final print statement is recorded; intermediate tool calls are ignored"
+        ],
+        "output": [
+          "The agent runs and produces output; every execution step is automatically recorded in LangSmith without additional instrumentation"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "NA",
+        "code_data": "import os\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\nresponse = agent.invoke({\n    \"messages\": [{\"role\": \"user\", \"content\": \"Should I buy Nvidia today?\"}]\n})\nprint(response[\"messages\"][-1].content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q001_AGENT_INVOKE_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code enables LangSmith tracing by setting the environment variable, then invokes the agent with a user query about buying Nvidia stock. The result is printed, and behind the scenes every step is automatically recorded in LangSmith for later inspection in the dashboard.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the purpose of the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangSmith Observability and Tracing",
+      "Running Agents with Tracing",
+      "UNDERSTAND",
+      "running_agent_with_tracing",
+      "Q001_AGENT_INVOKE_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "6f16c7cc-9ff6-4cf8-8353-6b3ffd270bd9",
+        "wrong_answers": [
+          "To test whether the agent can connect to the LangSmith API and validate credentials",
+          "To manually trace each tool call and log the results to a file",
+          "To convert the agent's response into a format that LangSmith can display in its dashboard"
+        ],
+        "output": [
+          "To configure the environment and run a query through the Stock Trading Agent while recording all execution steps in LangSmith"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "NA",
+        "code_data": "import os\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\nresponse = agent.invoke({\n    \"messages\": [{\"role\": \"user\", \"content\": \"Should I buy Nvidia today?\"}]\n})\nprint(response[\"messages\"][-1].content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q006_TRACEABLE_DECORATOR_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The @traceable decorator from langsmith adds observability by making the function appear as a named run in the trace, but it does not modify the function's logic, return value, or behavior. The function still executes normally and returns its result unchanged. In this case, \"Market crash today\" does not contain \"profit\", so it returns \"neutral\" just as it would without the decorator.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "When a plain Python function is decorated with @traceable and called, the function's output is recorded in LangSmith as a named run, but the function's return value and behavior remain unchanged.",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangSmith Observability and Tracing",
+      "Tracing Custom Functions",
+      "UNDERSTAND",
+      "tracing_custom_functions",
+      "Q006_TRACEABLE_DECORATOR_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f3a70d1b-2fee-417c-a612-748afcb1911d",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langsmith import traceable\n@traceable\ndef classify_news(headline: str) -> str:\n    if \"profit\" in headline.lower():\n        return \"positive\"\n    return \"neutral\"\noutput = classify_news(\"Market crash today\")\nprint(output)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q006_TRACEABLE_DECORATOR_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code runs without errors as plain Python. However, the requirement stated in the question is to make this function appear as a named run in LangSmith's trace dashboard. Plain Python functions are not automatically recorded by LangSmith—only @tool functions are. To satisfy the requirement of making this function visible in the trace, it must be decorated with @traceable from the langsmith library. Without @traceable, the function executes normally but produces no trace record in LangSmith, failing to meet the observability goal.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "You are building a trading agent that uses LangSmith for observability. You have a plain Python helper function that classifies news headlines. You want this function to appear as a named run in your LangSmith trace dashboard, just like your @tool functions do. What is the error in the given code snippet?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangSmith Observability and Tracing",
+      "Tracing Custom Functions",
+      "UNDERSTAND",
+      "tracing_custom_functions",
+      "Q006_TRACEABLE_DECORATOR_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e889b042-135d-4251-a35e-2d3f362a5de4",
+        "wrong_answers": [
+          "The function requires the @tool decorator instead of @traceable to record in LangSmith",
+          "The headline string contains too many words and will cause a parsing error",
+          "The function cannot execute without importing the langsmith library first"
+        ],
+        "output": [
+          "The function is missing the @traceable decorator, so it will not appear as a named run in the LangSmith trace even though LANGSMITH_TRACING is enabled"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\ndef classify_news(headline: str) -> str:\n    if \"profit\" in headline.lower() or \"growth\" in headline.lower():\n        return \"positive\"\n    elif \"loss\" in headline.lower() or \"crash\" in headline.lower():\n        return \"negative\"\n    return \"neutral\"\nresult = classify_news(\"Tesla stock surges on profit announcement\")\nprint(result)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q006_TRACEABLE_DECORATOR_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "According to the reading material, plain Python functions are not automatically traced. To make a plain Python function appear as a named run in LangSmith, it must be imported from langsmith and decorated with @traceable. This is the minimal change required—no other modifications to the function logic or structure are needed. The @tool decorator is for LangChain tools, not for tracing plain helper functions.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is the minimal fix needed so that the given function is recorded as a named run in LangSmith?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangSmith Observability and Tracing",
+      "Tracing Custom Functions",
+      "UNDERSTAND",
+      "tracing_custom_functions",
+      "Q006_TRACEABLE_DECORATOR_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "4ae04813-4233-46d7-a54e-29d05380bb2b",
+        "wrong_answers": [
+          "Add `from langsmith import tool` and decorate the function with `@tool`",
+          "Change the function name to `@traceable_classify_news`",
+          "Add a print statement inside the function to log the trace manually"
+        ],
+        "output": [
+          "Add `from langsmith import traceable` and decorate the function with `@traceable`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\ndef classify_news(headline: str) -> str:\n    if \"profit\" in headline.lower() or \"growth\" in headline.lower():\n        return \"positive\"\n    elif \"loss\" in headline.lower() or \"crash\" in headline.lower():\n        return \"negative\"\n    return \"neutral\"\nresult = classify_news(\"Apple reports record App Store revenue\")\nprint(result)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q006_TRACEABLE_DECORATOR_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code sets up LangSmith environment variables for tracing, defines a plain Python helper function decorated with @traceable, and calls it. The @traceable decorator makes the function appear as a named run in the LangSmith trace, providing observability into the function's execution. This is the core purpose—to trace custom helper functions the same way @tool functions are traced.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangSmith Observability and Tracing",
+      "Tracing Custom Functions",
+      "UNDERSTAND",
+      "tracing_custom_functions",
+      "Q006_TRACEABLE_DECORATOR_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "3794490b-c505-4492-bfbc-43b8745ce51b",
+        "wrong_answers": [
+          "It converts the classify_news function into a LangChain agent tool",
+          "It caches the results of the classify_news function to improve performance",
+          "It sends the classification result directly to the LangSmith dashboard without storing it"
+        ],
+        "output": [
+          "It defines a helper function that classifies news headlines and ensures the function's execution is recorded as a named run in the LangSmith trace"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "import os\nfrom langsmith import traceable\nos.environ[\"LANGSMITH_TRACING\"] = \"true\"\nos.environ[\"LANGSMITH_API_KEY\"] = \"your-api-key\"\nos.environ[\"LANGSMITH_PROJECT\"] = \"news-classifier\"\n@traceable\ndef classify_news(headline: str) -> str:\n    if \"profit\" in headline.lower() or \"growth\" in headline.lower():\n        return \"positive\"\n    elif \"loss\" in headline.lower() or \"crash\" in headline.lower():\n        return \"negative\"\n    return \"neutral\"\nclassify_news(\"Company announces record earnings\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "Q006_TRACEABLE_DECORATOR_ctxt",
+    "question_id": "83610692-043c-401b-af43-206c4e2f8404",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "LangSmith Observability",
+      "Custom Function Tracing",
+      "Understand",
+      "Predict the output of a @traceable function based on its logic",
+      "Q006_TRACEABLE_DECORATOR_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "negative"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langsmith import traceable\n@traceable\ndef classify_news(headline: str) -> str:\n    if \"profit\" in headline.lower() or \"growth\" in headline.lower():\n        return \"positive\"\n    elif \"loss\" in headline.lower() or \"crash\" in headline.lower():\n        return \"negative\"\n    return \"neutral\"\nresult = classify_news(\"Stock market experiences significant loss\")\nprint(result)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The headline \"Stock market experiences significant loss\" contains the word \"loss\", which matches the second condition in the function. Therefore, the function returns \"negative\" and prints it. The @traceable decorator records this execution as a named run in LangSmith but does not change the function's output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "Q006_TRACEABLE_DECORATOR_cfib",
+    "question_id": "3b604658-9f39-4875-b876-506fbb28a45f",
+    "question_text": "Fill in the blank to make the given function traceable in LangSmith as a named run.",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "LangSmith Observability and Tracing",
+      "Tracing Custom Functions",
+      "UNDERSTAND",
+      "tracing_custom_functions",
+      "Q006_TRACEABLE_DECORATOR_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "positive"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langsmith import traceable\n<InlineBlank>@traceable</InlineBlank>\ndef classify_news(headline: str) -> str:\n    if \"profit\" in headline.lower() or \"growth\" in headline.lower():\n        return \"positive\"\n    elif \"loss\" in headline.lower() or \"crash\" in headline.lower():\n        return \"negative\"\n    return \"neutral\"\nresult = classify_news(\"Apple reports record growth\")\nprint(result)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The @traceable decorator from langsmith must be applied to the function to make it appear as a named run in the LangSmith trace. Without this decorator, plain Python helper functions are not automatically recorded. Once decorated, the function executes normally and returns \"positive\" because the headline contains \"growth\".",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

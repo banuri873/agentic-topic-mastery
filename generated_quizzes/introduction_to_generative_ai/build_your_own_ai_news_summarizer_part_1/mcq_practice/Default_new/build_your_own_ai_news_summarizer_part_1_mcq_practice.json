@@ -1,0 +1,235 @@
+[
+  {
+    "question_id": "8e184f9b-2e72-42fb-804d-50a0cedc406d",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which best describes the purpose of an RSS feed in the context of news updates?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "RSS Feeds",
+        "Usage of RSS feeds",
+        "UNDERSTAND",
+        "understanding_rss_feed_usage",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A tool for creating new content for websites",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A system that delivers updates from websites directly to users",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A platform for hosting and sharing multimedia files",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A method for encrypting sensitive news data",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "An RSS feed is a system that delivers updates from websites directly to users, eliminating the need to visit multiple sites manually.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8f4a03b2-362a-40ac-95b3-4ac65f65b4cd",
+    "question_key": "q02_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "The Schedule Trigger node in n8n is used to automatically start a workflow at \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "n8n Workflow",
+        "Schedule Trigger Node",
+        "REMEMBER",
+        "configuring_schedule_trigger_node",
+        "q02_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "specific times",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "random intervals",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "user-defined events",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "manual execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Schedule Trigger node is configured to start workflows automatically at specific times without manual intervention.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "01d025db-4959-4400-b1df-988f3be2a542",
+    "question_key": "q03_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "The Gemini AI model can be configured with a prompt to summarize news articles into a concise email format.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gemini AI",
+        "Model configuration",
+        "APPLY",
+        "setting_up_gemini_ai_model",
+        "q03_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Gemini AI model can be configured with a custom prompt to analyze and summarize news articles into a concise email format.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "517c225c-53b8-40d7-9c9f-8d0598268f34",
+    "question_key": "q04_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "STATEMENT_BASED",
+    "question": {
+      "content": "Statement I: The Merge node in n8n combines data streams while keeping individual items separate.\nStatement II: The Aggregate node in n8n combines all items into a single JSON object.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Data Processing",
+        "Merging and aggregating data",
+        "UNDERSTAND",
+        "merging_and_aggregating_data",
+        "q04_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Merge node combines data streams while keeping items separate, and the Aggregate node combines all items into a single JSON object.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9890a43a-7249-4191-8d7a-73a437f5aaaf",
+    "question_key": "q05_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which steps are required to configure the Gmail Send node in n8n? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Gmail Node",
+        "Sending emails",
+        "APPLY",
+        "sending_email_with_gmail_node",
+        "q05_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Enable Gmail API in Google Cloud Console",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Configure OAuth consent screen and credentials",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Add the recipient email address in the Gmail Send node",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Manually authorize the workflow each time it runs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Configuring the Gmail Send node requires enabling the Gmail API, setting up OAuth credentials, and specifying the recipient email, but manual authorization is not required for each run.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

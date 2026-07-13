@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Quiz Agent — Presentation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#12294a; --navy-d:#0b1a30; --navy-l:#274a7d;
+    --blue:#2f6bff; --blue-l:#5b8cff; --blue-d:#1f54e0; --sky:#5ec6f5; --cyan:#7ee0e6;
+    --ink:#14213d; --mut:#51617e; --faint:#8697b8;
+    --glass:rgba(255,255,255,.58); --glass-brd:rgba(255,255,255,.78);
+    --grad:linear-gradient(90deg,var(--blue),var(--sky));
+    --grad-tile:linear-gradient(150deg,var(--blue),var(--blue-d));
+    --f-head:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;
+    --f-body:"Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:#dbe6fb;color:var(--ink);font-family:var(--f-body);
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow:hidden}
+
+  /* icon system */
+  .ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.7;
+    stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+
+  /* ---------- stage + 16:9 deck ---------- */
+  .stage{position:fixed;inset:0;display:grid;place-items:center;padding:14px}
+  .deck{position:relative;width:min(95vw, calc(94vh * 16 / 9));aspect-ratio:16/9;
+    background:linear-gradient(160deg,#eff5ff,#e6eeff);
+    box-shadow:0 18px 60px rgba(12,30,70,.22);border-radius:14px;overflow:hidden;
+    container-type:size;container-name:deck}
+
+  /* ---------- aurora + grain ---------- */
+  .aurora{position:absolute;inset:-25%;z-index:0;pointer-events:none;filter:blur(46px)}
+  .aurora i{position:absolute;border-radius:50%;display:block}
+  .aurora .b1{width:48%;height:48%;left:-6%;top:-10%;background:radial-gradient(circle,rgba(47,107,255,.32),transparent 62%);animation:drift1 20s ease-in-out infinite alternate}
+  .aurora .b2{width:52%;height:52%;right:-10%;top:8%;background:radial-gradient(circle,rgba(94,198,245,.32),transparent 62%);animation:drift2 24s ease-in-out infinite alternate}
+  .aurora .b3{width:46%;height:46%;left:24%;bottom:-16%;background:radial-gradient(circle,rgba(31,84,224,.24),transparent 62%);animation:drift3 28s ease-in-out infinite alternate}
+  .aurora .b4{width:34%;height:34%;right:16%;bottom:-8%;background:radial-gradient(circle,rgba(126,224,230,.26),transparent 62%);animation:drift1 26s ease-in-out infinite alternate}
+  @keyframes drift1{from{transform:translate(0,0) scale(1)}to{transform:translate(6%,7%) scale(1.12)}}
+  @keyframes drift2{from{transform:translate(0,0) scale(1)}to{transform:translate(-7%,5%) scale(1.15)}}
+  @keyframes drift3{from{transform:translate(0,0) scale(1.05)}to{transform:translate(5%,-6%) scale(.95)}}
+  .grain{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.045;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+  /* ---------- slides (vertically centered content) ---------- */
+  .slide{position:absolute;inset:0;padding:6.4cqh 7cqw;z-index:2;display:none;flex-direction:column;
+    justify-content:center;font-size:2.02cqw;line-height:1.5}
+  .slide.active{display:flex}
+  .slide:not(.title)::before{content:"";position:absolute;top:0;left:0;width:10cqw;height:8.5cqh;z-index:-1;
+    background:linear-gradient(135deg,var(--navy-d),var(--navy-l));clip-path:polygon(0 0,100% 0,0 100%);opacity:.9}
+
+  /* emblem */
+  .emblem{position:absolute;top:5cqh;right:6cqw;display:flex;align-items:center;gap:.7cqw;z-index:4;
+    color:var(--navy-l);font-family:var(--f-head);font-size:1.15cqw;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+  .emblem .ic{width:2.5cqw;height:2.5cqw}
+
+  /* headers */
+  .kicker{display:inline-flex;align-items:center;gap:.7cqw;color:var(--blue-d);font-family:var(--f-head);
+    font-weight:600;font-size:1.3cqw;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.6cqh}
+  .kicker .ic{width:1.6cqw;height:1.6cqw;stroke-width:2}
+  h2.h{font-family:var(--f-head);font-size:4.3cqw;line-height:1.05;letter-spacing:-.02em;font-weight:700;color:var(--navy);margin:0}
+  .rule{width:7cqw;height:.55cqh;min-height:3px;background:var(--grad);border-radius:2px;margin:1.8cqh 0 2.8cqh}
+  .lead{color:var(--mut);font-size:2cqw;max-width:76cqw;line-height:1.55}
+  .lead b{color:var(--ink);font-weight:700}
+
+  /* icon tiles */
+  .tile{flex:none;display:grid;place-items:center;border-radius:12px;background:rgba(47,107,255,.12);color:var(--blue-d)}
+  .tile.hl{background:var(--grad-tile);color:#fff;box-shadow:0 6px 16px rgba(47,107,255,.4)}
+  .tile.nv{background:linear-gradient(150deg,var(--navy-l),var(--navy));color:#fff}
+
+  /* glass cards + grids */
+  .cols{display:grid;gap:2.2cqw;width:100%}
+  .c2{grid-template-columns:1fr 1fr}
+  .c3{grid-template-columns:1fr 1fr 1fr}
+  .card{background:var(--glass);-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);
+    border:1px solid var(--glass-brd);border-radius:16px;padding:2.4cqh 1.8cqw;
+    box-shadow:0 10px 30px rgba(20,50,120,.1);transition:transform .2s ease, box-shadow .2s ease}
+  .card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(20,50,120,.17)}
+  .card.navy{background:linear-gradient(160deg,rgba(18,41,74,.95),rgba(11,26,48,.95));border-color:rgba(94,140,255,.3)}
+  .card.navy *{color:#eaf1fb!important}
+  .card h3{margin:0 0 1cqh;font-family:var(--f-head);font-size:2cqw;font-weight:600;color:var(--navy);
+    display:flex;align-items:center;gap:1cqw}
+  .card h3 .tile{width:3.2cqw;height:3.2cqw}
+  .card h3 .tile .ic{width:1.9cqw;height:1.9cqw}
+  .card p{margin:0;color:var(--mut);font-size:1.6cqw;line-height:1.5}
+
+  ul.list{margin:0;padding:0;list-style:none}
+  ul.list li{display:flex;gap:1cqw;align-items:flex-start;font-size:1.78cqw;line-height:1.4;margin-bottom:1.4cqh;color:var(--mut)}
+  ul.list li b{color:var(--ink);font-weight:700}
+  ul.list li .ic{width:1.9cqw;height:1.9cqw;color:var(--blue);margin-top:.35cqh;stroke-width:2}
+
+  /* feature grid */
+  .feat{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2cqh 2.4cqw;width:100%}
+  .feat .f{display:flex;gap:1.1cqw;align-items:flex-start;transition:transform .18s ease}
+  .feat .f:hover{transform:translateY(-3px)}
+  .feat .fi{width:3.4cqw;height:3.4cqw}
+  .feat .fi .ic{width:2cqw;height:2cqw}
+  .feat .ft{font-family:var(--f-head);font-weight:600;font-size:1.72cqw;color:var(--ink);line-height:1.2}
+  .feat .fd{font-size:1.42cqw;color:var(--mut);line-height:1.42;margin-top:.4cqh}
+
+  /* step flow */
+  .flow{display:flex;align-items:stretch;justify-content:center;gap:0;flex-wrap:wrap;row-gap:2.2cqh;width:100%}
+  .step{flex:0 1 auto;min-width:8.5cqw;background:var(--glass);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border:1px solid var(--glass-brd);border-radius:14px;padding:1.6cqh 1.1cqw;text-align:center;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6cqh;transition:transform .18s ease}
+  .step:hover{transform:translateY(-4px)}
+  .step .si{width:3.4cqw;height:3.4cqw;display:grid;place-items:center;border-radius:11px;background:rgba(47,107,255,.12);color:var(--blue-d)}
+  .step .si .ic{width:2cqw;height:2cqw}
+  .step .st{font-family:var(--f-head);font-weight:600;font-size:1.42cqw;color:var(--navy);line-height:1.12}
+  .step.gate{background:var(--grad-tile);border-color:var(--blue-d);box-shadow:0 8px 22px rgba(47,107,255,.3);animation:gpulse 3s ease-in-out infinite}
+  .step.gate .si{background:rgba(255,255,255,.22);color:#fff}
+  .step.gate .st{color:#fff}
+  .step.gate .sh{font-size:1.02cqw;color:#fff;opacity:.9;font-weight:600}
+  @keyframes gpulse{0%,100%{box-shadow:0 8px 22px rgba(47,107,255,.26)}50%{box-shadow:0 10px 30px rgba(47,107,255,.52)}}
+  .arrow{flex:none;align-self:center;color:var(--blue);display:grid;place-items:center;padding:0 .5cqw;animation:nudge 1.9s ease-in-out infinite}
+  .arrow .ic{width:2.2cqw;height:2.2cqw;stroke-width:2.2}
+  @keyframes nudge{0%,100%{transform:translateX(0);opacity:.5}50%{transform:translateX(4px);opacity:1}}
+  .flow-note{margin-top:2.4cqh;color:var(--mut);font-size:1.5cqw;max-width:80cqw}
+  .flow-note b{color:var(--blue-d)}
+
+  /* architecture */
+  .arch{display:flex;flex-direction:column;align-items:center;gap:1.3cqh;width:100%}
+  .arch .engine{display:flex;align-items:center;gap:1.2cqw;background:linear-gradient(150deg,var(--navy),var(--navy-d));
+    color:#fff;border-radius:16px;padding:1.6cqh 2.6cqw;box-shadow:0 12px 30px rgba(12,30,70,.28)}
+  .arch .engine .tile{width:3.6cqw;height:3.6cqw;background:rgba(255,255,255,.16);color:#fff}
+  .arch .engine .tile .ic{width:2.2cqw;height:2.2cqw}
+  .arch .engine .et{font-family:var(--f-head);font-weight:600;font-size:1.95cqw}
+  .arch .engine .es{font-size:1.3cqw;opacity:.82;margin-top:.2cqh}
+  .arch .branches{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.6cqw;width:100%}
+  .arch .br{display:flex;align-items:center;justify-content:center;gap:.8cqw;background:var(--glass);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--glass-brd);border-radius:13px;
+    padding:1.4cqh 1cqw;font-family:var(--f-head);font-weight:600;color:var(--navy);font-size:1.6cqw;transition:transform .18s ease}
+  .arch .br:hover{transform:translateY(-4px)}
+  .arch .br .ic{width:2cqw;height:2cqw;color:var(--blue-d)}
+  .arch .core{display:flex;gap:1.4cqw;width:100%;justify-content:center;flex-wrap:wrap}
+  .arch .cc{flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:.5cqh;background:var(--glass);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--glass-brd);border-radius:13px;
+    padding:1.4cqh 1cqw;text-align:center;font-size:1.42cqw;color:var(--mut)}
+  .arch .cc .ic{width:2.1cqw;height:2.1cqw;color:var(--blue-d)}
+  .arch .cc b{color:var(--ink);font-family:var(--f-head);font-weight:600;font-size:1.55cqw}
+  .arch .cc.o{background:linear-gradient(160deg,rgba(47,107,255,.14),rgba(94,198,245,.14));border-color:rgba(47,107,255,.3)}
+  .arch .cc.o .ic,.arch .cc.o b{color:var(--blue-d)}
+  .arch .connector{color:var(--blue)}
+  .arch .connector .ic{width:2cqw;height:2cqw;stroke-width:2.4}
+
+  /* agenda */
+  .agenda{display:grid;grid-template-columns:1fr 1fr;gap:1.6cqh 3cqw;width:100%}
+  .agenda .a{display:flex;align-items:center;gap:1.2cqw;font-size:1.95cqw;font-weight:600;color:var(--ink)}
+  .agenda .a .tile{width:3.4cqw;height:3.4cqw}
+  .agenda .a .tile .ic{width:2cqw;height:2cqw}
+
+  /* ---------- TITLE ---------- */
+  .slide.title{padding:0;justify-content:center;overflow:hidden}
+  .title .band{position:absolute;z-index:0}
+  .title .band.tr{top:0;right:0;width:46cqw;height:60cqh;background:linear-gradient(160deg,var(--navy-l),var(--navy-d));clip-path:polygon(42% 0,100% 0,100% 70%);opacity:.9}
+  .title .band.bl{bottom:0;left:0;width:40cqw;height:34cqh;background:linear-gradient(160deg,var(--sky),var(--blue));clip-path:polygon(0 44%,58% 100%,0 100%);opacity:.85}
+  .title .content{position:relative;z-index:3;padding:0 8cqw}
+  .title .eyebrow{display:inline-flex;align-items:center;gap:.7cqw;color:var(--blue-d);font-family:var(--f-head);
+    font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:1.4cqw}
+  .title .eyebrow .ic{width:1.7cqw;height:1.7cqw}
+  .title h1{font-family:var(--f-head);font-size:8.8cqw;line-height:.95;letter-spacing:-.03em;font-weight:700;
+    color:var(--navy);margin:2cqh 0 0;text-transform:uppercase}
+  .title h1 .b{background:linear-gradient(90deg,var(--blue),var(--sky),var(--cyan),var(--blue-l),var(--blue));
+    background-size:280% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sweep 7s linear infinite}
+  @keyframes sweep{to{background-position:280% 0}}
+  .title .sub{margin-top:2.4cqh;color:var(--mut);font-size:2.15cqw;max-width:58cqw;line-height:1.5}
+  .title .emblem{color:var(--navy-l)}
+  .title .foot{position:absolute;bottom:14cqh;left:8cqw;z-index:3;color:var(--navy-l);font-family:var(--f-head);
+    font-size:1.35cqw;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+
+  /* closing */
+  .slide.closing h2.h{font-size:4.3cqw}
+  .big-take{margin-top:2cqh;background:linear-gradient(150deg,var(--navy),var(--navy-d));color:#fff;border-radius:16px;
+    padding:2.4cqh 2.8cqw;font-size:2cqw;font-weight:500;line-height:1.5;box-shadow:0 14px 36px rgba(12,30,70,.28)}
+  .big-take b{color:var(--sky);font-weight:700}
+
+  /* ---------- nav chrome ---------- */
+  .progress{position:fixed;top:0;left:0;height:4px;width:0;z-index:60;background:var(--grad);
+    border-radius:0 3px 3px 0;transition:width .45s cubic-bezier(.4,0,.2,1);box-shadow:0 0 12px rgba(47,107,255,.5)}
+  .nav-arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:50;width:52px;height:52px;border:none;
+    border-radius:50%;background:rgba(18,41,74,.86);color:#fff;cursor:pointer;display:grid;place-items:center;
+    transition:.16s;box-shadow:0 6px 18px rgba(12,30,70,.3)}
+  .nav-arrow .ic{width:22px;height:22px;stroke-width:2.4}
+  .nav-arrow:hover{background:var(--blue)}
+  .nav-arrow.prev{left:16px} .nav-arrow.next{right:16px}
+  .nav-arrow:disabled{opacity:.28;cursor:default;background:rgba(18,41,74,.5)}
+  .navbar{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;
+    gap:14px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border:1px solid var(--glass-brd);border-radius:999px;padding:7px 16px;box-shadow:0 6px 20px rgba(12,30,70,.14)}
+  .dots{display:flex;gap:7px}
+  .dot{width:9px;height:9px;border-radius:50%;background:#c3d2ee;border:none;padding:0;cursor:pointer;transition:.2s}
+  .dot.active{background:var(--blue);transform:scale(1.3);box-shadow:0 0 0 3px rgba(47,107,255,.2)}
+  .counter{font-family:var(--f-head);font-size:12.5px;font-weight:600;color:var(--navy);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+  .hint{position:fixed;bottom:14px;right:18px;z-index:50;color:var(--navy);opacity:.5;font-size:11.5px;font-weight:600}
+  @media(max-width:640px){.nav-arrow{width:40px;height:40px} .hint{display:none}}
+
+  /* view transitions */
+  @keyframes vt-out{to{opacity:0;transform:translateX(-1.5%) scale(.995)}}
+  @keyframes vt-in{from{opacity:0;transform:translateX(1.5%) scale(.995)}}
+  ::view-transition-old(root){animation:vt-out .32s cubic-bezier(.4,0,.2,1) both}
+  ::view-transition-new(root){animation:vt-in .4s cubic-bezier(.2,.7,.2,1) both}
+
+  @media (prefers-reduced-motion: reduce){
+    .aurora i,.step.gate,.arrow,.title h1 .b{animation:none!important}
+    ::view-transition-old(root),::view-transition-new(root){animation:none!important}
+  }
+  @media print{
+    @page{size:landscape;margin:0}
+    body{overflow:visible;background:#fff}
+    .stage{position:static;display:block;padding:0}
+    .nav-arrow,.navbar,.hint,.progress{display:none!important}
+    .deck{width:100%;height:100vh;box-shadow:none;border-radius:0;page-break-after:always}
+    .slide{display:flex!important;position:relative;page-break-after:always;break-after:page}
+    .aurora i,.step.gate,.arrow{animation:none!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== icon sprite ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M12 3l9 9-9 9-9-9 9-9z"/><path d="M12 8l4 4-4 4-4-4 4-4z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18 14l.9 2.2 2.2.9-2.2.9L18 20.2l-.9-2.2L14.9 17l2.2-.9z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="10" cy="8" r="3.2"/><path d="M4 20c0-3.3 2.7-6 6-6 1.2 0 2.3.35 3.2.95"/><polyline points="16 15 18 17 22 13"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><line x1="9" y1="3" x2="9" y2="6"/><line x1="15" y1="3" x2="15" y2="6"/><line x1="9" y1="18" x2="9" y2="21"/><line x1="15" y1="18" x2="15" y2="21"/><line x1="3" y1="9" x2="6" y2="9"/><line x1="3" y1="15" x2="6" y2="15"/><line x1="18" y1="9" x2="21" y2="9"/><line x1="18" y1="15" x2="21" y2="15"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><line x1="6" y1="21" x2="6" y2="4"/><path d="M6 4.5h11l-2.2 3.2L17 11H6"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21"/><rect x="2.5" y="8" width="6.5" height="8" rx="1.2"/><rect x="15" y="8" width="6.5" height="8" rx="1.2"/></symbol>
+  <symbol id="i-dots" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><circle cx="7" cy="8" r="1.6"/><circle cx="12" cy="8" r="1.6"/><circle cx="17" cy="8" r="1.6"/><circle cx="7" cy="13" r="1.6"/><circle cx="12" cy="13" r="1.6"/><circle cx="17" cy="13" r="1.6"/><circle cx="9.5" cy="17.5" r="1.6"/><circle cx="14.5" cy="17.5" r="1.6"/></g></symbol>
+  <symbol id="i-merge" viewBox="0 0 24 24"><path d="M6 3v3c0 3.3 2.7 6 6 6s6-2.7 6-6V3"/><line x1="12" y1="12" x2="12" y2="21"/><polyline points="9 18 12 21 15 18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-1.4-5-1.4-8 0v13c3-1.4 6-1.4 8 0 2-1.4 5-1.4 8 0V6c-3-1.4-6-1.4-8 0z"/><line x1="12" y1="6" x2="12" y2="19"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><line x1="8.5" y1="10" x2="15.5" y2="10"/><line x1="8.5" y1="14" x2="13.5" y2="14"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/><line x1="14" y1="7" x2="17" y2="10"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="8 12 11 15 16 9"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M4 15v3.5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V15"/><polyline points="8 11 12 15 16 11"/><line x1="12" y1="3" x2="12" y2="15"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 13.5-3.5L20 8"/><polyline points="20 3 20 8 15 8"/><path d="M20 15a8 8 0 0 1-13.5 3.5L4 16"/><polyline points="4 21 4 16 9 16"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5" width="3.2" height="14" rx="1"/><rect x="13.8" y="5" width="3.2" height="14" rx="1"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><rect x="7.5" y="12" width="2.6" height="5"/><rect x="12.7" y="8" width="2.6" height="9"/><rect x="17.4" y="14" width="2.6" height="3"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M9 15l6-6"/><path d="M11 6l1.5-1.5a4 4 0 0 1 5.7 5.7L16.5 12"/><path d="M13 18l-1.5 1.5a4 4 0 0 1-5.7-5.7L7.5 12"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="20"/><line x1="7" y1="20" x2="17" y2="20"/><line x1="4" y1="7" x2="20" y2="7"/><path d="M4 7l-2.3 5a2.8 2.8 0 0 0 4.6 0z"/><path d="M20 7l-2.3 5a2.8 2.8 0 0 0 4.6 0z"/><circle cx="12" cy="5" r="1.4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><polyline points="9 12 11 14 15 10"/></symbol>
+  <symbol id="i-anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><line x1="12" y1="7" x2="12" y2="21"/><line x1="8.5" y1="11" x2="15.5" y2="11"/><path d="M4 14a8 8 0 0 0 16 0"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9.5 18h5"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.4c.8.8 1 1.5 1 2.6h6c0-1.1.2-1.8 1-2.6A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><polyline points="14 3 14 7 18 7"/><line x1="9.5" y1="12" x2="14.5" y2="12"/><line x1="9.5" y1="15.5" x2="14.5" y2="15.5"/></symbol>
+  <symbol id="i-cursor" viewBox="0 0 24 24"><path d="M5 3l14 7.5-6 1.6L9.6 19z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5l9 16H3z"/><line x1="12" y1="10" x2="12" y2="14"/><circle cx="12" cy="16.7" r=".7" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="4" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><polyline points="15 5 8 12 15 19"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><polyline points="9 5 16 12 9 19"/></symbol>
+</defs></svg>
+
+<div class="progress" id="progress"></div>
+
+<div class="stage">
+  <div class="deck" id="deck">
+    <div class="aurora"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i></div>
+    <div class="grain"></div>
+
+    <!-- ===== 1 · TITLE ===== -->
+    <section class="slide title active">
+      <i class="band tr"></i><i class="band bl"></i>
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <div class="content">
+        <span class="eyebrow"><svg class="ic"><use href="#i-spark"/></svg> Agentic Quiz Generation</span>
+        <h1>Smart<br><span class="b">Quiz Agent</span></h1>
+        <p class="sub">Reading material in → portal-ready quizzes out — with a human in control at every step.</p>
+      </div>
+      <div class="foot">Classroom Quizzes · MCQ Practice · Module Quizzes</div>
+    </section>
+
+    <!-- ===== 2 · AGENDA ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-grid"/></svg> What we'll cover</span>
+      <h2 class="h">Agenda</h2>
+      <div class="rule"></div>
+      <div class="agenda">
+        <div class="a"><span class="tile nv"><svg class="ic"><use href="#i-alert"/></svg></span> The challenge — how we built quizzes before</div>
+        <div class="a"><span class="tile nv"><svg class="ic"><use href="#i-spark"/></svg></span> The solution — meet Smart Quiz Agent</div>
+        <div class="a"><span class="tile nv"><svg class="ic"><use href="#i-grid"/></svg></span> What it makes & its key features</div>
+        <div class="a"><span class="tile nv"><svg class="ic"><use href="#i-user"/></svg></span> The human stays in control</div>
+        <div class="a"><span class="tile nv"><svg class="ic"><use href="#i-cpu"/></svg></span> How it works & what's under the hood</div>
+        <div class="a"><span class="tile nv"><svg class="ic"><use href="#i-flag"/></svg></span> The quality bar, learnings & takeaways</div>
+      </div>
+    </section>
+
+    <!-- ===== 3 · THE CHALLENGE ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-alert"/></svg> The challenge</span>
+      <h2 class="h">How we used to build quizzes</h2>
+      <div class="rule"></div>
+      <p class="lead">Every <b>classroom quiz</b>, every set of <b>variants</b>, and every <b>module quiz</b> was
+        put together largely <b>by hand</b> — slow, repetitive, and hard to keep consistent. There were two common
+        ways of doing it, and both shared the same underlying pain.</p>
+      <div class="cols c3" style="margin-top:2.6cqh">
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-split"/></svg></span> Classroom quizzes</h3><p>Split one session into two sets, then write questions for each.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-layers"/></svg></span> Variants</h3><p>Reshape each question into several different question styles.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-merge"/></svg></span> Module quizzes</h3><p>Combine several sessions into one larger assessment.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== 4 · OLD APPROACH 1 ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-pen"/></svg> The challenge · approach 1</span>
+      <h2 class="h">Prompting the model by hand</h2>
+      <div class="rule"></div>
+      <div class="cols c2" style="align-items:center">
+        <ul class="list">
+          <li><svg class="ic"><use href="#i-arrow"/></svg><span>Paste a prompt into the AI model and read what comes back.</span></li>
+          <li><svg class="ic"><use href="#i-arrow"/></svg><span>If the questions <b>weren't good enough</b>, tweak the prompt and try again — often many times.</span></li>
+          <li><svg class="ic"><use href="#i-arrow"/></svg><span>Keep only the <b>few questions</b> that passed a manual read.</span></li>
+          <li><svg class="ic"><use href="#i-arrow"/></svg><span>Hand-build the quiz file (JSON) in the exact format the platform needs, then upload it.</span></li>
+        </ul>
+        <div class="card navy">
+          <h3><span class="tile hl"><svg class="ic"><use href="#i-alert"/></svg></span> The catch</h3>
+          <p>Lots of prompt-tweaking and copy-paste — every good question was earned one manual round at a time.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5 · OLD APPROACH 2 ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-doc"/></svg> The challenge · approach 2</span>
+      <h2 class="h">Scripts wired to the API</h2>
+      <div class="rule"></div>
+      <div class="cols c2" style="align-items:center">
+        <ul class="list">
+          <li><svg class="ic"><use href="#i-arrow"/></svg><span>Write a script that calls the AI through the API to generate questions in bulk.</span></li>
+          <li><svg class="ic"><use href="#i-arrow"/></svg><span>Still <b>review every single question by hand</b> for quality.</span></li>
+          <li><svg class="ic"><use href="#i-arrow"/></svg><span>If even <b>one question</b> wasn't up to the mark → <b>re-run the whole script</b>.</span></li>
+          <li><svg class="ic"><use href="#i-arrow"/></svg><span>Repeat until the batch was good enough to use.</span></li>
+        </ul>
+        <div class="card navy">
+          <h3><span class="tile hl"><svg class="ic"><use href="#i-alert"/></svg></span> The catch</h3>
+          <p>Faster to generate, but the manual review never went away — and one weak question meant starting the batch over.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6 · WHY BOTH HURT ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-alert"/></svg> The challenge</span>
+      <h2 class="h">The same pain, every time</h2>
+      <div class="rule"></div>
+      <p class="lead">Whichever way we chose, the manual work stacked up — and it repeated for <b>every set, every session</b>.</p>
+      <div class="cols c2" style="margin-top:2.2cqh">
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-split"/></svg></span> Split the content by hand</h3><p>Decide which parts of the reading go into which quiz or set — manually.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-target"/></svg></span> Divide the outcomes by hand</h3><p>Work out what each question should test, and spread those across the sets.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-eye"/></svg></span> Review every question</h3><p>Read and judge each question for quality, one by one.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-loop"/></svg></span> Do it all again</h3><p>Repeat the whole cycle continuously — for each set and each session.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== 7 · SOLUTION REVEAL ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-spark"/></svg> The solution</span>
+      <h2 class="h">Meet <span style="color:var(--blue-d)">Smart Quiz Agent</span></h2>
+      <div class="rule"></div>
+      <p class="lead">An assistant that takes over the repetitive work — while <b>you stay in charge</b>. Give it a
+        session's reading material, and it will:</p>
+      <div class="feat" style="margin-top:2.4cqh">
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-book"/></svg></span><div><div class="ft">Read & understand</div><div class="fd">Works only from the session's own material.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-plan"/></svg></span><div><div class="ft">Plan the outcomes</div><div class="fd">Decides what each question should test.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-pen"/></svg></span><div><div class="ft">Write the questions</div><div class="fd">Drafts them for you automatically.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-check"/></svg></span><div><div class="ft">Check the quality</div><div class="fd">Scores every question and fixes weak ones.</div></div></div>
+        <div class="f"><span class="tile fi hl"><svg class="ic"><use href="#i-user"/></svg></span><div><div class="ft">Pause for approval</div><div class="fd">You approve, edit, or reject at each stage.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-box"/></svg></span><div><div class="ft">Export ready-to-upload</div><div class="fd">Produces the platform files for you.</div></div></div>
+      </div>
+    </section>
+
+    <!-- ===== 8 · WHAT IT MAKES ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-grid"/></svg> What it makes</span>
+      <h2 class="h">Three kinds of quiz, one assistant</h2>
+      <div class="rule"></div>
+      <div class="cols c3">
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-split"/></svg></span> Classroom Quiz</h3>
+          <p>Splits one session into <b>Set 1 and Set 2</b>, then grows each question into several <b>variants</b> (different question styles).</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-dots"/></svg></span> MCQ Practice</h3>
+          <p>Turns the <b>whole session</b> into one practice pool of questions across many question types.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-merge"/></svg></span> Module Quiz</h3>
+          <p>Merges <b>several sessions</b> into one bigger assessment, then adds the same variants.</p></div>
+      </div>
+      <p class="flow-note" style="margin-top:2.6cqh">Same assistant, same quality checks, same approval steps — pointed at three different goals.</p>
+    </section>
+
+    <!-- ===== 9 · KEY FEATURES ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-spark"/></svg> Key features</span>
+      <h2 class="h">What makes it different</h2>
+      <div class="rule"></div>
+      <div class="feat">
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-pen"/></svg></span><div><div class="ft">Writes questions itself</div><div class="fd">One draft per learning outcome, automatically.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-chart"/></svg></span><div><div class="ft">Automatic quality check</div><div class="fd">Every question scored against one shared rubric.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-loop"/></svg></span><div><div class="ft">Self-corrects</div><div class="fd">Weak questions are rewritten and re-checked.</div></div></div>
+        <div class="f"><span class="tile fi hl"><svg class="ic"><use href="#i-user"/></svg></span><div><div class="ft">Human approval at every stage</div><div class="fd">Nothing goes live without your yes.</div></div></div>
+        <div class="f"><span class="tile fi hl"><svg class="ic"><use href="#i-bulb"/></svg></span><div><div class="ft">Learns from your feedback</div><div class="fd">Every correction improves the next run.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-box"/></svg></span><div><div class="ft">Portal-ready output</div><div class="fd">Exports the exact files the platform needs.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-anchor"/></svg></span><div><div class="ft">Grounded in the source</div><div class="fd">Uses only the session's own reading material.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-pause"/></svg></span><div><div class="ft">Pause & resume safely</div><div class="fd">Waits for you for hours, then picks up exactly where it left off.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-grid"/></svg></span><div><div class="ft">One engine, three quizzes</div><div class="fd">The same pipeline powers all three quiz types.</div></div></div>
+      </div>
+    </section>
+
+    <!-- ===== 10 · HUMAN IN CONTROL ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-user"/></svg> Trust by design</span>
+      <h2 class="h">The human stays in control</h2>
+      <div class="rule"></div>
+      <p class="lead">The agent does the heavy lifting, but it <b>pauses and asks you</b> at each important stage.
+        You can <b>approve</b>, <b>edit</b>, or <b>reject</b> — and every correction teaches it for next time.</p>
+      <div class="flow" style="margin-top:2.2cqh">
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-user"/></svg></div><div class="st">Approve outcomes</div><div class="sh">what to test</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-user"/></svg></div><div class="st">Approve questions</div><div class="sh">as generated</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-user"/></svg></div><div class="st">Approve after scoring</div><div class="sh">quality-checked</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-user"/></svg></div><div class="st">Approve variants</div><div class="sh">before export</div></div>
+      </div>
+      <p class="flow-note"><b>Nothing is uploaded without your approval</b> — and a rejection or an edit becomes a lesson the agent remembers.</p>
+    </section>
+
+    <!-- ===== 11 · HOW IT WORKS ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-loop"/></svg> How it works</span>
+      <h2 class="h">One continuous pipeline</h2>
+      <div class="rule"></div>
+      <div class="flow">
+        <div class="step"><div class="si"><svg class="ic"><use href="#i-book"/></svg></div><div class="st">Read</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step"><div class="si"><svg class="ic"><use href="#i-plan"/></svg></div><div class="st">Plan</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-user"/></svg></div><div class="st">Approve</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step"><div class="si"><svg class="ic"><use href="#i-pen"/></svg></div><div class="st">Write</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-user"/></svg></div><div class="st">Approve</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step"><div class="si"><svg class="ic"><use href="#i-check"/></svg></div><div class="st">Check & fix</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-user"/></svg></div><div class="st">Approve</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step"><div class="si"><svg class="ic"><use href="#i-layers"/></svg></div><div class="st">Variants</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-user"/></svg></div><div class="st">Approve</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step"><div class="si"><svg class="ic"><use href="#i-box"/></svg></div><div class="st">Export</div></div>
+      </div>
+      <p class="flow-note">Glass steps are done by the agent. <b>Blue steps are where you review and approve.</b>
+        MCQ Practice runs the same pipeline but stops before variants.</p>
+    </section>
+
+    <!-- ===== 12 · UNDER THE HOOD ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-cpu"/></svg> Under the hood</span>
+      <h2 class="h">The building blocks — in plain terms</h2>
+      <div class="rule"></div>
+      <div class="cols c2">
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-link"/></svg></span> LangGraph</h3><p>Runs the steps in order and can <b>pause &amp; resume safely</b> — so a run can wait for your approval, then continue.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-db"/></svg></span> Postgres</h3><p>The memory: it <b>remembers the reading material</b> and the <b>lessons learned</b> from your feedback.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-globe"/></svg></span> Web app (Flask + React)</h3><p>A simple browser app to <b>start a run and review</b> questions at each approval step.</p></div>
+        <div class="card"><h3><span class="tile"><svg class="ic"><use href="#i-cpu"/></svg></span> AI models</h3><p>Through one gateway: <b>one model writes</b> the questions, a <b>stronger one checks</b> their quality.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== 13 · ARCHITECTURE ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-layers"/></svg> The big picture</span>
+      <h2 class="h">One engine, shared brain</h2>
+      <div class="rule"></div>
+      <div class="arch">
+        <div class="engine"><span class="tile"><svg class="ic"><use href="#i-cpu"/></svg></span><div><div class="et">Smart Quiz Agent engine</div><div class="es">reads the material, then picks the right path</div></div></div>
+        <div class="connector"><svg class="ic"><use href="#i-arrow" transform="rotate(90 12 12)"/></svg></div>
+        <div class="branches">
+          <div class="br"><svg class="ic"><use href="#i-split"/></svg> Classroom Quiz</div>
+          <div class="br"><svg class="ic"><use href="#i-dots"/></svg> MCQ Practice</div>
+          <div class="br"><svg class="ic"><use href="#i-merge"/></svg> Module Quiz</div>
+        </div>
+        <div class="connector"><svg class="ic"><use href="#i-arrow" transform="rotate(90 12 12)"/></svg></div>
+        <div class="core">
+          <div class="cc"><svg class="ic"><use href="#i-scale"/></svg><b>Shared quality check</b>one rubric for all three</div>
+          <div class="cc o"><svg class="ic"><use href="#i-user"/></svg><b>Human approval gates</b>you stay in control</div>
+          <div class="cc"><svg class="ic"><use href="#i-db"/></svg><b>Memory</b>content + lessons learned</div>
+          <div class="cc"><svg class="ic"><use href="#i-box"/></svg><b>Export</b>portal-ready files</div>
+        </div>
+      </div>
+      <p class="flow-note" style="margin-top:1.8cqh">All three quiz types share the <b>same quality checks, approval steps, and memory</b> — so improving one improves all.</p>
+    </section>
+
+    <!-- ===== 14 · WHAT GOOD LOOKS LIKE (QUALITY BAR) ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-scale"/></svg> The quality bar</span>
+      <h2 class="h">What "good" looks like</h2>
+      <div class="rule"></div>
+      <p class="lead">We wrote down a clear <b>rubric</b> — the checklist every question must pass — so quality is
+        <b>measurable, not a matter of opinion</b>. The agent scores against it, and so do you.</p>
+      <div class="feat" style="margin-top:2.2cqh">
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-eye"/></svg></span><div><div class="ft">Clear & self-contained</div><div class="fd">Understandable in one read, no confusing jargon.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-scale"/></svg></span><div><div class="ft">Fair, parallel options</div><div class="fd">Similar length and style; distractors are plausible.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-check"/></svg></span><div><div class="ft">One correct answer</div><div class="fd">Definitively correct — not "the most correct".</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-target"/></svg></span><div><div class="ft">Right difficulty</div><div class="fd">Tests understanding and applying — not rote recall.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-anchor"/></svg></span><div><div class="ft">Grounded in the material</div><div class="fd">Answerable from the session's own content.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-shield"/></svg></span><div><div class="ft">No giveaways</div><div class="fd">Can't be guessed by elimination or answer length.</div></div></div>
+      </div>
+    </section>
+
+    <!-- ===== 15 · KEY LEARNINGS ===== -->
+    <section class="slide">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-bulb"/></svg> What we learned</span>
+      <h2 class="h">Key learnings</h2>
+      <div class="rule"></div>
+      <div class="feat">
+        <div class="f"><span class="tile fi hl"><svg class="ic"><use href="#i-scale"/></svg></span><div><div class="ft">Define the quality bar first</div><div class="fd">Agree the rubric before generating, so "good" is measurable — not subjective.</div></div></div>
+        <div class="f"><span class="tile fi hl"><svg class="ic"><use href="#i-flag"/></svg></span><div><div class="ft">Be clear on the goal</div><div class="fd">Know exactly what each quiz must achieve and which outcomes it covers before you start.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-pen"/></svg></span><div><div class="ft">Better prompts, better questions</div><div class="fd">Refining how we ask the model made the biggest early difference.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-cpu"/></svg></span><div><div class="ft">The right model matters</div><div class="fd">A stronger model for the strict quality-checker catches subtle issues.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-layers"/></svg></span><div><div class="ft">The right architecture matters</div><div class="fd">Clear steps with approval points made it reliable and easy to trust.</div></div></div>
+        <div class="f"><span class="tile fi"><svg class="ic"><use href="#i-trend"/></svg></span><div><div class="ft">Integration compounds</div><div class="fd">The more we wove it into the real workflow, the more gains we unlocked.</div></div></div>
+      </div>
+    </section>
+
+    <!-- ===== 16 · JOURNEY & TAKEAWAYS ===== -->
+    <section class="slide closing">
+      <div class="emblem"><svg class="ic"><use href="#i-diamond"/></svg>Smart Quiz Agent</div>
+      <span class="kicker"><svg class="ic"><use href="#i-trend"/></svg> The journey</span>
+      <h2 class="h">From manual effort to a smart assistant</h2>
+      <div class="rule"></div>
+      <div class="flow" style="margin-top:.5cqh">
+        <div class="step"><div class="si"><svg class="ic"><use href="#i-cursor"/></svg></div><div class="st">By hand</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step"><div class="si"><svg class="ic"><use href="#i-doc"/></svg></div><div class="st">Scripts + API</div></div>
+        <div class="arrow"><svg class="ic"><use href="#i-right"/></svg></div>
+        <div class="step gate"><div class="si"><svg class="ic"><use href="#i-spark"/></svg></div><div class="st">Smart Quiz Agent</div></div>
+      </div>
+      <div class="big-take">
+        Each step <b>cut the manual effort and raised the quality</b> — while keeping a human firmly in charge.
+        The clear takeaway: define <b>what "good" looks like</b>, be <b>clear on the goal</b>, then improve the
+        prompts, models, and architecture around the real workflow — and the <b>improvements compound</b>.
+      </div>
+    </section>
+
+  </div><!-- /deck -->
+</div><!-- /stage -->
+
+<button class="nav-arrow prev" id="prev" aria-label="Previous slide"><svg class="ic"><use href="#i-left"/></svg></button>
+<button class="nav-arrow next" id="next" aria-label="Next slide"><svg class="ic"><use href="#i-right"/></svg></button>
+<div class="navbar"><div class="dots" id="dots"></div><span class="counter" id="counter">1 / 1</span></div>
+<div class="hint">← → or Space to navigate</div>
+
+<script>
+(function(){
+  const slides = Array.from(document.querySelectorAll(".slide"));
+  const total = slides.length;
+  const prevBtn = document.getElementById("prev");
+  const nextBtn = document.getElementById("next");
+  const counter = document.getElementById("counter");
+  const dotsWrap = document.getElementById("dots");
+  const progress = document.getElementById("progress");
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let idx = Math.max(0, slides.findIndex(s => s.classList.contains("active")));
+  if (idx < 0) idx = 0;
+
+  const dots = slides.map((_, i) => {
+    const b = document.createElement("button");
+    b.className = "dot";
+    b.setAttribute("aria-label", "Go to slide " + (i + 1));
+    b.addEventListener("click", () => go(i));
+    dotsWrap.appendChild(b);
+    return b;
+  });
+
+  const REVEAL = ".eyebrow, h1, .sub, .foot, .kicker, .h, .rule, .lead, .card, .f, .step, .a, .br, .cc, .engine, .connector, .big-take, .flow-note";
+
+  function applyActive(){
+    slides.forEach((s, i) => s.classList.toggle("active", i === idx));
+    dots.forEach((d, i) => d.classList.toggle("active", i === idx));
+    counter.textContent = (idx + 1) + " / " + total;
+    progress.style.width = ((idx + 1) / total * 100) + "%";
+    prevBtn.disabled = idx === 0;
+    nextBtn.disabled = idx === total - 1;
+    if (location.hash !== "#slide-" + (idx + 1)) history.replaceState(null, "", "#slide-" + (idx + 1));
+  }
+
+  function runReveal(){
+    if (reduce.matches) return;
+    slides[idx].querySelectorAll(REVEAL).forEach((el, i) => {
+      el.animate(
+        [{ opacity: 0, transform: "translateY(16px)" }, { opacity: 1, transform: "none" }],
+        { duration: 500, delay: Math.min(i, 11) * 60, easing: "cubic-bezier(.2,.7,.2,1)", fill: "backwards" }
+      );
+    });
+  }
+
+  function go(i){
+    const n = Math.min(total - 1, Math.max(0, i));
+    if (n === idx) return;
+    idx = n;
+    if (!reduce.matches && document.startViewTransition) {
+      document.startViewTransition(applyActive).ready.then(runReveal).catch(runReveal);
+    } else {
+      applyActive();
+      runReveal();
+    }
+  }
+  const next = () => go(idx + 1);
+  const prev = () => go(idx - 1);
+
+  nextBtn.addEventListener("click", next);
+  prevBtn.addEventListener("click", prev);
+  document.addEventListener("keydown", (e) => {
+    if (["ArrowRight", "PageDown"].includes(e.key) || e.key === " ") { e.preventDefault(); next(); }
+    else if (["ArrowLeft", "PageUp"].includes(e.key)) { e.preventDefault(); prev(); }
+    else if (e.key === "Home") { e.preventDefault(); go(0); }
+    else if (e.key === "End") { e.preventDefault(); go(total - 1); }
+  });
+
+  const m = (location.hash || "").match(/^#slide-(\d+)$/);
+  if (m) { const n = parseInt(m[1], 10) - 1; if (n >= 0 && n < total) idx = n; }
+
+  applyActive();
+  runReveal();
+})();
+</script>
+</body>
+</html>

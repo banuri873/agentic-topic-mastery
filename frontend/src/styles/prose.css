@@ -1,0 +1,162 @@
+/* Article typography for rendered Markdown (the .prose container). */
+.prose {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.72;
+  word-wrap: break-word;
+}
+
+.prose > :first-child {
+  margin-top: 0;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  scroll-margin-top: 80px;
+}
+.prose h1 {
+  font-size: 1.7em;
+  margin: 1.6em 0 0.6em;
+}
+.prose h2 {
+  font-size: 1.4em;
+  margin: 1.6em 0 0.6em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+.prose h3 {
+  font-size: 1.18em;
+  margin: 1.4em 0 0.5em;
+}
+.prose h4 {
+  font-size: 1.02em;
+  margin: 1.2em 0 0.4em;
+}
+
+.prose p {
+  margin: 0.9em 0;
+}
+
+.prose a {
+  color: var(--primary-700);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose ul,
+.prose ol {
+  margin: 0.9em 0;
+  padding-left: 1.5em;
+}
+.prose li {
+  margin: 0.35em 0;
+}
+.prose li::marker {
+  color: var(--faint);
+}
+
+.prose blockquote {
+  margin: 1.1em 0;
+  padding: 2px 16px;
+  border-left: 3px solid var(--primary-100);
+  background: var(--surface-2);
+  color: var(--muted);
+  border-radius: 0 6px 6px 0;
+}
+
+.prose hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2em 0;
+}
+
+.prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+/* inline code */
+.prose code {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--primary-50);
+  color: #3730a3;
+  padding: 0.15em 0.4em;
+  border-radius: 5px;
+  border: 1px solid var(--primary-100);
+}
+
+/* code blocks */
+.prose pre {
+  margin: 1.2em 0;
+  padding: 16px 18px;
+  background: #0f172a;
+  border-radius: 10px;
+  overflow-x: auto;
+  border: 1px solid #1e293b;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+.prose pre code {
+  background: none;
+  border: none;
+  color: #e2e8f0;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* tables (GFM) */
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2em 0;
+  font-size: 14px;
+  display: block;
+  overflow-x: auto;
+}
+.prose thead {
+  background: var(--surface-2);
+}
+.prose th,
+.prose td {
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+.prose th {
+  font-weight: 700;
+  color: var(--text);
+}
+.prose tbody tr:nth-child(even) {
+  background: var(--surface-2);
+}
+
+/* disclosure (<details>) */
+.prose details {
+  margin: 1.1em 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  background: var(--surface-2);
+}
+.prose summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text);
+}
+.prose details[open] summary {
+  margin-bottom: 8px;
+}
+
+.prose strong {
+  font-weight: 700;
+  color: var(--text);
+}

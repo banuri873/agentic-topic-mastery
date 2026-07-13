@@ -1,0 +1,2455 @@
+[
+  {
+    "question_id": "75b1b913-b0fe-4cf7-a8ea-c14d53751c0a",
+    "question_key": "defining_voice_interaction_q2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a key use case of modern voice interactions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Voice Input and Output",
+        "Defining Voice Interaction",
+        "UNDERSTAND",
+        "defining_the_voice_interaction",
+        "defining_voice_interaction_q2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Practicing speaking and listening skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Preparing for a mock interview",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hands-free interaction when multitasking",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the above",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Modern voice interactions are versatile and can be used for various purposes, including practicing speaking and listening skills, preparing for mock interviews, and enabling hands-free interaction during multitasking, making them highly accessible and practical.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "749af1fb-7067-4ceb-899b-65bf00fc642f",
+    "question_key": "screen_sharing_use_cases_q4",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which is a valid use case for screen sharing with an AI assistant?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "UNDERSTAND",
+        "exploring_screen_sharing_use_cases",
+        "screen_sharing_use_cases_q4"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Writing a novel collaboratively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Debugging code by showing the error on your screen",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Performing a live musical performance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Conducting a fitness training session",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Screen sharing is particularly useful for tasks like debugging code, where the AI can analyze what is displayed and provide guidance.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d5bffaa1-2ee5-4001-ba54-50c6173739f5",
+    "question_key": "ai_model_categories_q5",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why are different AI model categories important?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Model Categories",
+        "UNDERSTAND",
+        "understanding_ai_model_categories",
+        "ai_model_categories_q5"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They allow AI to handle all tasks with a single model",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They optimize performance by tailoring models to specific tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They ensure all models are equally cost-efficient",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They eliminate the need for user input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Different AI model categories are important because they optimize performance by tailoring models to specific tasks, similar to using the right tool for the job.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d60331ea-4fec-41b4-b4bf-e1880a5f6913",
+    "question_key": "reasoning_model_features_q6",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key feature of reasoning models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Reasoning Models",
+        "UNDERSTAND",
+        "identifying_reasoning_model_features",
+        "reasoning_model_features_q6"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Optimized for high-speed responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Designed for simple, routine tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Capable of breaking down multi-step problems into smaller components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Focused on minimizing computational costs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reasoning models are designed to handle complex logical tasks by breaking them into smaller components and following step-by-step processes.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b5d54573-8af4-4e19-b458-78baa064c5be",
+    "question_key": "flash_model_features_q7",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which characteristic best describes flash models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "High computational requirements for deep analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Optimized for quick responses and simple tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization in coding and debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Designed for cost-efficient reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Flash models are optimized for quick responses and simple tasks, making them efficient for high-volume interactions and routine queries.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5ec5b33e-9579-4a1c-b6fe-6ccae935315a",
+    "question_key": "matching_models_to_tasks_q8",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which AI model is best suited for handling complex logical tasks?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Flash models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reasoning models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Cost-efficient models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Small language models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reasoning models are best suited for handling complex logical tasks due to their ability to break down problems and follow logical chains of thought.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "98b3c228-41ba-4c96-b3d8-1e6f47e34fe9",
+    "question_key": "defining_voice_interaction_q2_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is one of the primary benefits of modern voice interactions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Voice Input and Output",
+        "Defining Voice Interaction",
+        "UNDERSTAND",
+        "defining_the_voice_interaction",
+        "defining_voice_interaction_q2_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Enabling hands-free interaction during multitasking",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Providing advanced coding assistance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Offering deep logical reasoning for complex tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Simplifying screen-sharing processes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is enabling hands-free interaction during multitasking, which is a key benefit of modern voice interactions as described in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "65d2a09c-4b38-43c5-942d-8b66a10742a0",
+    "question_key": "defining_voice_interaction_q2_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Modern voice interactions are particularly useful for practicing speaking, preparing for interviews, and enabling \\_\\_\\_\\_\\_\\_\\_ interaction during multitasking.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Voice Input and Output",
+        "Defining Voice Interaction",
+        "UNDERSTAND",
+        "defining_the_voice_interaction",
+        "defining_voice_interaction_q2_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "hands-free",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "screen-sharing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "text-based",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "offline",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is hands-free, as modern voice interactions allow users to interact without using their hands, making multitasking easier.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a74ea7d9-3f77-4ced-b832-18514b102a88",
+    "question_key": "defining_voice_interaction_q2_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Modern voice interactions make conversations feel more natural and accessible by using human-like voices.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Voice Input and Output",
+        "Defining Voice Interaction",
+        "UNDERSTAND",
+        "defining_the_voice_interaction",
+        "defining_voice_interaction_q2_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is True, as modern voice interactions use human-like voices to create a natural and accessible conversational experience.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "14ca66ec-3100-483d-8421-7abf9fa18bc5",
+    "question_key": "defining_voice_interaction_q2_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Voice interactions are only useful for practicing speaking and listening skills.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Voice Input and Output",
+        "Defining Voice Interaction",
+        "UNDERSTAND",
+        "defining_the_voice_interaction",
+        "defining_voice_interaction_q2_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is False, as voice interactions have multiple use cases, including hands-free multitasking and mock interviews, beyond just practicing speaking and listening.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2ab18c6c-0194-4064-a953-2a0360b93228",
+    "question_key": "defining_voice_interaction_q2_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Modern voice interactions can help users practice speaking and listening skills.\nStatement II: Voice interactions are limited to text-based outputs only.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Voice Input and Output",
+        "Defining Voice Interaction",
+        "UNDERSTAND",
+        "defining_the_voice_interaction",
+        "defining_voice_interaction_q2_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is Only Statement I, as modern voice interactions support speaking and listening practice, but they also provide voice-based outputs, making Statement II incorrect.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "00ca9bd7-b77c-48a0-bddf-056499d9fc84",
+    "question_key": "defining_voice_interaction_q2_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key use cases of modern voice interactions? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Voice Input and Output",
+        "Defining Voice Interaction",
+        "UNDERSTAND",
+        "defining_the_voice_interaction",
+        "defining_voice_interaction_q2_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Practicing speaking and listening skills",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Preparing for mock interviews",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Hands-free interaction during multitasking",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Debugging complex code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct options are practicing speaking and listening skills, preparing for mock interviews, and hands-free interaction during multitasking, as these are key use cases of voice interactions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "45fd688d-5e7a-4463-94e6-4e560fac2946",
+    "question_key": "defining_voice_interaction_q2_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a use case of modern voice interactions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Voice Input and Output",
+        "Defining Voice Interaction",
+        "UNDERSTAND",
+        "defining_the_voice_interaction",
+        "defining_voice_interaction_q2_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Practicing speaking and listening skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Preparing for mock interviews",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Hands-free interaction during multitasking",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is None of the given options, as all the listed options are valid use cases of modern voice interactions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e81fc139-9901-451b-856d-fd18565893d4",
+    "question_key": "screen_sharing_use_cases_q4_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which task can be effectively performed using screen sharing with an AI assistant?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "UNDERSTAND",
+        "exploring_screen_sharing_use_cases",
+        "screen_sharing_use_cases_q4_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Debugging code by showing the error on your screen",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Hosting a virtual art gallery",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Playing a multiplayer video game",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing a song collaboratively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Debugging code is a valid use case for screen sharing, as the AI can analyze the error displayed and provide guidance.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4cfb7955-6543-4b80-9be4-e7cd80b2ef10",
+    "question_key": "screen_sharing_use_cases_q4_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "One practical use case of screen sharing with an AI assistant is \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "UNDERSTAND",
+        "exploring_screen_sharing_use_cases",
+        "screen_sharing_use_cases_q4_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "debugging code by showing the error on your screen",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "performing a live concert",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "organizing a fitness class",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "painting a mural collaboratively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Debugging code is a practical use case for screen sharing, as it allows the AI to analyze errors and provide solutions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "455e3c26-9f99-4235-959d-7114e1a42c46",
+    "question_key": "screen_sharing_use_cases_q4_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Screen sharing can be used to debug code by showing the error to an AI assistant.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "UNDERSTAND",
+        "exploring_screen_sharing_use_cases",
+        "screen_sharing_use_cases_q4_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Debugging code is a valid use case for screen sharing, as the AI can analyze the error displayed and provide guidance.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7984b63d-fa4a-4eec-ae98-55b8ae7fb91e",
+    "question_key": "screen_sharing_use_cases_q4_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Screen sharing is primarily used for conducting live music performances with an AI assistant.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "UNDERSTAND",
+        "exploring_screen_sharing_use_cases",
+        "screen_sharing_use_cases_q4_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Screen sharing is not intended for live music performances; it is used for tasks like debugging code or reviewing documents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2ae388d4-b67f-4b9b-a0da-0bc8a8e43166",
+    "question_key": "screen_sharing_use_cases_q4_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Screen sharing can be used for debugging code with an AI assistant.\nStatement II: Screen sharing is used for conducting live fitness training sessions with an AI assistant.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "UNDERSTAND",
+        "exploring_screen_sharing_use_cases",
+        "screen_sharing_use_cases_q4_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct because screen sharing is useful for debugging code. Statement II is incorrect as live fitness training is not a valid use case.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e3389d7a-1e94-4ec8-b940-90a04f8a12c7",
+    "question_key": "screen_sharing_use_cases_q4_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid use cases for screen sharing with an AI assistant?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "UNDERSTAND",
+        "exploring_screen_sharing_use_cases",
+        "screen_sharing_use_cases_q4_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Debugging code by showing the error on your screen",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Filling out complex forms with guidance",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reviewing a resume or document collaboratively",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Hosting a live cooking show",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Debugging code, filling forms, and reviewing documents are valid use cases for screen sharing, while hosting a live cooking show is not.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "37e29507-bc63-42a5-acf4-7b056f26913d",
+    "question_key": "screen_sharing_use_cases_q4_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid use cases for screen sharing with an AI assistant?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "UNDERSTAND",
+        "exploring_screen_sharing_use_cases",
+        "screen_sharing_use_cases_q4_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Debugging code by showing the error on your screen",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Filling out complex forms with guidance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reviewing a resume or document collaboratively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All listed options are valid use cases for screen sharing, as they involve tasks where the AI can analyze and assist based on what is displayed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1eb212ca-4794-46fe-9c7e-cf1c39fee16b",
+    "question_key": "screen_sharing_use_cases_q4_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a valid use case for screen sharing with an AI assistant?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Screen Sharing Capability",
+        "Use Cases for Screen Sharing",
+        "Analyze",
+        "Identify tasks suitable for AI screen sharing",
+        "screen_sharing_use_cases_q4_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Editing a document collaboratively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Debugging code with AI assistance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Filling out complex forms with guidance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the listed options are valid use cases for screen sharing, as these tasks are not described in the reading material",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "74d986e9-cc27-42da-a960-ef490272b6fb",
+    "question_key": "ai_model_categories_q5_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the main purpose of categorizing AI models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Model Categories",
+        "UNDERSTAND",
+        "understanding_ai_model_categories",
+        "ai_model_categories_q5_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To assign specific tasks to models optimized for them",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To make all models perform at the same speed",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To reduce the need for human supervision",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To ensure all models are cost-effective",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because categorizing AI models allows for optimization by assigning specific tasks to models designed for those tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b0b13480-8888-4d71-b343-e7f915ced826",
+    "question_key": "ai_model_categories_q5_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_BLANK",
+    "question": {
+      "content": "Different AI model categories are important because they optimize performance by tailoring models to \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Model Categories",
+        "UNDERSTAND",
+        "understanding_ai_model_categories",
+        "ai_model_categories_q5_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "specific tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "user preferences",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "cost efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "general use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because AI model categories are designed to optimize performance by tailoring models to specific tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5130bc48-b2c8-45e1-badf-91f69af87be7",
+    "question_key": "ai_model_categories_q5_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Categorizing AI models helps optimize performance by assigning tasks to models designed for them.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Model Categories",
+        "UNDERSTAND",
+        "understanding_ai_model_categories",
+        "ai_model_categories_q5_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is True because categorizing AI models ensures tasks are assigned to models optimized for those tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "69e71807-3a43-48d7-a52a-fb8046de67f2",
+    "question_key": "ai_model_categories_q5_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "All AI models are designed to handle every task equally well.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Model Categories",
+        "UNDERSTAND",
+        "understanding_ai_model_categories",
+        "ai_model_categories_q5_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is False because different AI models are optimized for specific tasks, not for handling every task equally well.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4969a9c0-154c-40f9-9f30-44b494b653bd",
+    "question_key": "ai_model_categories_q5_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: AI model categories ensure that tasks are assigned to models optimized for them.\nStatement II: Categorizing AI models eliminates the need for user input.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Model Categories",
+        "UNDERSTAND",
+        "understanding_ai_model_categories",
+        "ai_model_categories_q5_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because Statement I is true, but Statement II is false since categorizing models does not eliminate the need for user input.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f814bf27-1924-4388-ab05-34fd11f94b10",
+    "question_key": "ai_model_categories_q5_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are benefits of categorizing AI models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Model Categories",
+        "UNDERSTAND",
+        "understanding_ai_model_categories",
+        "ai_model_categories_q5_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Optimizing performance for specific tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting deeper analysis for logical tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Reducing computational requirements for simple tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Eliminating the need for user input",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct options are OPTION_1, OPTION_2, and OPTION_3 because categorizing AI models optimizes performance, supports logical analysis, and reduces computational needs for simple tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c731c32e-79b9-493d-ab3f-520b365afe6b",
+    "question_key": "ai_model_categories_q5_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the AI model category with its primary purpose:\nList I:\nA. Reasoning Models\nB. Flash Models\nC. Coding Specialists\nList II:\n1. Optimized for speed and efficiency\n2. Handles complex logical tasks\n3. Specialized in programming-related tasks",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Model Categories",
+        "UNDERSTAND",
+        "understanding_ai_model_categories",
+        "ai_model_categories_q5_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct option is OPTION_1 because reasoning models handle logical tasks, flash models are optimized for speed, and coding specialists focus on programming tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "295310e4-637e-494c-86cb-9221b4d73554",
+    "question_key": "reasoning_model_features_q6_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a characteristic of reasoning models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Reasoning Models",
+        "UNDERSTAND",
+        "identifying_reasoning_model_features",
+        "reasoning_model_features_q6_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They excel at breaking down complex problems into smaller parts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "They prioritize speed over accuracy in responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They are designed for handling simple, routine tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They minimize computational costs for efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reasoning models excel at breaking down complex problems into smaller parts, enabling step-by-step logical analysis to solve tasks effectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "70254ca5-450f-4803-b381-a332f4a0b21f",
+    "question_key": "reasoning_model_features_q6_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Reasoning models are designed to handle complex logical tasks by breaking them into smaller components.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Reasoning Models",
+        "UNDERSTAND",
+        "identifying_reasoning_model_features",
+        "reasoning_model_features_q6_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because reasoning models are specifically designed to handle complex tasks by breaking them into smaller, manageable components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "72444769-22e6-44c9-a7e2-0e8cc62bf67f",
+    "question_key": "reasoning_model_features_q6_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Reasoning models are optimized for quick responses to routine queries.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Reasoning Models",
+        "UNDERSTAND",
+        "identifying_reasoning_model_features",
+        "reasoning_model_features_q6_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because reasoning models focus on handling complex logical tasks, not on quick responses to routine queries.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3d760c64-cd1b-4caa-9c54-5140ac339766",
+    "question_key": "reasoning_model_features_q6_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Reasoning models are designed to follow logical chains of thought.\nStatement II: Reasoning models are optimized for speed rather than deep analysis.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Reasoning Models",
+        "UNDERSTAND",
+        "identifying_reasoning_model_features",
+        "reasoning_model_features_q6_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Statement I is correct as reasoning models follow logical chains of thought. Statement II is incorrect because reasoning models prioritize analysis over speed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9b657835-3113-47d4-afd1-fd050b6b4bd9",
+    "question_key": "reasoning_model_features_q6_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are features of reasoning models? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding Different AI Models",
+        "Reasoning Models",
+        "Understand",
+        "Identify features of reasoning models",
+        "reasoning_model_features_q6_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Breaking down multi-step problems into smaller components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Following logical chains of thought",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting deeper analysis of problems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Optimized for high-speed responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reasoning models excel at breaking down multi-step problems, following logical chains of thought, and supporting deeper analysis of problems. They are not optimized for speed",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8348822c-ea81-4d08-80cc-f62b0862c8f1",
+    "question_key": "reasoning_model_features_q6_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of reasoning models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding Different AI Models",
+        "Reasoning Models",
+        "Understand",
+        "Understand the characteristics of reasoning models",
+        "reasoning_model_features_q6_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Breaking down complex problems into smaller components",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting deeper analysis and thorough consideration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Following logical chains of thought",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the given options are characteristics of reasoning models, as they handle logical tasks and complex problems effectively",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c712f8fe-6c49-469c-96cd-7ff3995ddc07",
+    "question_key": "reasoning_model_features_q6_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a feature of reasoning models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Reasoning Models",
+        "UNDERSTAND",
+        "identifying_reasoning_model_features",
+        "reasoning_model_features_q6_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Optimized for high-speed responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Designed for handling routine tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Focused on minimizing computational costs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct because reasoning models are not optimized for speed, routine tasks, or minimizing computational costs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d664ce37-7acd-41b5-acd1-23f2c66bdb8e",
+    "question_key": "flash_model_features_q7_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is a key feature of flash models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Designed for quick and efficient responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Specialized in handling complex reasoning tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Optimized for cost-efficient operations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Focused on advanced coding and debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Flash models are designed for quick and efficient responses, making them suitable for simple tasks and high-volume interactions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4ca31976-c2c8-4e5c-87b8-8dfca95cab46",
+    "question_key": "flash_model_features_q7_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Flash models are optimized for \\_\\_\\_\\_\\_\\_\\_ tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "quick and simple",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "deep and complex",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "cost-intensive",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "reasoning-based",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Flash models are optimized for quick and simple tasks, prioritizing speed and efficiency over deep analysis.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0e52aa04-d107-462b-9349-466c4d25a1a6",
+    "question_key": "flash_model_features_q7_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Flash models are designed for quick responses and efficient processing of simple tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Flash models are specifically designed to handle quick responses and simple tasks efficiently, as stated in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e0058350-332d-402c-9d6a-2036145434de",
+    "question_key": "flash_model_features_q7_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Flash models are primarily used for complex logical reasoning tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Flash models are not used for complex logical reasoning tasks; they are optimized for quick and simple tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2d562621-3cf7-431f-b9e6-eef5ebf7e73a",
+    "question_key": "flash_model_features_q7_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Flash models are optimized for quick responses to routine queries.\nStatement II: Flash models require high computational resources for deep analysis.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because flash models are optimized for quick responses, not for deep analysis requiring high computational resources.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "de988855-a086-4564-8b9e-6034d33a82c6",
+    "question_key": "flash_model_features_q7_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of flash models? Select all that apply.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Quick responses to routine queries",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Efficient processing of simple tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "High computational requirements for deep analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization in complex reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Flash models are designed for quick responses and efficient processing of simple tasks, not for deep analysis or complex reasoning.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "39cff042-490b-407d-ad70-46211a73394e",
+    "question_key": "flash_model_features_q7_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about flash models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "They are optimized for quick responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They handle simple tasks efficiently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "They are suitable for high-volume interactions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the options are correct as flash models are optimized for quick responses, efficient at simple tasks, and handle high-volume interactions effectively.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2b0a33bf-d651-461a-9b89-5ba134d85116",
+    "question_key": "flash_model_features_q7_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is NOT a feature of flash models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "High computational requirements for deep analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Specialization in complex reasoning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Advanced coding and debugging capabilities",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the options describe flash models, as they are optimized for quick responses and simple tasks, not deep analysis or advanced coding.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7730425c-36de-4117-891f-5600f133b32b",
+    "question_key": "flash_model_features_q7_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the following features with their corresponding AI model types:\nList I:\nA. Quick responses to routine queries\nB. Complex logical reasoning\nC. Advanced coding and debugging\nList II:\n1. Reasoning models\n2. Flash models\n3. Coding specialists",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Flash Models",
+        "UNDERSTAND",
+        "identifying_flash_model_features",
+        "flash_model_features_q7_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Flash models are associated with quick responses (A-2), reasoning models with complex reasoning (B-1), and coding specialists with advanced debugging (C-3).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3526e93e-22d5-47e9-b36a-dafd2fc951aa",
+    "question_key": "matching_models_to_tasks_q8_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which type of AI model excels at breaking down multi-step problems into smaller components?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Flash models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reasoning models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "General-purpose models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Cost-efficient models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reasoning models excel at breaking down multi-step problems into smaller components, making them ideal for handling complex logical tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "aa32c0bb-4e57-4871-96bc-992228aca57a",
+    "question_key": "matching_models_to_tasks_q8_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "FILL_IN_THE_BLANK",
+    "question": {
+      "content": "The type of AI model best suited for handling complex logical tasks is \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reasoning models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Flash models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Cost-efficient models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Small language models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reasoning models are best suited for handling complex logical tasks due to their ability to follow logical chains of thought and break down problems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b948a0b0-70e2-4f84-8eb2-cfad146318d7",
+    "question_key": "matching_models_to_tasks_q8_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Reasoning models are designed to handle complex logical tasks by following step-by-step thinking processes.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true because reasoning models are specifically designed to handle complex logical tasks through step-by-step thinking.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bb106b6d-c6d4-440c-8d87-6ce08d0832a0",
+    "question_key": "matching_models_to_tasks_q8_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "TRUE_FALSE",
+    "question": {
+      "content": "Flash models are best suited for handling complex logical tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false because flash models are optimized for speed and efficiency, not for handling complex logical tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ecfd369c-f8b5-4b43-afd3-0a8ec5c14c45",
+    "question_key": "matching_models_to_tasks_q8_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Reasoning models can break down multi-step problems into smaller components.\nStatement II: Flash models are optimized for handling complex logical tasks.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct because reasoning models handle complex logical tasks, while flash models are optimized for speed and efficiency.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "82394844-8363-4775-95f8-a162cba82e12",
+    "question_key": "matching_models_to_tasks_q8_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Select all features of reasoning models.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Breaking down multi-step problems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Following logical chains of thought",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Optimized for speed and efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting deeper analysis of problems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reasoning models excel at breaking down multi-step problems, following logical thought chains, and supporting deeper analysis, but they are not optimized for speed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b60bd2cf-0fa8-43a4-886f-fe059091597c",
+    "question_key": "matching_models_to_tasks_q8_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are features of reasoning models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Understanding Different AI Models",
+        "Reasoning Models",
+        "Understand",
+        "Understand the features of reasoning models",
+        "matching_models_to_tasks_q8_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Breaking down multi-step problems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Following logical chains of thought",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting deeper analysis of problems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All the given options are features of reasoning models, which handle complex logical tasks effectively",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "777088a3-f07d-4505-829d-38ee224c0698",
+    "question_key": "matching_models_to_tasks_q8_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are features of flash models?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Breaking down multi-step problems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Supporting deeper analysis of problems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Following logical chains of thought",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are features of flash models, which are optimized for speed and efficiency, not complex logical tasks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d11fd848-3827-4219-b802-46c464b0f255",
+    "question_key": "matching_models_to_tasks_q8_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match the AI model type in List I with its primary feature in List II.\nList I:\nA. Reasoning models\nB. Flash models\nC. Cost-efficient models\nList II:\n1. Optimized for speed and efficiency\n2. Handles complex logical tasks\n3. Focuses on reducing computational costs",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "AI Models",
+        "Matching Models to Tasks",
+        "UNDERSTAND",
+        "matching_models_to_tasks",
+        "matching_models_to_tasks_q8_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-2, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-3, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reasoning models handle complex logical tasks, flash models are optimized for speed, and cost-efficient models focus on reducing computational costs.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

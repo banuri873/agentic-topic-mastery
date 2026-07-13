@@ -1,0 +1,2504 @@
+[
+  {
+    "question_id": "4cca0574-cf61-4a84-b8d6-2d3e4842c603",
+    "question_key": "Q002_KEY_PRINCIPLES",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a key software engineering principle that involves keeping data and related functions together while protecting them from outside access?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Modularity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Abstraction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Encapsulation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Maintenance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Encapsulation is the principle of keeping data and related functions together while protecting them from outside access, distinguishing it from modularity (dividing into independent parts) and abstraction (showing only what is necessary).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "74959595-3538-4c99-bc22-40d63e261973",
+    "question_key": "Q004_QUALITY_ATTRIBUTES",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which quality attribute refers to the extent to which a program can be expected to perform its desired function over an arbitrary time period?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Portability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Reliability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Testability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adaptability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reliability is the quality attribute that measures the extent to which a program can be expected to perform its desired function over an arbitrary time period, distinct from portability (transfer across systems), testability (ease of testing), and adaptability (satisfying changing constraints).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9d845b9d-f5a6-4990-b34e-3aed44caef10",
+    "question_key": "Q005_CAREER_PATHS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a valid career path for someone with a software engineering degree and relevant experience?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Hardware Architect",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "DevOps Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Network Administrator",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Database Analyst",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "DevOps Engineer is explicitly listed as a career path available to software engineering graduates, whereas Hardware Architect, Network Administrator, and Database Analyst are distinct specializations outside the core software engineering career options.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3ed767a4-a0cf-4cdd-958e-b9f4b24bdfa8",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which responsibility involves collaborating with stakeholders to understand and gather the requirements for designing and developing software solutions?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Code Review",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testing and Debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Requirement Analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Documentation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Requirement Analysis is the responsibility that involves collaborating with stakeholders to understand and gather requirements, whereas Code Review focuses on quality improvement, Testing and Debugging ensures reliability, and Documentation records system information.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5a116120-4d9a-46dd-a61c-bb3950016e3e",
+    "question_key": "Q007_TECHNICAL_SKILLS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a must-have technical skill for software engineers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Leadership and management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Object-oriented design (OOD)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Public speaking",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Budget planning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Object-oriented design (OOD) is explicitly identified as a must-have technical skill, whereas leadership, public speaking, and budget planning are either soft skills or management competencies outside the core technical skill set.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cd99eecd-774c-4e8a-9885-39bda3a7cdb5",
+    "question_key": "Q008_SOFT_SKILLS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a must-have soft skill for software engineers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Soft Skills",
+        "UNDERSTAND",
+        "listing_required_soft_skills",
+        "Q008_SOFT_SKILLS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Database administration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Software testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Problem solving",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "System architecture",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Problem solving is explicitly listed as a must-have soft skill for software engineers, whereas database administration, software testing, and system architecture are technical competencies rather than interpersonal or cognitive soft skills.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0b95d027-ac28-4f79-8a70-31cc7d6cdb73",
+    "question_key": "Q002_KEY_PRINCIPLES_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which key principle involves dividing software into small, independent parts that are easy to develop and test?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Modularity",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Encapsulation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Abstraction",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Maintenance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Modularity is the principle of dividing software into small, independent parts that are easy to develop and test, distinguishing it from encapsulation (protecting data and functions) and abstraction (showing only what is necessary).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7c58fb23-36e6-4227-83ef-f683b73418bb",
+    "question_key": "Q002_KEY_PRINCIPLES_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The principle of \\_\\_\\_\\_\\_\\_\\_ involves showing only what is necessary and hiding internal implementation details from users.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Abstraction",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Encapsulation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Modularity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Design Patterns",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Abstraction is the correct fill-in, as it is the principle of showing only what is necessary and hiding internal implementation details, as stated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8c992c54-e88a-436d-b70a-09083372de49",
+    "question_key": "Q002_KEY_PRINCIPLES_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Encapsulation is a key software engineering principle that keeps data and related functions together while protecting them from outside access.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true. Encapsulation is defined in the material as keeping data and related functions together and protecting them from outside access.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a0c61cf6-e249-41ce-bf08-8f361cc6fdc4",
+    "question_key": "Q002_KEY_PRINCIPLES_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Modularity is the principle of showing only what is necessary and hiding internal implementation details from users.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false. Modularity is the principle of dividing software into small, independent parts that are easy to develop and test. The principle described in the statement is abstraction, not modularity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6d75fdc6-f414-4ee8-8f42-5160490cd078",
+    "question_key": "Q002_KEY_PRINCIPLES_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Encapsulation involves keeping data and related functions together while protecting them from outside access. Statement II: Abstraction involves dividing software into small, independent parts that are easy to develop and test.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. Encapsulation is accurately described as keeping data and related functions together while protecting them from outside access. Statement II is false because the description given is actually the definition of modularity, not abstraction.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "45ad3345-298a-4113-8cfd-2f76647d2047",
+    "question_key": "Q002_KEY_PRINCIPLES_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key software engineering principles? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Encapsulation keeps data and functions together and protected",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Modularity divides software into small independent parts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Abstraction shows only necessary information to users",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Compilation is the process of converting code to executable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are all correct key software engineering principles as defined in the material. Option 4 is incorrect because compilation is not listed as a key principle in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "697db1bf-2c22-4624-9125-8e7c20104f95",
+    "question_key": "Q002_KEY_PRINCIPLES_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key software engineering principles mentioned in the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Modularity and abstraction are core design principles",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Encapsulation protects data and functions from outside access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testing ensures software works correctly and meets requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. Modularity and abstraction are both key principles, encapsulation is a core principle that protects data and functions, and testing is listed as a key principle to ensure software works correctly and meets requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d58745d2-2f82-4e34-827e-83beaea74f7f",
+    "question_key": "Q002_KEY_PRINCIPLES_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a key software engineering principle according to the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Key Principles",
+        "UNDERSTAND",
+        "identifying_key_software_engineering_principles",
+        "Q002_KEY_PRINCIPLES_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Randomization of code execution order",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Minimizing software documentation requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Avoiding all software updates after initial release",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct. Randomization of code execution, minimizing documentation, and avoiding updates are not listed as key software engineering principles in the material. The actual principles include modularity, abstraction, encapsulation, maintenance, testing, design patterns, agile methodologies, and CI/CD.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e59a5952-9423-46e5-8472-53d6818f42fc",
+    "question_key": "Q004_QUALITY_ATTRIBUTES_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A software product must evolve to meet changing requirements without excessive effort. Which quality attribute best describes this capability?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Maintainability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Correctness",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Interoperability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Maintainability is the quality attribute that refers to the feasibility for software to evolve to meet changing requirements, distinct from efficiency (resource usage), correctness (meeting SRS requirements), and interoperability (cooperative data processing).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4db099fc-67f9-482c-a9cb-6e05135a3820",
+    "question_key": "Q004_QUALITY_ATTRIBUTES_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The quality attribute \\_\\_\\_\\_\\_\\_\\_ measures the extent to which a program can be expected to perform its desired function over an arbitrary time period.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reliability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Portability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Adaptability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reliability is the correct fill-in; it is the quality attribute that measures the extent to which a program can be expected to perform its desired function over an arbitrary time period.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2c709c2a-a933-40fd-862c-a854652635ce",
+    "question_key": "Q004_QUALITY_ATTRIBUTES_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Reliability is a quality attribute that refers to the extent to which a program can be expected to perform its desired function over an arbitrary time period.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is true. Reliability is explicitly defined in the material as an attribute of software quality that measures the extent to which a program can be expected to perform its desired function over an arbitrary time period.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d3d8eafa-c0b3-4789-813e-04047f137a3f",
+    "question_key": "Q004_QUALITY_ATTRIBUTES_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Portability is the quality attribute that measures the extent to which a program can be expected to perform its desired function over an arbitrary time period.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The statement is false. Portability refers to the ability of software to be transferred from one computer system or environment to another, not the extent to which a program performs its desired function over time. Reliability is the correct attribute for that definition.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "21cc5c36-97d7-4720-8aef-f4137a657b1a",
+    "question_key": "Q004_QUALITY_ATTRIBUTES_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Reliability measures the extent to which a program can be expected to perform its desired function over an arbitrary time period. Statement II: Testability refers to the ability of software to be transferred from one computer system to another.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. Reliability is accurately defined as the extent to which a program can be expected to perform its desired function over an arbitrary time period. Statement II is false; testability facilitates the establishment of test criteria and evaluation against those criteria, while portability refers to transfer across systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ef6ea599-b5d9-4107-9b89-edd34519d097",
+    "question_key": "Q004_QUALITY_ATTRIBUTES_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are quality attributes of software as described in the material? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reliability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Maintainability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Efficiency",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Reliability, Maintainability, and Efficiency are all quality attributes explicitly listed in the material. Scalability is not mentioned as a quality attribute in the provided reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0d5bc457-166d-4369-8020-ea1642fa27df",
+    "question_key": "Q004_QUALITY_ATTRIBUTES_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are quality attributes of software?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Reliability is the extent to which a program performs its desired function over time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Maintainability is the feasibility for software to evolve to meet changing requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Portability is the ability to transfer software across different systems or environments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct quality attributes as defined in the material. Reliability measures performance over time, Maintainability enables evolution to meet changing requirements, and Portability allows transfer across systems.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "31816228-bb79-4726-97e8-08cd4e12ec28",
+    "question_key": "Q004_QUALITY_ATTRIBUTES_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes Reliability as a quality attribute?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Quality Attributes",
+        "UNDERSTAND",
+        "recognizing_software_quality_attributes",
+        "Q004_QUALITY_ATTRIBUTES_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The ability to transfer software from one computer system to another",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The capability of two or more functional units to process data cooperatively",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The feasibility for software to evolve to meet changing requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options correctly describes Reliability. Option 1 describes Portability, Option 2 describes Interoperability, and Option 3 describes Maintainability. Reliability is the extent to which a program can be expected to perform its desired function over an arbitrary time period.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "74c33d74-9e79-4374-82b9-b2e157f41eb5",
+    "question_key": "Q005_CAREER_PATHS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A software engineering graduate with relevant experience is exploring career opportunities. Which of the following roles is explicitly listed as a valid career path in software engineering?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Front-End Developer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Systems Administrator",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "IT Help Desk Technician",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Infrastructure Manager",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Front-End Developer is explicitly listed as a valid career path for software engineering graduates. Systems Administrator, IT Help Desk Technician, and Infrastructure Manager are outside the core software engineering career options provided in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0ebe3248-3782-4ebd-96eb-e838138634ea",
+    "question_key": "Q005_CAREER_PATHS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A software engineering degree holder with relevant experience can pursue a career as a \\_\\_\\_\\_\\_\\_\\_, which involves managing code changes and automating deployment processes.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "DevOps Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Business Analyst",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Project Manager",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Data Scientist",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "DevOps Engineer is the correct fill-in, as it is explicitly listed as a career path and aligns with managing code changes and deployment processes mentioned in the material. The other options are not listed as valid software engineering career paths.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6c43ff08-2c01-4633-99f7-f1f976caa720",
+    "question_key": "Q005_CAREER_PATHS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Cloud Engineer is a valid career path for someone with a software engineering degree and relevant experience.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is True. Cloud Engineer is explicitly listed in the reading material as one of the job choices available to software engineering graduates with relevant experience.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f060f92c-51af-41de-aa29-d48d7f5e23ae",
+    "question_key": "Q005_CAREER_PATHS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Network Architect is one of the primary career paths explicitly listed for software engineering graduates.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is False. Network Architect is not listed in the material as a career path for software engineering graduates. The listed paths include roles such as DevOps Engineer, Cloud Engineer, and Security Engineer, but not Network Architect.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "464daebf-8232-4ef6-898a-f854ecc1588c",
+    "question_key": "Q005_CAREER_PATHS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Back-End Developer is a valid career path for software engineering graduates. Statement II: Quality Assurance Engineer is a valid career path for software engineering graduates.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. The reading material explicitly lists both Back-End Developer and Quality Assurance Engineer as valid career paths for software engineering graduates with relevant experience.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "231d5841-98d5-4acb-b04a-72101c0c3d27",
+    "question_key": "Q005_CAREER_PATHS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid career paths for software engineering graduates? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Security Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Web Developer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Software Test Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Electrical Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Security Engineer, Web Developer, and Software Test Engineer are all explicitly listed as valid career paths in the material. Electrical Engineer is not listed as a software engineering career path.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a554d71-9fd1-45db-b548-1c9f59476120",
+    "question_key": "Q005_CAREER_PATHS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are valid career paths for software engineering graduates with relevant experience?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "SWE (Software Engineer)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "SDE (Software Development Engineer)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Web Designer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. SWE (Software Engineer), SDE (Software Development Engineer), and Web Designer are all explicitly listed in the material as valid career paths for software engineering graduates.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "faf5bd83-989b-4bda-afc0-682a3928a6b4",
+    "question_key": "Q005_CAREER_PATHS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following career paths is available to software engineering graduates according to the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Careers",
+        "Career Paths",
+        "UNDERSTAND",
+        "exploring_software_engineering_career_paths",
+        "Q005_CAREER_PATHS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Mechanical Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Civil Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Structural Engineer",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct. Mechanical Engineer, Civil Engineer, and Structural Engineer are not listed as software engineering career paths in the material. Valid paths include roles such as DevOps Engineer, Cloud Engineer, and Front-End Developer.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "18d1a232-d50b-47a2-976f-a6b3bdb48790",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A software engineer is asked to work with clients and internal teams to identify what features and functionality the new system should have. Which responsibility does this task fall under?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Requirement Analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Maintenance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Code Review",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Documentation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Requirement Analysis is the responsibility that involves collaborating with stakeholders to understand and gather requirements for software solutions. Maintenance updates existing systems, Code Review improves code quality, and Documentation records system information.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "20d8f5e6-43df-4779-bf69-2f4941d99dd3",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_\\_ is the responsibility where software engineers collaborate with stakeholders to understand and gather the requirements needed to design and develop software solutions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Requirement Analysis",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Testing and Debugging",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Design and Development",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Maintenance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Requirement Analysis is the correct fill-in because it specifically involves collaborating with stakeholders to understand and gather requirements. The other options focus on different phases of software engineering work.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "79df3ba4-e2d0-44b0-b63c-67cd438831af",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Requirement Analysis involves collaborating with stakeholders to understand and gather the requirements to design and develop software solutions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is True. Requirement Analysis is explicitly defined in the material as the responsibility that involves collaborating with stakeholders to understand and gather requirements for designing and developing software solutions.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ce5c771b-5339-4c57-9c9e-97b4cce8e525",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Documentation is the responsibility that involves collaborating with stakeholders to understand and gather the requirements for designing and developing software solutions.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is False. Documentation involves writing clear documentation, code comments, and design documents. Requirement Analysis is the responsibility that involves collaborating with stakeholders to understand and gather requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "71944a08-4dba-407a-8e19-4337e9452a96",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Requirement Analysis involves collaborating with stakeholders to understand and gather requirements. Statement II: Requirement Analysis focuses on improving code quality and ensuring adherence to standards.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. Requirement Analysis involves collaborating with stakeholders to understand and gather requirements. Statement II incorrectly describes Code Review, which focuses on improving code quality and ensuring adherence to standards.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d990bf5e-3ea9-4ff1-bb01-8688cfe3f7ac",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are key responsibilities of a software engineer? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Collaborating with stakeholders to gather requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Writing and conducting tests to ensure reliability",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Updating and maintaining existing software systems",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Managing financial budgets for hardware purchases",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are all key responsibilities of software engineers as listed in the material: Requirement Analysis, Testing and Debugging, and Maintenance. Option 4 is incorrect as managing financial budgets for hardware is not listed as a software engineer responsibility.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "cec37962-1846-4698-b197-ab22b91821e5",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are responsibilities of software engineers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Requirement Analysis and collaborating with stakeholders",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Testing and Debugging to ensure software reliability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Maintenance of existing software systems",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. Requirement Analysis, Testing and Debugging, and Maintenance are all key responsibilities of software engineers as defined in the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9bb23fb7-7067-4612-b80c-5edebef1a630",
+    "question_key": "Q006_ENGINEER_RESPONSIBILITIES_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a responsibility of a software engineer?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Roles",
+        "Software Engineer Responsibilities",
+        "UNDERSTAND",
+        "describing_software_engineer_responsibilities",
+        "Q006_ENGINEER_RESPONSIBILITIES_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Hiring and recruiting new employees for the company",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Determining company salaries and compensation packages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Managing office facilities and equipment inventory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are responsibilities of software engineers. The material lists specific responsibilities such as Requirement Analysis, Design and Development, Testing and Debugging, Code Review, Maintenance, and Documentation. Hiring, compensation, and facility management are not software engineer responsibilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "495469c0-4c1e-4a43-b5d9-24d0203fb109",
+    "question_key": "Q007_TECHNICAL_SKILLS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the reading material, which of the following is NOT listed as a must-have technical skill for software engineers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Software testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Team collaboration and leadership",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Coding and computer programming",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Object-oriented design (OOD)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Team collaboration and leadership are soft skills, not technical skills. The reading material explicitly lists coding and computer programming, software testing, object-oriented design (OOD), and software development as must-have technical skills.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "095f6549-913c-4c81-ac14-50b4739466ad",
+    "question_key": "Q007_TECHNICAL_SKILLS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "\\_\\_\\_\\_\\_\\_ is a must-have technical skill that involves designing software using proven object-oriented principles and patterns.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Object-oriented design (OOD)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Communication skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Budget planning",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Public speaking",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Object-oriented design (OOD) is the correct fill-in, as it is explicitly identified as a must-have technical skill in the reading material and relates to designing software using structured principles.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "579ac00e-eb49-4644-93d5-561ebca1d1f9",
+    "question_key": "Q007_TECHNICAL_SKILLS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Software testing is a must-have technical skill for software engineers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. The reading material explicitly lists software testing as one of the must-have technical skills for software engineers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3ab9d9f6-e4ce-40ca-989b-8e7d23d6c4cd",
+    "question_key": "Q007_TECHNICAL_SKILLS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Leadership and management are listed as must-have technical skills for software engineers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Leadership and management are soft skills, not technical skills. The reading material distinguishes between must-have technical skills (coding, software testing, OOD, software development) and soft skills (communication, team player, problem solving, attention to detail).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e27882df-0c64-4802-8c69-7b2b2d0962f7",
+    "question_key": "Q007_TECHNICAL_SKILLS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Coding and computer programming is a must-have technical skill for software engineers. Statement II: Attention to detail is a must-have technical skill for software engineers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. Coding and computer programming is explicitly listed as a must-have technical skill. Attention to detail is listed as a must-have soft skill, not a technical skill.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e38defcc-1894-4665-a88e-8c770ba2fea3",
+    "question_key": "Q007_TECHNICAL_SKILLS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are must-have technical skills for software engineers? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Software testing",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Coding and computer programming",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Object-oriented design (OOD)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Communication skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Software testing, coding and computer programming, and object-oriented design (OOD) are all explicitly listed as must-have technical skills. Communication skills is a soft skill, not a technical skill.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "84153ae0-5eb4-4290-87c8-f0d6f815fdc8",
+    "question_key": "Q007_TECHNICAL_SKILLS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are must-have technical skills for software engineers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Coding and computer programming",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Software testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Object-oriented design (OOD)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. The reading material explicitly identifies coding and computer programming, software testing, and object-oriented design (OOD) as must-have technical skills for software engineers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1c345b33-de30-403e-9caf-1fe800e317ad",
+    "question_key": "Q007_TECHNICAL_SKILLS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a must-have technical skill for software engineers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Technical Skills",
+        "UNDERSTAND",
+        "listing_required_technical_skills",
+        "Q007_TECHNICAL_SKILLS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Public speaking and presentation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Budget planning and financial management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Leadership and team management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are correct. Public speaking, budget planning, and leadership are either soft skills or management competencies, not must-have technical skills. The actual must-have technical skills include coding and computer programming, software testing, object-oriented design (OOD), and software development.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8cdf3260-872d-4050-9885-242e0c389b8b",
+    "question_key": "Q008_SOFT_SKILLS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the reading material, which of the following is NOT listed as a must-have soft skill for software engineers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Soft Skills",
+        "UNDERSTAND",
+        "listing_required_soft_skills",
+        "Q008_SOFT_SKILLS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Communication skills",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Object-oriented design",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Team player",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Attention to detail",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Object-oriented design (OOD) is listed as a must-have technical skill, not a soft skill. Communication skills, team player, and attention to detail are all explicitly identified as must-have soft skills for software engineers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4a2f6d44-f107-418f-8103-e49c62d5d20d",
+    "question_key": "Q008_SOFT_SKILLS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Software engineers must possess \\_\\_\\_\\_\\_\\_\\_ as a soft skill to effectively solve complex problems and work collaboratively with team members.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Soft Skills",
+        "UNDERSTAND",
+        "listing_required_soft_skills",
+        "Q008_SOFT_SKILLS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Problem solving and communication skills",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Database administration and coding",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "System architecture and testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Software deployment and maintenance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Problem solving and communication skills are both listed as must-have soft skills for software engineers. The other options contain technical skills rather than soft skills.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "361b6773-be43-4795-85cc-0b38b0daccec",
+    "question_key": "Q008_SOFT_SKILLS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Communication skills are a must-have soft skill for software engineers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Soft Skills",
+        "UNDERSTAND",
+        "listing_required_soft_skills",
+        "Q008_SOFT_SKILLS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. Communication skills are explicitly listed as a must-have soft skill for software engineers in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3181ad21-916c-4c8b-b70d-f159a10368cf",
+    "question_key": "Q008_SOFT_SKILLS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Software testing is identified as a must-have soft skill for software engineers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Soft Skills",
+        "UNDERSTAND",
+        "listing_required_soft_skills",
+        "Q008_SOFT_SKILLS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. Software testing is listed as a must-have technical skill, not a soft skill. The must-have soft skills are communication skills, team player, problem solving, and attention to detail.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b0ca4abd-f354-4bb5-8855-56c92582c8cb",
+    "question_key": "Q008_SOFT_SKILLS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Attention to detail is a must-have soft skill for software engineers. Statement II: Coding and computer programming are must-have soft skills for software engineers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Soft Skills",
+        "UNDERSTAND",
+        "listing_required_soft_skills",
+        "Q008_SOFT_SKILLS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. Attention to detail is explicitly listed as a must-have soft skill. Statement II is false because coding and computer programming are technical skills, not soft skills.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5f0b2e02-96c9-492a-bad3-382c4eb7cc42",
+    "question_key": "Q008_SOFT_SKILLS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are must-have soft skills for software engineers? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Soft Skills",
+        "UNDERSTAND",
+        "listing_required_soft_skills",
+        "Q008_SOFT_SKILLS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Communication skills",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Problem solving",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Team player",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Software testing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Communication skills, problem solving, and team player are all explicitly listed as must-have soft skills for software engineers. Software testing is a technical skill, not a soft skill.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6666db0c-c4de-4120-b119-34b3bc5a2ba2",
+    "question_key": "Q008_SOFT_SKILLS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are soft skills that software engineers should possess?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Fundamentals",
+        "Software Engineer Competencies",
+        "Remember",
+        "Identify the essential soft skills required for software engineers",
+        "Q008_SOFT_SKILLS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Communication skills and problem solving",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Team player and attention to detail",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options represent soft skills that software engineers must have. Communication skills, problem solving, team player, and attention to detail are explicitly listed in the reading material as must-have soft skills for software engineers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c69bd71c-53fb-4a87-9663-45be8d08139f",
+    "question_key": "Q008_SOFT_SKILLS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is listed as a must-have soft skill for software engineers?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Software Engineering Skills",
+        "Soft Skills",
+        "UNDERSTAND",
+        "listing_required_soft_skills",
+        "Q008_SOFT_SKILLS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Database administration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "System architecture design",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Cloud infrastructure management",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are soft skills. Database administration, system architecture design, and cloud infrastructure management are all technical skills. The must-have soft skills for software engineers are communication skills, team player, problem solving, and attention to detail.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

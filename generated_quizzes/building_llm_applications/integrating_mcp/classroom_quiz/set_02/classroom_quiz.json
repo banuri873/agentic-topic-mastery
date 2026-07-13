@@ -1,0 +1,3338 @@
+[
+  {
+    "question_id": "433a0beb-8d5f-4996-a2fc-4f4a3cc8389e",
+    "question_key": "Q001_MCP_GET_TOOLS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What method from the MultiServerMCPClient class is used to retrieve tools from an MCP server?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "fetch_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "get_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "retrieve_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "load_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The MultiServerMCPClient class provides the get_tools() method as an async method to retrieve tools available from MCP servers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "abf8bad7-b4d5-4b1e-9d82-f78ce289d6e6",
+    "question_key": "Q002_ASYNC_GET_TOOLS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is the client.get_tools() method implemented as asynchronous?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Async Nature of get_tools()",
+        "UNDERSTAND",
+        "understanding_get_tools_async_nature",
+        "Q002_ASYNC_GET_TOOLS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "To improve code readability and reduce lines of code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To make HTTP requests to fetch tools from the MCP server and allow other tasks to run while waiting for the response",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "To ensure that tools are cached locally for faster access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "To validate tool parameters before they are used by the agent",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The get_tools() method is asynchronous because it makes network communication (HTTP requests) to fetch tools from the MCP server, and await allows other tasks to run while waiting for the response, preventing blocking operations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "37a2a7bc-ed72-417c-9c08-d156eeb3839e",
+    "question_key": "Q003_COMBINE_TOOLS",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How are MCP tools and custom LangChain tools combined for use in an agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "By passing them as separate parameters to the create_agent function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By concatenating the MCP tools list with custom tools using the addition operator",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "By registering custom tools in the MCP server configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "By converting custom tools to MCP format before combining them",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MCP tools and custom tools are combined by concatenating the lists using the addition operator, as shown in the pattern `all_tools = mcp_tools + [search_jobs]`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "98ea2f86-c7ef-4b40-bb4d-0b834c277fdd",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the create_agent function, which parameter is used to pass the combined list of tools to the agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "tool_list",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "available_tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "agent_tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The create_agent function accepts a tools parameter to which the combined list of all_tools (MCP tools and custom tools) is passed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "da25b129-f9a9-4e78-9220-e388ca4cce1f",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What does LangChain do with MCP tools to make them usable in agents?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It stores them in a local database for faster retrieval",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It converts MCP tools into LangChain tools, making them directly usable in any LangChain agent",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It creates wrapper functions that simulate MCP tool behavior",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires manual reconfiguration of each MCP tool before use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain converts MCP tools into LangChain tools, which makes them directly usable in any LangChain agent without additional configuration.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "004d21c3-5553-48c2-9b8f-1185868654a7",
+    "question_key": "Q006_AGENT_AINVOKE",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which method should be used to execute an agent that uses MCP tools, and why?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "invoke() because it is simpler and faster than ainvoke()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ainvoke() because it is the asynchronous version that properly handles network operations to MCP servers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "execute() because it is specifically designed for agents with external tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "run() because it automatically manages tool execution and response handling",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "ainvoke() is the asynchronous version of invoke() that properly handles network calls to the MCP server during agent execution, which is necessary when using MCP tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "56aa34f2-8387-4390-ad49-711324793679",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What transport protocol and connection method are used to integrate the Tavily MCP server in the MultiServerMCPClient configuration?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "WebSocket transport with a direct server connection",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "gRPC transport with authentication tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "HTTP transport with a remote URL endpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Local file system transport with cached credentials",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The Tavily MCP server is integrated using HTTP transport and a remote URL endpoint, as shown in the configuration with \"transport\": \"http\" and a provided URL.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b3b48954-5b9a-4cc4-af84-5e58f53b465f",
+    "question_key": "Q008_MCP_ADVANTAGES",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes the key advantages of using the Model Context Protocol (MCP)?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires extensive custom coding for each new tool integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Plug & Play integration, flexibility to switch between tools without rewriting integrations, and context-rich tool usage information",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It limits agents to a single predefined set of tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires direct modification of the MCP server code for each integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "MCP provides Plug & Play capability for integrating any MCP server, flexibility and scalability to switch between different tools without rewriting integrations, and context-rich information for correct tool usage.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "63d8903e-a51a-4642-aabc-fd39e8bbc016",
+    "question_key": "Q001_MCP_GET_TOOLS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the MultiServerMCPClient class, which of the following correctly describes the get_tools() method?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A synchronous method that retrieves tools from MCP servers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "An asynchronous method used to retrieve tools from MCP servers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A method that only retrieves prompts from MCP servers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A blocking method that halts execution until tools are loaded",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because get_tools() is explicitly described as an async method used to retrieve tools from MCP servers, allowing non-blocking network communication.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "09456415-cda0-420f-9539-5dc4896cf5f5",
+    "question_key": "Q001_MCP_GET_TOOLS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The \\_\\_\\_\\_\\_\\_\\_ method from MultiServerMCPClient is an async method used to retrieve tools available from MCP servers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "get_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "fetch_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "load_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "retrieve_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because get_tools() is the actual async method provided by MultiServerMCPClient to retrieve tools from MCP servers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2fda13fe-1c6f-4460-9ca2-c2e695d0cab9",
+    "question_key": "Q001_MCP_GET_TOOLS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The get_tools() method is asynchronous because it makes network requests to fetch tools from the MCP server and allows other tasks to run while waiting for the response.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly states that get_tools() is asynchronous due to network communication and non-blocking behavior with await.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "0eb7f9b2-fde6-4a2c-8cfc-2bffb55534b2",
+    "question_key": "Q001_MCP_GET_TOOLS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The get_tools() method is a synchronous blocking method that halts execution until all tools are retrieved from the MCP server.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because get_tools() is an asynchronous method, not synchronous, and it uses await to allow non-blocking execution rather than halting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3125e285-d381-40a6-896a-89a1b31db0a6",
+    "question_key": "Q001_MCP_GET_TOOLS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The get_tools() method is part of the MultiServerMCPClient class. Statement II: The get_tools() method is a synchronous method that blocks execution.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Statement I is true—get_tools() is indeed a method of MultiServerMCPClient—but Statement II is false since get_tools() is asynchronous, not synchronous.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "805bac88-af37-458c-9586-a3102d9cb209",
+    "question_key": "Q001_MCP_GET_TOOLS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about get_tools() are correct?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is a method of the MultiServerMCPClient class",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is an asynchronous method that requires await",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It retrieves tools from MCP servers via network communication",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It is a synchronous method that blocks execution",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because get_tools() belongs to MultiServerMCPClient, is async and requires await, and makes network requests to fetch tools. OPTION_4 is incorrect because get_tools() is asynchronous, not synchronous.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8299f446-647d-42cb-8c6e-4944ca1a30f0",
+    "question_key": "Q001_MCP_GET_TOOLS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are reasons why get_tools() is implemented as an asynchronous method?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It makes HTTP requests to fetch tools from the MCP server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It allows other tasks to run while waiting for the response",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It requires network communication to retrieve tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three statements are valid reasons listed in the material for why get_tools() is asynchronous: network communication, non-blocking behavior, and HTTP requests.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a7d5574c-45c3-4292-b826-2840f0575adf",
+    "question_key": "Q001_MCP_GET_TOOLS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following methods can be used to retrieve tools from an MCP server using MultiServerMCPClient?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Retrieving Tools from MCP",
+        "REMEMBER",
+        "retrieving_tools_from_mcp",
+        "Q001_MCP_GET_TOOLS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "download_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "import_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "access_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because none of the listed methods (download_tools, import_tools, access_tools) are valid methods in MultiServerMCPClient. The correct method is get_tools(), which is not among the options.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "033c909f-736d-4443-8794-b32e69eb32a3",
+    "question_key": "Q002_ASYNC_GET_TOOLS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary reason that client.get_tools() must be called with await in an async function?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Async Nature of get_tools()",
+        "UNDERSTAND",
+        "understanding_get_tools_async_nature",
+        "Q002_ASYNC_GET_TOOLS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It prevents the function from blocking while waiting for the MCP server to respond",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically caches all tools in memory for subsequent calls",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It validates the syntax of tool definitions before returning them",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It encrypts the network communication between client and server",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because await allows other tasks to run while waiting for the HTTP response from the MCP server, preventing the entire program from blocking during network communication.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "897fc239-bf15-4251-a6c6-ce7c019b03c2",
+    "question_key": "Q002_ASYNC_GET_TOOLS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The client.get_tools() method is asynchronous because it makes \\_\\_\\_\\_\\_\\_\\_ to fetch tools from the MCP server and await enables non-blocking execution.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Async Nature of get_tools()",
+        "UNDERSTAND",
+        "understanding_get_tools_async_nature",
+        "Q002_ASYNC_GET_TOOLS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "HTTP requests",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "local file reads",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "parameter validations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "tool caching operations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that get_tools() is asynchronous due to network communication—it makes HTTP requests to fetch tools from the MCP server.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f7b53cbc-e817-4dd3-a632-75c46bfb7cb1",
+    "question_key": "Q002_ASYNC_GET_TOOLS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The await keyword in client.get_tools() allows other tasks to run while waiting for the response from the MCP server.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Async Nature of get_tools()",
+        "UNDERSTAND",
+        "understanding_get_tools_async_nature",
+        "Q002_ASYNC_GET_TOOLS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly states that await is used because it is non-blocking and lets other tasks run while waiting for the response from the MCP server.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f86ce4ad-7374-4e17-b273-24f13ce13d89",
+    "question_key": "Q002_ASYNC_GET_TOOLS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The client.get_tools() method is asynchronous primarily to improve code readability and reduce the number of lines of code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Async Nature of get_tools()",
+        "UNDERSTAND",
+        "understanding_get_tools_async_nature",
+        "Q002_ASYNC_GET_TOOLS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The reading material states that get_tools() is asynchronous because of network communication and non-blocking execution, not for code readability or line reduction.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a5f48421-ab1f-4d08-a428-11aa9f59d7f6",
+    "question_key": "Q002_ASYNC_GET_TOOLS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The client.get_tools() method performs network communication by making HTTP requests to the MCP server. Statement II: The await keyword in get_tools() prevents other tasks from running until the response is received.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Async Nature of get_tools()",
+        "UNDERSTAND",
+        "understanding_get_tools_async_nature",
+        "Q002_ASYNC_GET_TOOLS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true—the reading material confirms that get_tools() makes HTTP requests to fetch tools from the MCP server. Statement II is false—await is non-blocking and allows other tasks to run while waiting for the response.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "23e34dd9-2af6-49e2-a397-250521c43eb8",
+    "question_key": "Q002_ASYNC_GET_TOOLS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are reasons why client.get_tools() is implemented as asynchronous? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Async Nature of get_tools()",
+        "UNDERSTAND",
+        "understanding_get_tools_async_nature",
+        "Q002_ASYNC_GET_TOOLS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It makes HTTP requests to fetch tools from the MCP server",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It allows other tasks to run while waiting for the response",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It enables non-blocking network communication",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically converts MCP tools to LangChain tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct. The reading material states that get_tools() is asynchronous because it makes HTTP requests (network communication) and await enables non-blocking execution, allowing other tasks to run. OPTION_4 is incorrect—tool conversion is a separate process handled by LangChain, not a reason for async implementation.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ea6607ab-9247-4452-ad70-b4c8f72c1af3",
+    "question_key": "Q002_ASYNC_GET_TOOLS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes aspects of the client.get_tools() method?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Async Nature of get_tools()",
+        "UNDERSTAND",
+        "understanding_get_tools_async_nature",
+        "Q002_ASYNC_GET_TOOLS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is asynchronous because it communicates with the MCP server over the network",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It uses await to prevent blocking operations during network requests",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It retrieves tools that can be combined with custom tools for use in agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are accurate according to the reading material: get_tools() is async due to network communication, await prevents blocking, and retrieved tools can be combined with custom tools like search_jobs for use in agents.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d7c43e0d-352d-40ea-8983-81f9310d1fb9",
+    "question_key": "Q002_ASYNC_GET_TOOLS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "According to the material, which of the following best explains why client.get_tools() is asynchronous?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP)",
+        "Retrieving Tools from MCP",
+        "UNDERSTAND",
+        "Understand the reasons for asynchronous design in MCP tool retrieval",
+        "Q002_ASYNC_GET_TOOLS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It makes HTTP requests to fetch tools from the MCP server and allows other tasks to run while waiting",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It stores tool definitions permanently in a remote database for future access",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It reduces memory consumption by loading only one tool at a time into memory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It enables parallel execution of multiple independent tool retrievals simultaneously",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The material explicitly states that get_tools() is asynchronous because of \"Network Communication — Makes HTTP requests to fetch tools from the MCP server\" and \"Non-blocking — await lets other tasks run while waiting for the response.\" Options 2, 3, and 4 are not supported by the material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e5e56fd4-ca31-430a-ae13-6022b017f511",
+    "question_key": "Q003_COMBINE_TOOLS_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the skill mapping agent example, what is the correct syntax for merging MCP tools retrieved from the server with custom LangChain tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "all_tools = mcp_tools + [search_jobs]",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "all_tools = mcp_tools.extend([search_jobs])",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "all_tools = combine(mcp_tools, [search_jobs])",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "all_tools = mcp_tools.append(search_jobs)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly shows the pattern `all_tools = mcp_tools + [search_jobs]` using the addition operator to concatenate the two lists. The other options use incorrect methods that are not demonstrated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a8e241f7-5d1a-477b-9757-f819501d4fd4",
+    "question_key": "Q003_COMBINE_TOOLS_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "To combine MCP tools with custom tools in an agent, you concatenate them using the \\_\\_\\_\\_\\_\\_\\_ operator, as shown in the pattern `all_tools = mcp_tools + [search_jobs]`.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "addition",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "merge",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "extend",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "combine",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material uses the addition operator (+) to concatenate the MCP tools list with the custom tools list. This is the exact syntax shown in the code example.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "4fe230f9-85dc-4449-a210-d29455a99803",
+    "question_key": "Q003_COMBINE_TOOLS_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP tools and custom LangChain tools can be combined into a single list using list concatenation with the addition operator before passing them to create_agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material demonstrates exactly this pattern with `all_tools = mcp_tools + [search_jobs]`, showing that tools are combined using list concatenation before being passed to the create_agent function.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d1ab4769-13a4-4463-92a1-6c171932c605",
+    "question_key": "Q003_COMBINE_TOOLS_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP tools and custom tools must be registered separately in the MCP server configuration rather than being combined in the agent code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the material shows that tools are combined in the agent code using `all_tools = mcp_tools + [search_jobs]`, not registered separately in the MCP server configuration. Custom tools like search_jobs are defined in the code and merged with MCP tools at runtime.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d2b5304c-7710-4a40-bcbb-883cce67057a",
+    "question_key": "Q003_COMBINE_TOOLS_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: MCP tools are retrieved asynchronously using client.get_tools(). Statement II: Custom tools and MCP tools are combined by concatenating their lists before passing to create_agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are supported by the material. Statement I is true as shown by `mcp_tools = await client.get_tools()`. Statement II is true as demonstrated by `all_tools = mcp_tools + [search_jobs]` before passing to create_agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f15029b1-d6f7-47fd-a70d-edecf7b49563",
+    "question_key": "Q003_COMBINE_TOOLS_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are correct steps in combining MCP and custom tools for an agent? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Retrieve MCP tools using await client.get_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Define custom tools as LangChain tool functions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Concatenate the lists using the addition operator",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Convert custom tools to MCP format before combining",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because the material demonstrates all three steps: retrieving MCP tools asynchronously, defining custom tools like search_jobs, and concatenating them with `all_tools = mcp_tools + [search_jobs]`. OPTION_4 is incorrect because the material shows custom tools are used directly without conversion.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a3e7b1e9-d90d-43b2-a46c-e7ba30877dc1",
+    "question_key": "Q003_COMBINE_TOOLS_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describes how MCP tools and custom tools are combined in the agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP tools are retrieved with await client.get_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Custom tools are defined as LangChain tool functions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both lists are concatenated using the addition operator",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three statements are accurate and supported by the material. The code demonstrates retrieving MCP tools asynchronously, defining custom tools like search_jobs, and combining them with `all_tools = mcp_tools + [search_jobs]`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6ce406e3-e977-4de9-9db5-909656a0752b",
+    "question_key": "Q003_COMBINE_TOOLS_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following methods is used to combine MCP and custom tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Combining MCP and Custom Tools",
+        "UNDERSTAND",
+        "combining_mcp_and_custom_tools",
+        "Q003_COMBINE_TOOLS_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Using the .merge() method on the MCP tools object",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Registering custom tools directly in the MCP server URL",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Converting both tool types to a unified MCP format first",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because none of the listed methods are used in the material. The actual method shown is list concatenation using the addition operator: `all_tools = mcp_tools + [search_jobs]`. The other options describe incorrect approaches not demonstrated in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ec9ff507-d290-476e-a417-1c824759493f",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When calling create_agent to set up an agent with both MCP and custom tools, what is the correct parameter name for passing the combined tool list?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "tool_set",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "agent_resources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "available_tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The create_agent function uses the tools parameter to accept the combined list of all_tools (MCP tools and custom tools together).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e37a18d0-d6bf-475b-9ded-8a2ea7d97149",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The create_agent function accepts a \\_\\_\\_\\_\\_\\_\\_ parameter to which the combined list of all_tools is passed.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "tool_list",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "agent_tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "resources",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct parameter name is tools, which receives the combined list of MCP tools and custom tools for the agent to use.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a44d157d-642b-4f05-8a79-55c61ac5a18c",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The create_agent function uses a parameter named tools to receive the combined list of MCP tools and custom tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. The create_agent function accepts the tools parameter, which is assigned the combined all_tools list.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "22fd0b25-7e81-48bd-8aba-45618805c0f9",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The create_agent function uses a parameter named agent_tools to receive the combined list of MCP and custom tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. The correct parameter name is tools, not agent_tools, as shown in the create_agent function call.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1a6554ec-f333-431d-b133-b539225bb4a8",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The create_agent function accepts a tools parameter. Statement II: The tools parameter receives only MCP tools, not custom tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Only Statement I is correct. The create_agent function does accept a tools parameter, but Statement II is false because the tools parameter receives the combined all_tools list containing both MCP tools and custom tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "822a329a-9a40-4ea3-a317-a6d9c5bdd568",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are correct statements about providing tools to the create_agent function? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The parameter name is tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Both MCP tools and custom tools can be combined in the same list",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The all_tools list is passed to the tools parameter",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The tools parameter accepts only one tool at a time",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are all correct. The create_agent function uses the tools parameter to accept a combined list of both MCP tools (from mcp_tools) and custom tools (like search_jobs). Option 4 is incorrect because the tools parameter accepts a list of multiple tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a401c893-63b0-4848-9450-4896955b29cf",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes the tools parameter in create_agent?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It accepts a combined list of MCP tools and custom tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is a required parameter for the create_agent function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It receives the all_tools list that includes both mcp_tools and search_jobs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. The tools parameter accepts a combined list of MCP tools and custom tools, it is required for create_agent, and it receives the all_tools list containing both mcp_tools and the search_jobs custom tool.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "91246371-631d-4068-96ea-b01a9d864253",
+    "question_key": "Q004_PROVIDE_TOOLS_AGENT_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a valid parameter name for passing tools to the create_agent function?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Providing Tools to Agent",
+        "REMEMBER",
+        "providing_tools_to_agent",
+        "Q004_PROVIDE_TOOLS_AGENT_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "tool_collection",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "agent_instruments",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "resource_list",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options are valid parameter names. The correct parameter name is tools, which is not listed in options 1-3.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6e274481-0b3b-48aa-a5a7-cbc209ddb002",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the context of MCP integration, how does LangChain handle MCP tools to enable their use within agents?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Converts MCP tools into LangChain tools for direct agent compatibility",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Requires rewriting each MCP tool as a custom LangChain function",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Caches MCP tools in memory without any conversion process",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Translates MCP tool parameters into a proprietary LangChain format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that LangChain converts MCP tools into LangChain tools, making them directly usable in any LangChain agent without additional configuration or rewriting.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "876a4513-70af-4b81-96ed-ea1db4300b8a",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain \\_\\_\\_\\_\\_\\_\\_ MCP tools into LangChain tools, making them directly usable in any LangChain agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "converts",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "simulates",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "wraps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "stores",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material uses the verb \"converts\" to describe how LangChain transforms MCP tools into LangChain tools for agent compatibility.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ac75f7eb-1d69-4eb9-8241-91772a4345bd",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain converts MCP tools into LangChain tools, making them directly usable in any LangChain agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material explicitly states that LangChain converts MCP tools into LangChain tools, making them directly usable in any LangChain agent.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "924ed4bd-0387-41a2-93fe-220161b13092",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP tools require manual reconfiguration and rewriting before they can be used in LangChain agents.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the reading material states that LangChain converts MCP tools into LangChain tools, making them directly usable without additional configuration or manual reconfiguration.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5d7e3416-71ab-4b95-929a-e1508800cf25",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LangChain converts MCP tools into LangChain tools for direct usability in agents. Statement II: MCP tools can be combined with custom tools like search_jobs before being provided to an agent.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are supported by the reading material. Statement I is directly confirmed by the text stating LangChain converts MCP tools into LangChain tools. Statement II is confirmed by the code example showing `all_tools = mcp_tools + [search_jobs]`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "451885ab-1425-4ba6-87e7-f7cb805e7d7e",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following statements about LangChain's handling of MCP tools are correct? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain converts MCP tools into LangChain tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Converted MCP tools can be combined with custom tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "MCP tools become directly usable in any LangChain agent",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Each MCP tool must be manually reconfigured before use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because the reading material confirms that LangChain converts MCP tools into LangChain tools, they can be combined with custom tools (shown in the code), and they become directly usable in agents. OPTION_4 is incorrect because the material states no additional configuration is needed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9408239f-bf23-413d-936f-30e7d1ce43a7",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following accurately describes LangChain's role in MCP tool integration?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain converts MCP tools into LangChain tools for agent compatibility",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Converted MCP tools can be combined with custom tools like search_jobs",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP tools become directly usable in any LangChain agent after conversion",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three preceding statements are accurate according to the reading material. LangChain converts MCP tools, they can be combined with custom tools, and they become directly usable in agents without additional configuration.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eda5f92c-07bb-4d43-9b31-aba07303f352",
+    "question_key": "Q005_MCP_LANGCHAIN_CONVERSION_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is true about LangChain's conversion of MCP tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Converting MCP to LangChain Tools",
+        "UNDERSTAND",
+        "converting_mcp_to_langchain_tools",
+        "Q005_MCP_LANGCHAIN_CONVERSION_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP tools are stored in a local database after conversion",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Each MCP tool requires a separate wrapper function to be created",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Converted MCP tools need manual reconfiguration before agent use",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three preceding statements are false according to the reading material. LangChain converts MCP tools into LangChain tools without storing them in databases, creating wrapper functions, or requiring manual reconfiguration.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5b741c25-c5ef-46dd-8b2b-f86797ff329d",
+    "question_key": "Q006_AGENT_AINVOKE_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "When executing an agent that retrieves tools from an MCP server, why must ainvoke() be used instead of invoke()?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "ainvoke() is asynchronous and handles network calls to the MCP server",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "invoke() does not support tool integration with LangChain agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ainvoke() provides better error handling for invalid tool parameters",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "invoke() requires manual configuration of the system prompt",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because ainvoke() is the asynchronous version of invoke() that properly handles network operations and HTTP requests to MCP servers during agent execution, which is necessary when using MCP tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "15c69024-c383-4c27-ab38-a4662da00780",
+    "question_key": "Q006_AGENT_AINVOKE_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The \\_\\_\\_\\_\\_\\_\\_ method is the asynchronous version that properly handles network operations when executing an agent with MCP tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "ainvoke()",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "invoke()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "execute()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "run()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (ainvoke()) is correct because it is the asynchronous method that properly handles network calls to MCP servers during agent execution, allowing other tasks to run while waiting for responses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "346c45d0-bccb-44b0-87f5-c450f54347d1",
+    "question_key": "Q006_AGENT_AINVOKE_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "ainvoke() is the asynchronous version of invoke() that properly handles network operations to MCP servers during agent execution.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct. The reading material explicitly states that ainvoke() is the asynchronous version of invoke() that properly handles network calls to the MCP server during agent execution.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d2488698-1b35-4cd5-b13b-1d50ae99db6f",
+    "question_key": "Q006_AGENT_AINVOKE_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "invoke() should be used to execute agents with MCP tools because it is simpler and faster than ainvoke().",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct. The reading material states that ainvoke() must be used because it is the asynchronous version that properly handles network operations to MCP servers, not invoke().",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "286d4eba-59f8-4fa5-a51c-6c1a69dccad5",
+    "question_key": "Q006_AGENT_AINVOKE_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: ainvoke() is asynchronous and allows other tasks to run while waiting for MCP server responses. Statement II: ainvoke() is required because it automatically combines MCP tools with custom tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (Only Statement I) is correct. Statement I is true—ainvoke() is asynchronous and uses await to let other tasks run while waiting for responses. Statement II is false—tool combination happens separately via the all_tools list, not through ainvoke() itself.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "50e86a6e-3524-43ef-a7d7-9c1cc9d346d9",
+    "question_key": "Q006_AGENT_AINVOKE_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about ainvoke() when executing an agent with MCP tools? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It is the asynchronous version of invoke()",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It properly handles network calls to MCP servers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It automatically manages tool execution and response handling",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It uses await to allow other tasks to run while waiting for responses",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. The reading material confirms that ainvoke() is asynchronous, handles network operations to MCP servers, and uses await for non-blocking execution. OPTION_3 is incorrect—the agent itself manages tool execution, not ainvoke().",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c1499eab-512e-4bb1-bdf5-f5f53ce018b7",
+    "question_key": "Q006_AGENT_AINVOKE_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statement correctly describes ainvoke() in the context of MCP agent execution?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "ainvoke() is asynchronous and handles network operations to MCP servers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ainvoke() uses await to allow other tasks to run while waiting for responses",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ainvoke() is the proper method for executing agents that use MCP tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (All of the given options) is correct. All three statements are supported by the reading material: ainvoke() is asynchronous, it handles network operations, it uses await for non-blocking execution, and it is the proper method for executing agents with MCP tools.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "30793226-25e2-490f-ab9e-efdfd03f1df5",
+    "question_key": "Q006_AGENT_AINVOKE_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following reasons explains why ainvoke() should be used for MCP agent execution?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Executing Agent with ainvoke",
+        "UNDERSTAND",
+        "executing_agent_with_ainvoke",
+        "Q006_AGENT_AINVOKE_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "invoke() requires manual HTTP request configuration for each tool call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "ainvoke() automatically converts MCP tools to LangChain tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "invoke() does not support the system_prompt parameter in agent creation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 (None of the given options) is correct. OPTION_1 is incorrect—invoke() does not require manual HTTP configuration. OPTION_2 is incorrect—tool conversion happens automatically regardless of which execution method is used. OPTION_3 is incorrect—system_prompt is supported by both methods. The actual reason is that ainvoke() properly handles network operations to MCP servers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "87221ef1-89d6-45fc-b752-8fe617505ec0",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the MultiServerMCPClient configuration for Tavily, what is the value assigned to the \"transport\" key?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "http",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "websocket",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "grpc",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "local",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The Tavily MCP server configuration uses \"transport\": \"http\" as shown in the MultiServerMCPClient setup in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "28bfa117-77f9-4eb4-916b-51398f54962c",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The Tavily MCP server is integrated using \\_\\_\\_\\_\\_\\_\\_ transport with a remote URL endpoint in the MultiServerMCPClient configuration.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "HTTP",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "WebSocket",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "gRPC",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Local file system",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The blank should be filled with \"HTTP\" as the Tavily MCP server configuration explicitly specifies \"transport\": \"http\" with a provided URL endpoint.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5cbebba4-ed03-4a11-8599-a0a93d54a8da",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The Tavily MCP server integration uses HTTP transport with a remote URL endpoint as its connection method.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The statement is true according to the reading material, which shows the Tavily MCP server configured with \"transport\": \"http\" and a remote URL endpoint.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9fdb1e48-b3d7-4840-8ff9-138f491d8c81",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The Tavily MCP server requires WebSocket transport and local file system credentials for integration.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The statement is false. The reading material shows Tavily uses HTTP transport with a remote URL endpoint, not WebSocket or local file system credentials.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d9005ee0-d16a-4d58-ba8b-d057422d228a",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: The Tavily MCP server uses HTTP as its transport protocol. Statement II: The Tavily MCP server connection requires local authentication tokens stored in the file system.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true—the configuration shows \"transport\": \"http\". Statement II is false—the Tavily server uses a remote URL endpoint, not local file system credentials.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "90d317a6-51d1-4394-a82c-d8fbb752968f",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are characteristics of the Tavily MCP server integration in MultiServerMCPClient? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Uses HTTP as the transport protocol",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Connects via a remote URL endpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Requires local file system configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Provides tools accessible through the MCP client",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct. The Tavily MCP server uses HTTP transport with a remote URL endpoint and provides tools that can be retrieved via client.get_tools(). OPTION_3 is incorrect—the configuration uses a remote URL, not local file system setup.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f4a24725-e160-4376-b186-540235012bd6",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe aspects of Tavily MCP server integration?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The transport protocol is set to HTTP in the configuration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Connection is established through a remote URL endpoint",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools from the Tavily server are retrieved using client.get_tools()",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements are accurate: the Tavily configuration uses HTTP transport, connects via a remote URL endpoint, and tools are retrieved through the client.get_tools() method as shown in the reading material.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "19e9a2e2-5455-45ed-8c75-11af9eacfe27",
+    "question_key": "Q007_TAVILY_MCP_INTEGRATION_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is used in the Tavily MCP server integration?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "Integrating Tavily MCP Server",
+        "REMEMBER",
+        "integrating_tavily_mcp_server",
+        "Q007_TAVILY_MCP_INTEGRATION_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "gRPC transport with authentication tokens",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "WebSocket protocol with cached credentials",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Local file system with direct server connection",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the given options accurately describe the Tavily MCP server integration. The actual method uses HTTP transport with a remote URL endpoint, which is not represented in options 1-3.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "048f351f-2833-4121-96c3-c6a3c28ef111",
+    "question_key": "Q008_MCP_ADVANTAGES_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What is the primary benefit of MCP's Plug & Play capability when integrating new tools?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It allows direct integration of any MCP server without additional custom work",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It requires rewriting all existing integrations for each new tool added",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It forces developers to modify the MCP server source code manually",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It limits integration to only predefined tools from a single provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 correctly describes MCP's Plug & Play advantage, which enables direct integration of any MCP server without additional custom work as the MCP ecosystem grows.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e454da19-a44c-4ae0-a436-bd9dc86181b0",
+    "question_key": "Q008_MCP_ADVANTAGES_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP provides \\_\\_\\_\\_\\_\\_\\_ and scalability, allowing developers to easily switch between different tools without rewriting integrations.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Flexibility",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Rigidity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Complexity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Dependency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (Flexibility) correctly completes the sentence. The reading material explicitly states that MCP provides \"Flexibility and Scalability\" as a key advantage.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ae365258-5516-4984-b458-c7005bdee56d",
+    "question_key": "Q008_MCP_ADVANTAGES_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "MCP provides context-rich information that ensures correct usage of tools with clear context about how to use them.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. The reading material explicitly states that MCP is \"Context Rich — Provides correct usage of tools with the clear context of the tools.\"",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9387fff2-1048-457e-9c3a-fe8c64989a9c",
+    "question_key": "Q008_MCP_ADVANTAGES_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Using MCP requires extensive custom coding and direct modification of the MCP server code for each new tool integration.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct. The reading material states that MCP is \"Plug & Play\" and does not require additional work for each integration, contradicting the claim in the statement.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "94977cd7-d93a-4cef-ae84-ad4076858214",
+    "question_key": "Q008_MCP_ADVANTAGES_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: MCP enables Plug & Play integration of any MCP server as the ecosystem grows. Statement II: MCP requires rewriting integrations when switching between different tools.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct. Statement I is true according to the material, which describes MCP as \"Plug & Play\" for integrating any MCP server. Statement II is false because MCP provides flexibility to switch tools without rewriting integrations.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f835a8d7-7e13-439e-b6c7-efa248f2c763",
+    "question_key": "Q008_MCP_ADVANTAGES_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are advantages of using the Model Context Protocol? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Plug & Play integration without additional work for new MCP servers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Flexibility to switch between different tools without rewriting integrations",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Context-rich information for correct tool usage",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Requirement to modify MCP server code for each integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTIONS 1, 2, and 3 are correct. These are the three key advantages of MCP explicitly listed in the reading material: Plug & Play capability, flexibility and scalability, and context-rich tool usage information. OPTION_4 is incorrect as it contradicts MCP's design philosophy.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "745a7e8a-588a-4a46-83b6-84e440d1e838",
+    "question_key": "Q008_MCP_ADVANTAGES_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which statements accurately describe MCP advantages?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "MCP enables rapid integration of any MCP server as the ecosystem grows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP allows switching between tools without rewriting existing integrations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "MCP provides clear context for correct tool usage and implementation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. All three statements (OPTIONS 1, 2, and 3) accurately describe MCP advantages as outlined in the reading material: Plug & Play integration, flexibility and scalability, and context-rich tool information.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f3aa2fe-34d6-4859-bd02-92b417482839",
+    "question_key": "Q008_MCP_ADVANTAGES_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following is a disadvantage of using the Model Context Protocol?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Model Context Protocol (MCP) Integration",
+        "MCP Advantages and Benefits",
+        "UNDERSTAND",
+        "mcp_advantages_and_benefits",
+        "Q008_MCP_ADVANTAGES_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It requires extensive custom coding for each tool integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It limits agents to only one predefined set of tools permanently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It mandates direct modification of MCP server source code for every integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct. None of the statements (OPTIONS 1, 2, or 3) represent actual disadvantages of MCP. The reading material describes MCP as Plug & Play, flexible, and scalable, contradicting all three false claims.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]
