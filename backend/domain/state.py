@@ -141,6 +141,7 @@ class QuizState(TypedDict, total=False):
 
 MAX_REFINE_ROUNDS = 3      # hard cap (concept-check ↔ refine)
 MIN_REFINE_ROUNDS = 2      # always run concept-check at least twice before accepting
-MAX_RUBRIC_ROUNDS = 2      # evaluate ⟲ optimize: at most this many scoring rounds
-MAX_VARIANT_ROUNDS = 2     # variant evaluate ⟲ optimize: at most this many scoring rounds
 MAX_REPLAN_ROUNDS = 3      # outcome-review gate: at most this many reviewer-triggered re-plans
+# NOTE: the rubric + variant evaluate ⟲ optimize loops are no longer capped by a fixed round
+# count here — they iterate until every checkpoint passes, bounded by settings.rubric_max_rounds /
+# settings.variant_max_rounds + a no-improvement early stop (see backend/agent/rubric.py).

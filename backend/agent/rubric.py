@@ -3,8 +3,9 @@
 Flow (all in one continuation):  collect_accepted → rubric_score → rubric_gate → finalize
 
 * **rubric_score** scores each accepted question against the 25 per-question checkpoints, then
-  auto-fixes the failures (evaluate ⟲ optimize, ≤ MAX_RUBRIC_ROUNDS). Scoring itself is the
-  deterministic `domain.scoring.score_question` — the LLM only returns met/not-met + reasons.
+  auto-fixes the failures (evaluate ⟲ optimize) — iterating until every applicable checkpoint
+  passes, bounded by `settings.rubric_max_rounds` + a no-improvement early stop. Scoring itself is
+  the deterministic `domain.scoring.score_question` — the LLM only returns met/not-met + reasons.
 * **rubric_gate** shows the reviewer plain-language briefing cards (built here, before the
   interrupt, so a resume never re-calls the LLM) and pauses for approve/edit/reject.
 * **finalize** parks the survivors for the variants phase, and turns each rejection into a generic,
@@ -29,7 +30,6 @@ from backend.agent.provenance import traced
 from backend.domain.models import Question
 from backend.domain.rubric_seed import CHECKPOINTS
 from backend.domain.scoring import score_question
-from backend.domain.state import MAX_RUBRIC_ROUNDS
 from backend.memory import (
     app_store, load_rubric, promote_checkpoint_from_feedback,
     put_feedback_rule, relevant_feedback_rules, top_feedback_rules,
@@ -37,6 +37,21 @@ from backend.memory import (
 from backend.settings import settings
 
 ANSWER_VALIDITY = "Correct Answer Validity"
+
+
+def _unmet_count(scores: Dict[str, dict], keys) -> int:
+    """Total not-met checkpoints across the given qids — the fine-grained loop-progress signal.
+
+    Reads the per-checkpoint `met: {checkpoint_id: bool}` already in each score dict, so a round
+    that fixes 2 of 5 unmet checkpoints inside a still-failing question counts as progress (a
+    coarser failing-*question* count would misread that as "stuck"). Reused by the variants loop,
+    where a broken variant-type folds into `met["type"]` and is thus counted automatically.
+    """
+    total = 0
+    for qid in keys:
+        met = scores.get(qid, {}).get("met", {}) or {}
+        total += sum(1 for ok in met.values() if not ok)
+    return total
 
 
 def present_labels(state: Dict[str, Any]) -> List[str]:
@@ -400,10 +415,20 @@ def rubric_score(state: Dict[str, Any]) -> Dict[str, Any]:
     check_stop(run_id)   # cooperative pause/cancel before the (costly) critic scoring
     scores: Dict[str, dict] = _score_questions(list(by_qid.values()), 1)
     round_no = 1
-    while round_no < MAX_RUBRIC_ROUNDS:
+    ceiling = settings.rubric_max_rounds
+    prev_unmet = _unmet_count(scores, by_qid.keys())
+    stop_reason = "converged"
+    # Iterate evaluate ⟲ optimize until every checkpoint passes. Bounded by the ceiling and a
+    # no-improvement early stop, so an un-fixable set stops fast (same cost as before) and the
+    # remainder flows to the human gate — nothing is ever dropped here.
+    while True:
         check_stop(run_id)   # ...and between evaluate ⟲ optimize rounds
         failing = [by_qid[qid] for qid, sc in scores.items() if not sc["passed"] and qid in by_qid]
         if not failing:
+            stop_reason = "converged"
+            break
+        if round_no >= ceiling:
+            stop_reason = "ceiling"
             break
         round_no += 1
         # Optimize the failures (grouped per label so they share the right grounding text), in parallel.
@@ -427,7 +452,17 @@ def rubric_score(state: Dict[str, Any]) -> Dict[str, Any]:
         # Re-score ONLY the rewritten questions; merge with the round-1 passing scores (cost cut).
         if changed:
             scores.update(_score_questions(changed, round_no))
+        # No-improvement early stop: if this round didn't reduce the total unmet checkpoints, more
+        # rounds won't help (optimizer plateaued / oscillated) — stop and let the gate handle it.
+        cur_unmet = _unmet_count(scores, by_qid.keys())
+        made_progress = cur_unmet < prev_unmet
+        prev_unmet = cur_unmet
+        if not made_progress:
+            stop_reason = "no_improvement"
+            break
 
+    emit(run_id, "rubric_loop", {"rounds": round_no, "stop_reason": stop_reason,
+                                 "remaining_unmet": prev_unmet, "ceiling": ceiling})
     questions = list(by_qid.values())
     flagged = [qid for qid, sc in scores.items() if not sc["passed"]]
     nongreen = [q for q in questions if scores.get(q.qid, {}).get("band") != "green"]

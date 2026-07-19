@@ -51,17 +51,15 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="Agentic MCQ Generation API", version="1.0.0", lifespan=lifespan)
 
-# Session cookie (signs the SSO session; also holds the OIDC login state). https_only in prod.
+# Session cookie (signs the SSO session; also holds the OIDC login state). same_site="lax" is
+# required so the cookie survives the top-level redirect back from Google; https_only in prod only.
 app.add_middleware(SessionMiddleware, secret_key=settings.session_secret,
-                   https_only=False, same_site="lax")
+                   https_only=settings.is_prod, same_site="lax")
 
-# With auth on, credentialed CORS needs a specific origin (browsers forbid "*" + credentials).
-if settings.auth_active:
-    app.add_middleware(CORSMiddleware, allow_origins=[settings.frontend_origin],
-                       allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
-else:
-    app.add_middleware(CORSMiddleware, allow_origins=["*"],
-                       allow_methods=["*"], allow_headers=["*"])
+# Auth is mandatory, so CORS is always credentialed against a specific origin (browsers forbid
+# "*" + credentials).
+app.add_middleware(CORSMiddleware, allow_origins=[settings.frontend_origin],
+                   allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
 
 
 @app.exception_handler(ApiError)
@@ -87,7 +85,7 @@ async def _limit_upload_size(request: Request, call_next):
 
 
 # Auth routes are public (login/callback/me/logout). The data + agent routers are guarded by the
-# require_user dependency (a no-op when auth is disabled).
+# require_user dependency, which always enforces a valid SSO session (auth is mandatory).
 app.include_router(auth_router)
 _guard = [Depends(require_user)]
 app.include_router(content_router, dependencies=_guard)
