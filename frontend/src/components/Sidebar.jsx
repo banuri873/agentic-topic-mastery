@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { NavLink, useSearchParams } from "react-router-dom";
 import { useWorkspace } from "../context/Workspace.jsx";
+import { useAuth } from "../context/AuthContext.jsx";
 import { withParams } from "../lib/navigation.js";
 import Modal from "./Modal.jsx";
 import UploadForm from "./UploadForm.jsx";
@@ -13,6 +14,7 @@ export default function Sidebar() {
     courses, course, setCourse, sessions, session, setSession,
     loadingSessions, error, retry, selectUploaded,
   } = useWorkspace();
+  const { user, logout } = useAuth();
   const [searchParams] = useSearchParams();
   const [showUpload, setShowUpload] = useState(false);
 
@@ -65,6 +67,17 @@ export default function Sidebar() {
 
       <div className="sidebar-foot">
         <CostBadge />
+        {user && (
+          <div className="sidebar-user">
+            {user.picture
+              ? <img className="avatar" src={user.picture} alt="" referrerPolicy="no-referrer" />
+              : <div className="avatar avatar-fallback">{(user.name || user.email || "?")[0].toUpperCase()}</div>}
+            <div className="user-meta">
+              <div className="user-name" title={user.email}>{user.name || user.email}</div>
+              <button className="btn btn-ghost btn-sm" onClick={logout}>Log out</button>
+            </div>
+          </div>
+        )}
       </div>
 
       {showUpload && (

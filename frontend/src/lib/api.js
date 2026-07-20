@@ -2,12 +2,14 @@
 // supplies a live rate). Single source of truth — don't hardcode this number in components.
 export const FALLBACK_USD_INR = 83.5;
 
-// One function per route. Relative /api → Vite proxy → Flask :5000.
-async function j(res) {
-  // SSO: an unauthenticated API call bounces the browser to the OIDC login. Same-origin (dev proxy /
-  // prod nginx) means the session cookie flows automatically, so no per-fetch credentials needed.
-  if (res.status === 401 && typeof window !== "undefined") {
-    window.location.href = "/api/auth/login";
+// One function per route. Relative /api → Vite proxy → FastAPI :5001.
+async function j(res, { silent = false } = {}) {
+  // SSO: an unauthenticated API call routes the browser to the in-app /login screen (which offers
+  // "Sign in with Google"). Same-origin (dev proxy / prod nginx) means the session cookie flows
+  // automatically, so no per-fetch credentials needed. `silent` skips the redirect for the auth
+  // probe (getMe) so it can report "not logged in" without bouncing.
+  if (res.status === 401 && !silent && typeof window !== "undefined") {
+    if (window.location.pathname !== "/login") window.location.href = "/login";
   }
   if (res.ok) return res.json();
   let body = {};
@@ -23,6 +25,12 @@ async function j(res) {
 }
 
 export const api = {
+  // ── Auth (SSO) ──
+  // Current signed-in user, or null if not logged in. Silent: a 401 here must NOT redirect (the
+  // AuthContext uses it to decide login state on load).
+  getMe: () => fetch("/api/auth/me").then((r) => j(r, { silent: true })),
+  logout: () => fetch("/api/auth/logout", { method: "POST" }).then(j),
+
   getCourses: () => fetch("/api/content/courses").then(j),
   getSessions: (course) =>
     fetch(`/api/content/sessions?course=${encodeURIComponent(course)}`).then(j),

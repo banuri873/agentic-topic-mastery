@@ -5,7 +5,8 @@ Flow (continuation):  finalize → variants_generate → variants_score → vari
 * **variants_generate** — for each rubric-approved BASE question, one LLM call (prompt 11) emits the
   8 typed variants as portal `-END-` blocks (reuses `mcq_parser`). Each variant links to its base via
   `base_question_keys` and carries a `variant_type` suffix.
-* **variants_score** — evaluate ⟲ optimize (≤ MAX_VARIANT_ROUNDS): each variant is scored against the
+* **variants_score** — evaluate ⟲ optimize (until every checkpoint passes, ≤ settings.variant_max_rounds
+  + a no-improvement early stop): each variant is scored against the
   25 per-question checkpoints (reuses `rubric._run_critic_batch`), a deterministic
   `validate_variant_type` checks the variant's format, and the variant SET is scored against the
   per-set checkpoints (4.x / 1.4) via `score_variant_set` → `score_question(scope="per_set")`.
@@ -31,11 +32,10 @@ from backend.agent.mcq_parser import parse_mcq_blocks, structural_ok
 from backend.agent.provenance import traced
 from backend.agent.rubric import (
     _BriefingBatch, _CP_CATEGORY, _CP_NAME, _fb_block, _handle_rejection,
-    _render_checkpoints, _run_critic_batch, present_labels,
+    _render_checkpoints, _run_critic_batch, _unmet_count, present_labels,
 )
 from backend.domain.models import Question
 from backend.domain.scoring import score_question
-from backend.domain.state import MAX_VARIANT_ROUNDS
 from backend.memory import app_store, load_rubric
 from backend.settings import settings
 
@@ -577,13 +577,23 @@ def variants_score(state: Dict[str, Any]) -> Dict[str, Any]:
     check_stop(run_id)   # cooperative pause/cancel before the (costly) variant scoring
     scores: Dict[str, dict] = _score_variants(list(by_qid.values()), 1)
     round_no = 1
-    while round_no < MAX_VARIANT_ROUNDS:
+    ceiling = settings.variant_max_rounds
+    prev_unmet = _unmet_count(scores, by_qid.keys())
+    stop_reason = "converged"
+    # Iterate until every variant is GREEN + type-valid, bounded by the ceiling and a no-improvement
+    # early stop. The type-format check is folded into `met["type"]` by apply_format_dimension, so a
+    # fixed broken-type variant is counted as progress by _unmet_count automatically.
+    while True:
         check_stop(run_id)   # ...and between evaluate ⟲ optimize rounds
         # Strict gate: auto-fix any variant that isn't GREEN (any unmet checkpoint) or has a wrong
-        # type-format. If still failing after the cap, the human gate sees it.
+        # type-format. If still failing after the loop, the human gate sees it.
         failing = [by_qid[qid] for qid, sc in scores.items()
                    if qid in by_qid and (sc.get("band") == "red" or _type_invalid(by_qid[qid]))]
         if not failing:
+            stop_reason = "converged"
+            break
+        if round_no >= ceiling:
+            stop_reason = "ceiling"
             break
         round_no += 1
         groups = [(label, [q for q in failing if q.set_label == label]) for label in labels]
@@ -607,7 +617,17 @@ def variants_score(state: Dict[str, Any]) -> Dict[str, Any]:
         emit(run_id, "variant_optimizer", {"round": round_no, "fixed": [q.qid for q in changed]})
         if changed:
             scores.update(_score_variants(changed, round_no))
+        # No-improvement early stop: a round that doesn't reduce the total unmet checkpoints (incl.
+        # the folded type dimension) has plateaued — stop and let the gate handle the remainder.
+        cur_unmet = _unmet_count(scores, by_qid.keys())
+        made_progress = cur_unmet < prev_unmet
+        prev_unmet = cur_unmet
+        if not made_progress:
+            stop_reason = "no_improvement"
+            break
 
+    emit(run_id, "variants_loop", {"rounds": round_no, "stop_reason": stop_reason,
+                                   "remaining_unmet": prev_unmet, "ceiling": ceiling})
     variants = list(by_qid.values())
     set_scores: Dict[str, dict] = {}
     for label in labels:

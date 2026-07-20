@@ -9,7 +9,7 @@ from __future__ import annotations
 import json
 import os
 
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, Depends, Query
 from fastapi.responses import FileResponse, StreamingResponse
 
 from backend.agent.coordinator import KEEPALIVE, get_coordinator
@@ -18,7 +18,8 @@ from backend.agent.improve import improve_question
 from backend.agent.run import (
     get_interrupt_payload, get_result, is_live, recover_run, request_stop, resume_run, start_run,
 )
-from backend.agent.storage import list_runs, set_run_status
+from backend.agent.storage import get_run_owner, list_runs, record_gate_decision, set_run_status
+from backend.api.auth import require_user
 from backend.api.schemas import ApiError, ImproveBody, ResumeBody, RunBody
 from backend.ingestion.parse import slugify
 from backend.settings import settings
@@ -28,8 +29,18 @@ router = APIRouter(prefix="/api/agent")
 WORKFLOWS = ("classroom_quiz", "mcq_practice", "module_quiz", "mock_interview")
 
 
+def _authorize_run(run_id: str, user: dict) -> None:
+    """Per-user ownership: a run may only be accessed by the user who started it — unless the caller
+    is an admin (ADMIN_EMAILS), who sees all. Legacy runs with no recorded owner are admin-only."""
+    if settings.is_admin(user.get("email")):
+        return
+    owner = get_run_owner(run_id)
+    if owner != user.get("email"):
+        raise ApiError("not found", "not_found", 404)   # 404, not 403: don't reveal others' run ids
+
+
 @router.post("/run", status_code=201)
-def run(body: RunBody):
+def run(body: RunBody, user: dict = Depends(require_user)):
     # slugify matches how upload stores course/session ids (parse.slugify) and strips any path-
     # traversal characters before these reach get_source / the export file paths.
     course = slugify((body.course or "").strip())
@@ -55,7 +66,7 @@ def run(body: RunBody):
         if not session:
             raise ApiError("module_name is required for a module quiz", "missing_params", 400)
         run_id = start_run(course, session, workflow, sessions=sessions, module_name=module_name,
-                           target_outcome_count=target_count)
+                           target_outcome_count=target_count, user_email=user["email"])
         return {"run_id": run_id}
     if workflow == "mock_interview":
         sessions = [slugify(s) for s in (body.sessions or []) if isinstance(s, str) and s.strip()]
@@ -65,7 +76,8 @@ def run(body: RunBody):
             raise ApiError("sessions are required for a mock interview", "missing_params", 400)
         if not session:
             raise ApiError("topic_name is required for a mock interview", "missing_params", 400)
-        run_id = start_run(course, session, workflow, sessions=sessions, topic_name=topic_name)
+        run_id = start_run(course, session, workflow, sessions=sessions, topic_name=topic_name,
+                           user_email=user["email"])
         return {"run_id": run_id}
     session = slugify((body.session or "").strip())
     if not session:
@@ -73,26 +85,33 @@ def run(body: RunBody):
     # Optional editable split gate (Feature C) — classroom only; ignored by other workflows.
     custom_split = bool(body.custom_split) and workflow == "classroom_quiz"
     run_id = start_run(course, session, workflow, target_outcome_count=target_count,
-                       custom_split=custom_split)
+                       custom_split=custom_split, user_email=user["email"])
     return {"run_id": run_id}
 
 
 @router.get("/exists")
-def exists(course: str = "", session: str = "", workflow: str = "classroom_quiz"):
-    """Has this (course, session) already been generated? Powers the pre-generate warning (Feature 6)."""
+def exists(course: str = "", session: str = "", workflow: str = "classroom_quiz",
+           user: dict = Depends(require_user)):
+    """Has THIS user already generated this (course, session)? Powers the pre-generate warning
+    (Feature 6). Scoped per-user so one person's run doesn't warn another (admins see any)."""
     course = slugify((course or "").strip())
     session = slugify((session or "").strip())
     workflow = (workflow or "classroom_quiz").strip()
     if not course or not session:
         raise ApiError("course and session are required", "missing_params", 400)
-    sub = workflow if workflow in ("mcq_practice", "module_quiz", "mock_interview") else "classroom_quiz"
-    base = os.path.join(settings.quizzes_dir, course, session, sub)
-    zips = sorted(f for f in os.listdir(base) if f.endswith(".zip")) if os.path.isdir(base) else []
-    rows = list_runs(limit=20, course=course, session=session)
+    owner = None if settings.is_admin(user.get("email")) else user.get("email")
+    rows = list_runs(limit=20, course=course, session=session, user_email=owner)
     done = next((r for r in rows
                  if r.get("status") == "done" and r.get("workflow", "classroom_quiz") == workflow), None)
+    # Only surface downloadable zips when the user actually owns a finished run for this workflow
+    # (the on-disk export dir is shared across users, so don't leak it on its own).
+    zips = []
+    if done is not None:
+        sub = workflow if workflow in ("mcq_practice", "module_quiz", "mock_interview") else "classroom_quiz"
+        base = os.path.join(settings.quizzes_dir, course, session, sub)
+        zips = sorted(f for f in os.listdir(base) if f.endswith(".zip")) if os.path.isdir(base) else []
     return {
-        "exists": bool(zips) or done is not None,
+        "exists": done is not None,
         "zips": zips,
         "run_id": (done or {}).get("run_id"),
         "finished_at": (done or {}).get("finished_at"),
@@ -100,11 +119,12 @@ def exists(course: str = "", session: str = "", workflow: str = "classroom_quiz"
 
 
 @router.get("/stream/{run_id}")
-def stream(run_id: str):
+def stream(run_id: str, user: dict = Depends(require_user)):
     """Server-Sent Events: history-so-far then live events until the run closes.
 
     Delivery is handled by the Coordinator (in-process queues, or Redis pub/sub across workers), so
     the SSE endpoint is transport-agnostic. `KEEPALIVE` ticks become SSE comments."""
+    _authorize_run(run_id, user)   # EventSource sends the session cookie → owner/admin only
     def _gen():
         for item in get_coordinator().stream(run_id):
             if item is KEEPALIVE:
@@ -118,12 +138,14 @@ def stream(run_id: str):
 
 
 @router.post("/resume/{run_id}")
-def resume(run_id: str, body: ResumeBody):
+def resume(run_id: str, body: ResumeBody, user: dict = Depends(require_user)):
+    _authorize_run(run_id, user)
     decisions = body.decisions
     if decisions is None:
         decisions = []
     # dict → outcome-review / custom-split gate (passed straight through); list → question gates.
     if isinstance(decisions, dict):
+        record_gate_decision(run_id, user["email"], decisions)   # audit: who decided at this gate
         resume_run(run_id, decisions)
         return {"run_id": run_id, "resumed": True}
     if not isinstance(decisions, list):
@@ -131,13 +153,15 @@ def resume(run_id: str, body: ResumeBody):
     # Every question gate keys its decisions by `qid`; reject a decision without a non-empty qid.
     if any(not isinstance(d, dict) or not isinstance(d.get("qid"), str) or not d["qid"] for d in decisions):
         raise ApiError("each decision must be an object with a non-empty 'qid'", "bad_decisions", 400)
+    record_gate_decision(run_id, user["email"], decisions)   # audit: who decided at this gate
     resume_run(run_id, decisions)
     return {"run_id": run_id, "resumed": True}
 
 
 @router.post("/improve/{run_id}")
-def improve(run_id: str, body: ImproveBody):
+def improve(run_id: str, body: ImproveBody, user: dict = Depends(require_user)):
     """Preview an LLM rewrite of ONE question from the reviewer's feedback (Feature 6)."""
+    _authorize_run(run_id, user)
     question = body.question
     feedback = (body.feedback or "").strip()
     if not isinstance(question, dict):
@@ -167,8 +191,9 @@ def improve(run_id: str, body: ImproveBody):
 
 
 @router.get("/download/{run_id}")
-def download(run_id: str, set: str = Query("")):
+def download(run_id: str, set: str = Query(""), user: dict = Depends(require_user)):
     """Download a finished run's portal zip for a set (Feature 6)."""
+    _authorize_run(run_id, user)
     set_name = set or ""
     exported = get_result(run_id).get("exported", []) or []
     entry = next((e for e in exported if e.get("set") == set_name), None) or (exported[0] if exported else None)
@@ -179,14 +204,16 @@ def download(run_id: str, set: str = Query("")):
 
 
 @router.post("/recover/{run_id}")
-def recover(run_id: str):
+def recover(run_id: str, user: dict = Depends(require_user)):
     """Re-drive a stalled run from its last LangGraph checkpoint (Feature 4.1)."""
+    _authorize_run(run_id, user)
     return {"run_id": run_id, **recover_run(run_id)}
 
 
 @router.post("/dismiss/{run_id}")
-def dismiss(run_id: str):
+def dismiss(run_id: str, user: dict = Depends(require_user)):
     """Mark a stalled/abandoned run terminal so it leaves the active list (Feature 5.2)."""
+    _authorize_run(run_id, user)
     if is_live(run_id):
         raise ApiError("run is live", "run_live", 409)
     set_run_status(run_id, "dismissed", finished=True)
@@ -194,14 +221,16 @@ def dismiss(run_id: str):
 
 
 @router.post("/pause/{run_id}")
-def pause(run_id: str):
+def pause(run_id: str, user: dict = Depends(require_user)):
     """Signal a live run to stop at the next node boundary → `paused` (Feature 10)."""
+    _authorize_run(run_id, user)
     return {"run_id": run_id, **request_stop(run_id, "pause")}
 
 
 @router.post("/cancel/{run_id}")
-def cancel(run_id: str):
+def cancel(run_id: str, user: dict = Depends(require_user)):
     """Stop + abandon a run → `dismissed` (Feature 10)."""
+    _authorize_run(run_id, user)
     if is_live(run_id):
         return {"run_id": run_id, **request_stop(run_id, "cancel")}
     set_run_status(run_id, "dismissed", finished=True)
@@ -218,19 +247,23 @@ def cost():
 
 
 @router.get("/runs")
-def runs(course: str | None = None, session: str | None = None, limit: int = 50):
+def runs(course: str | None = None, session: str | None = None, limit: int = 50,
+         user: dict = Depends(require_user)):
     try:
         limit = min(int(limit), 200)
     except (TypeError, ValueError):
         limit = 50
-    rows = list_runs(limit=limit, course=course or None, session=session or None)
+    # Non-admins see only their own runs; admins (ADMIN_EMAILS) see everyone's.
+    owner = None if settings.is_admin(user.get("email")) else user.get("email")
+    rows = list_runs(limit=limit, course=course or None, session=session or None, user_email=owner)
     for r in rows:                       # mark which rows have a live driver thread (Feature 5.2)
         r["live"] = is_live(r["run_id"])
     return {"runs": rows}
 
 
 @router.get("/run/{run_id}")
-def result(run_id: str):
+def result(run_id: str, user: dict = Depends(require_user)):
+    _authorize_run(run_id, user)
     data = get_result(run_id)
     gate = get_interrupt_payload(run_id)
     if gate is not None:

@@ -6,6 +6,8 @@ LangGraph's own checkpoint tables are created separately by `PostgresSaver.setup
 """
 from __future__ import annotations
 
+import json
+
 import psycopg
 
 from backend.settings import settings
@@ -22,6 +24,8 @@ CREATE TABLE IF NOT EXISTS agent_runs (
 -- Feature 8: which product workflow produced the run ("classroom_quiz" | "mcq_practice").
 -- ADD COLUMN IF NOT EXISTS so existing DBs backfill old rows to the classroom default.
 ALTER TABLE agent_runs ADD COLUMN IF NOT EXISTS workflow TEXT NOT NULL DEFAULT 'classroom_quiz';
+-- Auth/audit: the signed-in user who started the run (NULL for pre-auth rows).
+ALTER TABLE agent_runs ADD COLUMN IF NOT EXISTS user_email TEXT;
 
 CREATE TABLE IF NOT EXISTS agent_step_events (
     id          BIGSERIAL PRIMARY KEY,
@@ -32,6 +36,30 @@ CREATE TABLE IF NOT EXISTS agent_step_events (
     ts          TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS agent_step_events_run_idx ON agent_step_events(run_id, id);
+
+-- Auth: one row per person who has signed in (SSO). Upserted on every login; `is_admin` is
+-- reserved for future role gating (access is domain-only today). Kept separate from the memory
+-- store so it's queryable as plain operational data.
+CREATE TABLE IF NOT EXISTS users (
+    email      TEXT PRIMARY KEY,
+    name       TEXT NOT NULL DEFAULT '',
+    picture    TEXT,
+    is_admin   BOOLEAN NOT NULL DEFAULT FALSE,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    last_login TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
+-- Audit: who approved/rejected at each human gate. One row per resume (raw decision payload).
+-- Kept OUT of agent_step_events on purpose — that table drives SSE replay and its payloads are
+-- parsed by the frontend, so audit rows would confuse the stream.
+CREATE TABLE IF NOT EXISTS gate_decisions (
+    id         BIGSERIAL PRIMARY KEY,
+    run_id     TEXT NOT NULL,
+    user_email TEXT,
+    decisions  JSONB NOT NULL DEFAULT '{}',
+    decided_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS gate_decisions_run_idx ON gate_decisions(run_id, id);
 """
 
 
@@ -43,35 +71,90 @@ def ensure_schema() -> None:
 
 
 def record_run(run_id: str, course: str, session: str, status: str,
-               workflow: str = "classroom_quiz") -> None:
+               workflow: str = "classroom_quiz", user_email: str | None = None) -> None:
     with psycopg.connect(settings.agent_dsn) as conn:
         with conn.cursor() as cur:
             cur.execute(
-                """INSERT INTO agent_runs (run_id, course, session, status, workflow)
-                   VALUES (%s, %s, %s, %s, %s)
+                """INSERT INTO agent_runs (run_id, course, session, status, workflow, user_email)
+                   VALUES (%s, %s, %s, %s, %s, %s)
                    ON CONFLICT (run_id) DO UPDATE SET status = EXCLUDED.status""",
-                (run_id, course, session, status, workflow),
+                (run_id, course, session, status, workflow, user_email),
             )
         conn.commit()
 
 
-def list_runs(limit: int = 50, course: str | None = None, session: str | None = None) -> list[dict]:
-    """Past runs, newest first (optionally filtered by course/session) — powers the History view."""
+def upsert_user(email: str, name: str = "", picture: str | None = None,
+                is_admin: bool = False) -> bool:
+    """Record a signed-in user on every login; returns their stored `is_admin` flag. Sets
+    `created_at` once, bumps `last_login`, and syncs `is_admin` from config each login (admin status
+    is driven by ADMIN_EMAILS). COALESCE keeps an existing picture if a login omits it."""
+    with psycopg.connect(settings.agent_dsn) as conn:
+        with conn.cursor() as cur:
+            cur.execute(
+                """INSERT INTO users (email, name, picture, is_admin, last_login)
+                   VALUES (%s, %s, %s, %s, now())
+                   ON CONFLICT (email) DO UPDATE
+                     SET name = EXCLUDED.name,
+                         picture = COALESCE(EXCLUDED.picture, users.picture),
+                         is_admin = EXCLUDED.is_admin,
+                         last_login = now()
+                   RETURNING is_admin""",
+                (email, name, picture, is_admin),
+            )
+            stored = bool(cur.fetchone()[0])
+        conn.commit()
+    return stored
+
+
+def get_run_owner(run_id: str) -> str | None:
+    """The email of the user who started a run (None for legacy/pre-auth runs). Used to authorize
+    per-user access to a specific run."""
+    try:
+        with psycopg.connect(settings.agent_dsn) as conn:
+            with conn.cursor() as cur:
+                cur.execute("SELECT user_email FROM agent_runs WHERE run_id = %s", (run_id,))
+                row = cur.fetchone()
+                return row[0] if row else None
+    except Exception:
+        return None
+
+
+def record_gate_decision(run_id: str, user_email: str | None, decisions) -> None:
+    """Audit who approved/rejected at a human gate (one row per resume). Best-effort — an audit
+    write must never block the run, so failures are swallowed."""
+    try:
+        with psycopg.connect(settings.agent_dsn) as conn:
+            with conn.cursor() as cur:
+                cur.execute(
+                    "INSERT INTO gate_decisions (run_id, user_email, decisions) VALUES (%s, %s, %s)",
+                    (run_id, user_email, json.dumps(decisions)),
+                )
+            conn.commit()
+    except Exception:
+        pass
+
+
+def list_runs(limit: int = 50, course: str | None = None, session: str | None = None,
+              user_email: str | None = None) -> list[dict]:
+    """Past runs, newest first (optionally filtered by course/session/owner) — powers the History
+    view. Pass `user_email` to scope to one owner (non-admin users see only their own runs)."""
     where, params = [], []
     if course:
         where.append("course = %s"); params.append(course)
     if session:
         where.append("session = %s"); params.append(session)
+    if user_email:
+        where.append("user_email = %s"); params.append(user_email)
     clause = (" WHERE " + " AND ".join(where)) if where else ""
     params.append(limit)
     with psycopg.connect(settings.agent_dsn) as conn:
         with conn.cursor() as cur:
             cur.execute(
-                "SELECT run_id, course, session, status, started_at, finished_at, workflow "
+                "SELECT run_id, course, session, status, started_at, finished_at, workflow, user_email "
                 f"FROM agent_runs{clause} ORDER BY started_at DESC LIMIT %s",
                 params,
             )
-            cols = ["run_id", "course", "session", "status", "started_at", "finished_at", "workflow"]
+            cols = ["run_id", "course", "session", "status", "started_at", "finished_at", "workflow", "user_email"]
             return [
                 {c: (v.isoformat() if hasattr(v, "isoformat") else v) for c, v in zip(cols, row)}
                 for row in cur.fetchall()

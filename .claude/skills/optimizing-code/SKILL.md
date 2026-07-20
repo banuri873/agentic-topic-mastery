@@ -35,7 +35,7 @@ Prefer real analyzers; fall back to grep-based reference counting if they aren't
   check generated/output folders before suggesting removal.
 
 Verify every automated "unused" hit by hand — dynamic imports, string-based references, framework
-entry points (Flask routes, React route elements, LangGraph node registries) can hide real usage.
+entry points (FastAPI routes, React route elements, LangGraph node registries) can hide real usage.
 
 ### 2. Assess maintainability
 Flag, with `file:line`:

@@ -63,23 +63,58 @@ class Settings(BaseSettings):
     redis_url: str = "redis://localhost:6379/0"          # used only when run_backend == "redis"
     run_job_timeout: int = 3600                          # max seconds a single run-segment RQ job runs
 
+    # Deployment environment. "prod"/"production" hardens the session cookie (https_only) and makes
+    # a weak session secret fatal. Any other value (default) is treated as dev.
+    env: str = "dev"                                     # maps to env var ENV
+
     # ── Auth (SSO via OIDC, e.g. Google Workspace) ──────────────────────────────────
-    # Auth is ENFORCED only when both client id + secret are set (see `auth_active`); blank → the API
-    # is open (dev, CLI, tests — zero config). Defaults target Google; any OIDC provider works by
-    # pointing `oidc_metadata_url` at its discovery document.
+    # Auth is ALWAYS mandatory: every protected request must carry a valid SSO session. The app
+    # fails fast at boot if the client id/secret are missing (see `require_auth_ready`). Defaults
+    # target Google; any OIDC provider works by pointing `oidc_metadata_url` at its discovery doc.
+    # NB (dev): set public_base_url = frontend_origin = http://localhost:5173 so the whole OIDC
+    # round-trip goes through the Vite proxy and the session cookie is same-origin (otherwise the
+    # cookie lands on :5001 and the SPA on :5173 never sends it).
     oidc_client_id: str = ""
     oidc_client_secret: str = ""
     oidc_metadata_url: str = "https://accounts.google.com/.well-known/openid-configuration"
     oidc_allowed_domain: str = ""                        # e.g. "nxtwave.co.in"; blank → any authenticated
+    # Admins see ALL generated quizzes (runs); everyone else sees only their own. Comma-separated
+    # emails, editable anytime in .env. Enforced at request time (not from the session), so a change
+    # takes effect on the next request without needing a re-login.
+    admin_emails: str = "bhanuri.pranathi@nxtwave.co.in"
     session_secret: str = "dev-insecure-change-me"       # MUST be set in prod (signs the session cookie)
-    public_base_url: str = "http://localhost:5001"       # for building the OIDC redirect_uri
+    public_base_url: str = "http://localhost:5173"       # builds the OIDC redirect_uri (via the Vite proxy in dev)
     frontend_origin: str = "http://localhost:5173"       # post-login redirect + CORS-with-credentials origin
     max_upload_mb: int = 20                              # reject uploads larger than this (memory guard)
 
     @property
-    def auth_active(self) -> bool:
-        """SSO is enforced only when client credentials are configured."""
+    def is_prod(self) -> bool:
+        return self.env.strip().lower() in ("prod", "production")
+
+    @property
+    def admin_email_set(self) -> set[str]:
+        """Lower-cased set of admin emails (see all runs)."""
+        return {e.strip().lower() for e in self.admin_emails.split(",") if e.strip()}
+
+    def is_admin(self, email: str | None) -> bool:
+        return bool(email) and email.strip().lower() in self.admin_email_set
+
+    @property
+    def auth_configured(self) -> bool:
+        """True when OIDC client credentials are present. Auth is always enforced; this only tells
+        the app whether it CAN serve login (see `require_auth_ready`)."""
         return bool(self.oidc_client_id.strip() and self.oidc_client_secret.strip())
+
+    def require_auth_ready(self) -> None:
+        """Fail-fast at boot: mandatory auth with no OIDC creds — or a weak secret in prod — is a
+        misconfiguration the app must refuse to start with, not silently run open."""
+        if not self.auth_configured:
+            raise RuntimeError(
+                "OIDC_CLIENT_ID and OIDC_CLIENT_SECRET are required (auth is mandatory). "
+                "Set them in agentic-mcq-generation-workflow/.env — see the SSO setup steps."
+            )
+        if self.is_prod and self.session_secret == "dev-insecure-change-me":
+            raise RuntimeError("SESSION_SECRET must be a strong random value in production.")
 
     # Where accepted classroom quizzes are written in the parent's structured format.
     # Blank → <repo_root>/generated_quizzes.
@@ -115,6 +150,14 @@ class Settings(BaseSettings):
     # scoring batches more questions per call (fewer calls + less redundant input).
     llm_max_concurrency: int = 6
     critic_batch_size: int = 8
+
+    # Quality-optimization loops (rubric + variants). The evaluate ⟲ optimize loop now iterates
+    # until every applicable checkpoint passes, bounded by this hard ceiling and a no-improvement
+    # early stop (a round that fails to reduce the unmet-checkpoint count stops the loop). Was a
+    # fixed 2 rounds (the old state.MAX_RUBRIC_ROUNDS / MAX_VARIANT_ROUNDS); raised to give
+    # convergence room. Anything still failing after the loop flows to the human gate unchanged.
+    rubric_max_rounds: int = 5    # env RUBRIC_MAX_ROUNDS
+    variant_max_rounds: int = 5   # env VARIANT_MAX_ROUNDS
     # Cap the output tokens per LLM call. Without this the client requests the model's full 64k
     # default, which (a) can exceed a low OpenRouter balance → HTTP 402, and (b) is far more than any
     # single generation/critic call needs. 16k is ample for a whole-session question pool + variants.
