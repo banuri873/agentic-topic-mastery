@@ -35,6 +35,7 @@ export function useAgentRun(runId) {
   const [interviewPerSession, setInterviewPerSession] = useState([]);  // [{title, n}] per-session outcome coverage
   const [outcomeData, setOutcomeData] = useState(null);         // outcome-review gate (Feature F.2)
   const [splitData, setSplitData] = useState(null);             // editable split gate (Feature C)
+  const [loopInfo, setLoopInfo] = useState({});                 // {rubric,variants}: {rounds,stop_reason,remaining_unmet,ceiling}
   const [live, setLive] = useState(true);
   const [stopping, setStopping] = useState(false);              // reviewer pause/cancel in flight (Feature 10)
   const esRef = useRef(null);
@@ -98,6 +99,10 @@ export function useAgentRun(runId) {
       } else if (ev.node === "variant_critic") {
         const { qid, band, points, max_points } = ev.payload;
         if (qid) setVariantScores((cur) => ({ ...cur, [qid]: { band, points, max_points } }));
+      } else if (ev.node === "rubric_loop") {
+        setLoopInfo((cur) => ({ ...cur, rubric: ev.payload }));   // {rounds, stop_reason, remaining_unmet, ceiling}
+      } else if (ev.node === "variants_loop") {
+        setLoopInfo((cur) => ({ ...cur, variants: ev.payload }));
       } else if (ev.node === "awaiting_human") {
         const g = ev.payload.gate || "generation";
         setGate(g);
@@ -157,6 +162,7 @@ export function useAgentRun(runId) {
     setResult(null); setAwaitingHuman(false); setStatus("running"); setWorkflow(""); setLive(true);
     setStopping(false); setInterviewMd(""); setInterviewCount(0); setInterviewQueue([]); setInterviewPublished([]);
     setInterviewOutcomes([]); setInterviewPerSession([]); setOutcomeData(null); setSplitData(null);
+    setLoopInfo({});
     recoveredRef.current = false;
 
     // Check the run's server-side state first: a stalled run (running but no live driver) is
@@ -247,7 +253,7 @@ export function useAgentRun(runId) {
     variantCards, variantScores, variantsByBase, perSetVariantScores, variantBases, result,
     awaitingHuman, status, workflow, live, stopping, phase, inRubric, inVariants, now, singleSet, emptySet,
     isPractice, isInterview, variantGate, rubricGate, pool: sets.pool, interviewMd, interviewCount, interviewQueue, interviewPublished,
-    interviewOutcomes, interviewPerSession, outcomeData, splitData,
+    interviewOutcomes, interviewPerSession, outcomeData, splitData, loopInfo,
     resume, recover, pause, cancel,
   };
 }
