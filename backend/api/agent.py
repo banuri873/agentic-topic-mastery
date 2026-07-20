@@ -250,7 +250,7 @@ def cost():
 def runs(course: str | None = None, session: str | None = None, limit: int = 50,
          user: dict = Depends(require_user)):
     try:
-        limit = min(int(limit), 200)
+        limit = min(int(limit), 500)
     except (TypeError, ValueError):
         limit = 50
     # Non-admins see only their own runs; admins (ADMIN_EMAILS) see everyone's.
