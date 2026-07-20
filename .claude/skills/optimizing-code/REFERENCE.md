@@ -46,7 +46,7 @@ rg -n "from .*<modulename>|import .*<modulename>|<componentname>" .
 
 **Needs review (bucket C) — never auto-delete:**
 - Anything referenced dynamically: `getattr`, string keys, registries, decorators.
-- Flask route handlers, LangGraph node functions wired into the graph, React components used as
+- FastAPI route handlers, LangGraph node functions wired into the graph, React components used as
   route `element`s — these are referenced indirectly.
 - Public-looking exports, `__init__.py` re-exports, `__all__` entries.
 - Prompt files (`backend/agent/prompts/*.md`) and content/output dirs (`reading_materials/`,

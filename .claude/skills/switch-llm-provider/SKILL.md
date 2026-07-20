@@ -84,7 +84,7 @@ the proxy, so cost degrades to the token estimate instead of a misleading unchan
   ```
   Both must succeed — the structured call is the make-or-break test that the proxy's `gpt-4o` supports
   OpenAI function-calling / json-schema (the critic depends on it).
-- **Restart the Flask API** (`python -m backend.api.app`) so the new provider loads — `get_llm`/
+- **Restart the API** (`uvicorn backend.api.main:app --port 5001`) so the new provider loads — `get_llm`/
   `get_critic_llm` are `@lru_cache`d and settings load at boot; a running server won't pick it up otherwise.
 
 ## Notes / gotchas

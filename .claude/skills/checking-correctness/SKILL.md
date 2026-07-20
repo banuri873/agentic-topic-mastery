@@ -1,6 +1,6 @@
 ---
 name: checking-correctness
-description: Checks whether this project's code is correct and up to date with the LATEST official documentation of every library it uses (LangGraph, LangChain, Flask, psycopg, pydantic-settings, React, Vite, etc.). Fetches current docs via the Context7 and LangChain documentation MCP tools plus web search, compares actual usage against them, and produces a conformance score out of 10 with a prioritized fix list. Use when the user says "check correctness", "is the code up to date", "verify against latest docs", "check the syntax / API against the latest version", "are we using deprecated APIs", or asks for a version/API conformance check.
+description: Checks whether this project's code is correct and up to date with the LATEST official documentation of every library it uses (LangGraph, LangChain, FastAPI/uvicorn/Starlette, psycopg, pydantic-settings, Authlib, React, Vite, etc.). Fetches current docs via the Context7 and LangChain documentation MCP tools plus web search, compares actual usage against them, and produces a conformance score out of 10 with a prioritized fix list. Use when the user says "check correctness", "is the code up to date", "verify against latest docs", "check the syntax / API against the latest version", "are we using deprecated APIs", or asks for a version/API conformance check.
 ---
 
 # Checking correctness & doc-freshness
@@ -28,21 +28,21 @@ Route each library to the best source (see `REFERENCE.md` for the full routing t
 - **LangChain / LangGraph / langchain-openai / langgraph-checkpoint-postgres** →
   use the LangChain docs MCP first: `mcp__docs-langchain__search_docs_by_lang_chain` then
   `mcp__docs-langchain__query_docs_filesystem_docs_by_lang_chain`.
-- **Everything else** (Flask, psycopg, pydantic-settings, tiktoken, React, Vite, react-router,
-  @xyflow/react, react-markdown) → use Context7:
+- **Everything else** (FastAPI, uvicorn, Starlette, Authlib, psycopg, pydantic-settings, tiktoken,
+  React, Vite, react-router, @xyflow/react, react-markdown) → use Context7:
   `mcp__plugin_context7_context7__resolve-library-id` then `mcp__plugin_context7_context7__query-docs`.
 - **Fallback / "what is the newest version" / release-notes / deprecation timelines** →
   `WebSearch` + `WebFetch` against the official docs site.
 
 Always fetch docs even for libraries you think you know — training data may be stale. Ask the doc
-source targeted questions (e.g. "PostgresStore setup latest API", "Flask 3 app factory", "pydantic-settings v2 BaseSettings import path").
+source targeted questions (e.g. "PostgresStore setup latest API", "FastAPI lifespan + APIRouter", "pydantic-settings v2 BaseSettings import path").
 
 ### 3. Run the conformance check
 For each used subsystem, compare actual code against the latest docs and record concrete findings:
 - **Imports / deprecations** — moved or renamed import paths, deprecated symbols, removed aliases.
 - **API signatures** — changed/renamed/removed function & method parameters, return shapes.
 - **Recommended patterns** — superseded idioms (e.g. LangGraph checkpointer/store construction,
-  `interrupt`/resume, Flask 3 patterns, pydantic-settings v2 config, React 18 hook idioms).
+  `interrupt`/resume, FastAPI/Starlette patterns, pydantic-settings v2 config, React 18 hook idioms).
 - **Version currency** — pinned version vs latest stable; flag majors behind.
 - **Type / contract correctness** — Pydantic model usage, typed state, etc.
 

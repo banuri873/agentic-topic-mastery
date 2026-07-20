@@ -24,7 +24,8 @@ A category cannot go below 0. Overall = sum of category scores.
 |---|---|---|
 | langgraph, langgraph-checkpoint, langgraph-checkpoint-postgres | LangChain docs MCP | `search_docs_by_lang_chain` → `query_docs_filesystem_docs_by_lang_chain` |
 | langchain, langchain-openai | LangChain docs MCP | same as above |
-| flask, flask-cors | Context7 | `resolve-library-id("flask")` → `query-docs` |
+| fastapi, uvicorn, starlette | Context7 | `resolve-library-id("fastapi")` → `query-docs` |
+| authlib | Context7 | `resolve-library-id("authlib")` → `query-docs` (OIDC/OAuth client) |
 | psycopg | Context7 | `resolve-library-id("psycopg")` → `query-docs` |
 | pydantic-settings, pydantic | Context7 | `resolve-library-id("pydantic-settings")` → `query-docs` |
 | tiktoken, openpyxl, python-dotenv | Context7 | `resolve-library-id` → `query-docs` |
@@ -48,7 +49,7 @@ of the official documentation site. Never invent an API from memory — cite a f
 | LLM client | `backend/agent/llm.py` | langchain-openai client init, model kwargs. |
 | Embeddings / ingestion | `backend/ingestion/*`, `backend/agent/*` | OpenAIEmbeddings, tiktoken chunking. |
 | Settings | `backend/settings.py` | pydantic-settings v2 `BaseSettings` import + `SettingsConfigDict`. |
-| API | `backend/api/app.py`, `agent.py`, `content.py`, `rubric.py` | Flask 3 app/blueprint patterns, flask-cors, SSE streaming. |
+| API | `backend/api/main.py`, `agent.py`, `content.py`, `rubric.py`, `auth.py` | FastAPI app + `lifespan`, `APIRouter`, `Depends`, Starlette `SessionMiddleware` + CORS, Authlib OIDC, SSE streaming. |
 | Frontend | `frontend/src/**` | React 18 idioms, react-router v6 APIs, @xyflow/react v12 API, react-markdown v9 props. |
 
 ## Example report skeleton
