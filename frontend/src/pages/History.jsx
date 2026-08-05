@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
-import { api } from "../lib/api.js";
+import { Link, useSearchParams } from "react-router";
+import { api, MAX_RUNS } from "../lib/api.js";
 import { useKeepSearch, withParams } from "../lib/navigation.js";
 import Loading from "../components/Loading.jsx";
 import Empty from "../components/Empty.jsx";
@@ -34,7 +34,7 @@ export default function History() {
   const navigate = useKeepSearch();
   const [searchParams] = useSearchParams();
 
-  const load = () => api.listRuns({ limit: 100 }).then((d) => setRuns(d.runs || [])).catch(setError);
+  const load = () => api.listRuns({ limit: MAX_RUNS }).then((d) => setRuns(d.runs || [])).catch(setError);
   useEffect(() => { load(); }, []);
 
   async function resume(runId) {
@@ -52,8 +52,8 @@ export default function History() {
   return (
     <div className="view">
       <header className="view-head">
-        <h1 className="view-title">History</h1>
-        <p className="view-sub">Past runs — open one to review its pipeline, or resume a paused run. Stalled runs are not executing and cost nothing.</p>
+        <h1 className="view-title">History{runs && runs.length ? ` · ${runs.length} run${runs.length === 1 ? "" : "s"}` : ""}</h1>
+        <p className="view-sub">Past runs — open one to review its pipeline, or resume a paused run. Stalled runs are not executing and cost nothing.{runs && runs.length >= MAX_RUNS ? ` Showing the most recent ${MAX_RUNS}.` : ""}</p>
       </header>
 
       {error && <div className="card"><ErrorState error={error} /></div>}

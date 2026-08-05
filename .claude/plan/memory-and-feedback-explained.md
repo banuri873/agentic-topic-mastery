@@ -50,7 +50,7 @@ prefix.
 | `content.<course>.<session>`                  | reading-material chunks (`{"text": ...}`)       | ✅ yes (`index=["text"]`)         | hundreds    |
 | `source.<course>.<session>`                   | full original markdown of a session             | ❌ no                             | 1/session   |
 | `outcomes.<course>.<session>`                 | learning outcomes for a session                 | ❌ no                             | 1/session   |
-| `rubric_checkpoints`                          | the 30 rubric checkpoints                       | ❌ no                             | 30          |
+| `rubric_checkpoints`                          | the 39 rubric checkpoints                       | ❌ no                             | 39          |
 | `rubric_config`                               | per-category required points (= full count)      | ❌ no                             | a few       |
 | **`feedback`**                                | **the learned authoring rules (THE loop)**      | semantic/hybrid mode only         | grows       |
 | `run_cost.<run_id>`                           | $/₹ cost of one run                             | ❌ no                             | 1/run       |
@@ -238,7 +238,7 @@ You click "Generate"
         │
         ▼
 [RUBRIC CRITIC node]  rubric.py:261-264
-   → load_rubric(): SQL SELECT prefix='rubric_checkpoints' (the 35 checkpoints: 30 base + 5 code-scoped)  ← DB HIT
+   → load_rubric(): SQL SELECT prefix='rubric_checkpoints' (39 checkpoints: 34 per-question — 29 text-only + 5 code-scoped — plus 5 per-set)  ← DB HIT
    → _fb_block(): SQL SELECT prefix='feedback' (rules again)                     ← DB HIT
    → both pasted into the critic prompt; LLM flags failures → Python bands each green/red
         │
@@ -359,7 +359,7 @@ FROM store
 WHERE prefix = 'rubric_checkpoints' AND value->>'met_when' ILIKE '%Also:%';
 ```
 
-### H. See the 30 rubric checkpoints (what the critic grades against)
+### H. See the 39 rubric checkpoints (what the critic grades against)
 ```sql
 SELECT key AS id, value->>'name' AS name, value->>'category' AS category,
        value->>'scope' AS scope, value->>'met_when' AS met_when

@@ -8,8 +8,7 @@ from __future__ import annotations
 
 import json
 
-import psycopg
-
+from backend.db import connect as db_connect
 from backend.settings import settings
 
 _DDL = """
@@ -64,7 +63,7 @@ CREATE INDEX IF NOT EXISTS gate_decisions_run_idx ON gate_decisions(run_id, id);
 
 
 def ensure_schema() -> None:
-    with psycopg.connect(settings.agent_dsn) as conn:
+    with db_connect() as conn:
         with conn.cursor() as cur:
             cur.execute(_DDL)
         conn.commit()
@@ -72,7 +71,7 @@ def ensure_schema() -> None:
 
 def record_run(run_id: str, course: str, session: str, status: str,
                workflow: str = "classroom_quiz", user_email: str | None = None) -> None:
-    with psycopg.connect(settings.agent_dsn) as conn:
+    with db_connect() as conn:
         with conn.cursor() as cur:
             cur.execute(
                 """INSERT INTO agent_runs (run_id, course, session, status, workflow, user_email)
@@ -88,7 +87,7 @@ def upsert_user(email: str, name: str = "", picture: str | None = None,
     """Record a signed-in user on every login; returns their stored `is_admin` flag. Sets
     `created_at` once, bumps `last_login`, and syncs `is_admin` from config each login (admin status
     is driven by ADMIN_EMAILS). COALESCE keeps an existing picture if a login omits it."""
-    with psycopg.connect(settings.agent_dsn) as conn:
+    with db_connect() as conn:
         with conn.cursor() as cur:
             cur.execute(
                 """INSERT INTO users (email, name, picture, is_admin, last_login)
@@ -110,7 +109,7 @@ def get_run_owner(run_id: str) -> str | None:
     """The email of the user who started a run (None for legacy/pre-auth runs). Used to authorize
     per-user access to a specific run."""
     try:
-        with psycopg.connect(settings.agent_dsn) as conn:
+        with db_connect() as conn:
             with conn.cursor() as cur:
                 cur.execute("SELECT user_email FROM agent_runs WHERE run_id = %s", (run_id,))
                 row = cur.fetchone()
@@ -123,7 +122,7 @@ def record_gate_decision(run_id: str, user_email: str | None, decisions) -> None
     """Audit who approved/rejected at a human gate (one row per resume). Best-effort — an audit
     write must never block the run, so failures are swallowed."""
     try:
-        with psycopg.connect(settings.agent_dsn) as conn:
+        with db_connect() as conn:
             with conn.cursor() as cur:
                 cur.execute(
                     "INSERT INTO gate_decisions (run_id, user_email, decisions) VALUES (%s, %s, %s)",
@@ -147,7 +146,7 @@ def list_runs(limit: int = 50, course: str | None = None, session: str | None = 
         where.append("user_email = %s"); params.append(user_email)
     clause = (" WHERE " + " AND ".join(where)) if where else ""
     params.append(limit)
-    with psycopg.connect(settings.agent_dsn) as conn:
+    with db_connect() as conn:
         with conn.cursor() as cur:
             cur.execute(
                 "SELECT run_id, course, session, status, started_at, finished_at, workflow, user_email "
@@ -165,7 +164,7 @@ def get_run_status(run_id: str) -> str | None:
     """The durable status of a run (running | awaiting_human | done | error | paused | dismissed),
     or None if unknown. Used by the redis SSE loop to decide when to close a cross-process stream."""
     try:
-        with psycopg.connect(settings.agent_dsn) as conn:
+        with db_connect() as conn:
             with conn.cursor() as cur:
                 cur.execute("SELECT status FROM agent_runs WHERE run_id = %s", (run_id,))
                 row = cur.fetchone()
@@ -175,7 +174,7 @@ def get_run_status(run_id: str) -> str | None:
 
 
 def set_run_status(run_id: str, status: str, *, finished: bool = False) -> None:
-    with psycopg.connect(settings.agent_dsn) as conn:
+    with db_connect() as conn:
         with conn.cursor() as cur:
             cur.execute(
                 "UPDATE agent_runs SET status = %s, finished_at = "
@@ -195,7 +194,7 @@ def reconcile_stalled() -> int:
     parked at a checkpoint and are left as-is.) Returns the number reconciled.
     """
     try:
-        with psycopg.connect(settings.agent_dsn) as conn:
+        with db_connect() as conn:
             with conn.cursor() as cur:
                 cur.execute("UPDATE agent_runs SET status = 'stalled' WHERE status = 'running'")
                 n = cur.rowcount

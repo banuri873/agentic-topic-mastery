@@ -35,6 +35,19 @@ or "means" beyond the text; never require outside/general knowledge.
 ## LEARNING OUTCOMES (one question each, in order; set `CONCEPT`/`LEARNING_OUTCOME` to the outcome)
 {{learning_outcomes}}
 
+## PREREQUISITE CONTEXT — WHAT STUDENTS ALREADY LEARNED (grounding, NOT a test target)
+Students taking this quiz have already completed the prerequisite sessions summarised below. Treat all
+of it as **already known**, and let it shape the questions:
+- **Assume this knowledge** — build questions that go *beyond* it; never spend a question re-checking a
+  prerequisite concept, and never write a question whose correct answer is merely one of these prior concepts.
+- **For CODE questions especially:** you may freely use this already-learned syntax, APIs, libraries and
+  patterns in the stem, code, and options **without explaining or defining them** — as if the student
+  already knows them. Prefer questions that make the student *apply, trace, debug, or extend* that prior
+  syntax inside THIS session's new material, rather than recall it.
+- If this section says "(none)", treat the session as foundational and generate normally.
+
+{{prerequisite_context}}
+
 ## CONTENT TYPES TO USE (distribute the {{question_count}} questions across these)
 Rotate through these text types so each appears roughly evenly across the quiz:
 {{text_types}}

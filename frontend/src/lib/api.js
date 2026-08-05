@@ -2,6 +2,11 @@
 // supplies a live rate). Single source of truth — don't hardcode this number in components.
 export const FALLBACK_USD_INR = 83.5;
 
+// Max runs the History page fetches and displays. Mirrors the backend cap (MAX_RUNS_LIMIT in
+// backend/api/agent.py, which clamps to this) — the truncation notice is derived from it, so both
+// the fetch and the "showing the most recent N" message stay consistent from this one number.
+export const MAX_RUNS = 500;
+
 // One function per route. Relative /api → Vite proxy → FastAPI :5001.
 async function j(res, { silent = false } = {}) {
   // SSO: an unauthenticated API call routes the browser to the in-app /login screen (which offers

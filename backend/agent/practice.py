@@ -32,8 +32,10 @@ from backend.agent.variants import (
     _detect_suffix, _render_code_variant_types, _render_variant_types, validate_variant_type,
 )
 from backend.agent.export import export_set, write_portal_zip
+from backend.agent.prereq_crag import get_prereq_context
 from backend.domain.models import Question
 from backend.domain.state import MAX_REFINE_ROUNDS, MIN_REFINE_ROUNDS
+from backend.memory import app_store
 
 LABEL = "pool"   # the single grounding label for a practice run (no "set" vocabulary)
 
@@ -159,10 +161,17 @@ def generate_practice_pool(state: Dict[str, Any]) -> Dict[str, Any]:
 
     # 2) GENERATE the typed pool — one question per outcome, spread across all content types.
     code_types_block, code_rules_block = _code_blocks(state)
+    # Corrective-RAG: what students already learned in this session's prerequisites (additive, never fatal).
+    try:
+        _pctx = get_prereq_context(app_store(), state.get("course", ""), state.get("session", ""), outcomes)
+        prerequisite_context = _pctx.block or "(none)"
+    except Exception:
+        prerequisite_context = "(none)"
     gen_prompt = fill(
         load_prompt("17_mcq_practice_generate"),
         reading_material=set_text,
         learning_outcomes="\n".join(f"{i+1}. {o}" for i, o in enumerate(outcomes)),
+        prerequisite_context=prerequisite_context,
         question_count=str(len(outcomes)),
         text_types=_render_variant_types(),
         code_types_block=code_types_block,

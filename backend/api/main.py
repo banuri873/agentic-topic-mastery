@@ -24,6 +24,7 @@ from starlette.middleware.sessions import SessionMiddleware
 
 from backend.api.agent import router as agent_router
 from backend.api.auth import require_user, router as auth_router
+from backend.api.catalog import router as catalog_router
 from backend.api.content import router as content_router
 from backend.api.feedback import router as feedback_router
 from backend.api.rubric import router as rubric_router
@@ -89,6 +90,7 @@ async def _limit_upload_size(request: Request, call_next):
 app.include_router(auth_router)
 _guard = [Depends(require_user)]
 app.include_router(content_router, dependencies=_guard)
+app.include_router(catalog_router, dependencies=_guard)
 app.include_router(rubric_router, dependencies=_guard)
 app.include_router(feedback_router, dependencies=_guard)
 app.include_router(agent_router, dependencies=_guard)

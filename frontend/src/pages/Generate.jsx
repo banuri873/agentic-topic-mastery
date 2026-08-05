@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import { useWorkspace } from "../context/Workspace.jsx";
 import { useKeepSearch } from "../lib/navigation.js";
 import { api, FALLBACK_USD_INR } from "../lib/api.js";
@@ -8,6 +8,7 @@ import { useAgentRun } from "../hooks/useAgentRun.js";
 import ErrorState from "../components/ErrorState.jsx";
 import PipelineStepper from "../components/PipelineStepper.jsx";
 import PipelineGraph from "../components/PipelineGraph.jsx";
+import LoopSummary from "../components/LoopSummary.jsx";
 import SetColumn from "../components/SetColumn.jsx";
 import SetsLayout from "../components/SetsLayout.jsx";
 import RubricCard from "../components/RubricCard.jsx";
@@ -40,7 +41,7 @@ export default function Generate() {
     variantCards, variantScores, variantsByBase, perSetVariantScores, variantBases, result,
     awaitingHuman, status, workflow, live, stopping, inRubric, inVariants, singleSet, emptySet,
     isPractice, isInterview, variantGate, rubricGate, pool, interviewMd, interviewCount, interviewQueue, interviewPublished,
-    interviewOutcomes, interviewPerSession, outcomeData, splitData,
+    interviewOutcomes, interviewPerSession, outcomeData, splitData, loopInfo,
     resume, recover, pause, cancel } = useAgentRun(runId);
   // Review decisions persist to localStorage per run (Feature — never lose reviewing progress): a
   // browser/server reload rehydrates the reviewer's accept/reject/improve choices; a successful submit
@@ -438,6 +439,9 @@ export default function Generate() {
       {runId && (
         <>
           <PipelineStepper events={events} workflow={workflow} />
+
+          {/* Why the auto-refine loops stopped (converged / no-improvement / ceiling). */}
+          <LoopSummary loopInfo={loopInfo} />
 
           {/* Mock Interview transparency (P7): the extracted outcomes, grouped per session. */}
           {interviewRun && interviewOutcomes.length > 0 && (

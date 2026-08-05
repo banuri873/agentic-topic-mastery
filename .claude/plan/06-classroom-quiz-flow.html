@@ -249,6 +249,7 @@
   <div class="brand"><span class="dot">◆</span> Agentic MCQs Auto-Generation Workflow</div>
   <nav class="topnav" id="topnav">
     <a href="#flow">Flow</a>
+    <a href="#prereq">Prereq</a>
     <a href="#gates">Gates</a>
     <a href="#rubric">Rubric</a>
     <a href="#variants">Variants</a>
@@ -256,7 +257,8 @@
     <a href="#module">Module Quiz</a>
     <a href="#memory">Memory</a>
     <a href="#cost">Cost &amp; traces</a>
-    <a href="#prompts">The 20 prompts</a>
+    <a href="#auth">Sign-in</a>
+    <a href="#prompts">The 23 prompts</a>
   </nav>
 </div></div>
 
@@ -281,8 +283,8 @@
       <div class="kpi"><div class="big">~65%</div><div class="lbl">faster wall-time via bounded parallelism</div></div>
       <div class="kpi"><div class="big">3</div><div class="lbl">product workflows <span class="m">(classroom · practice · module)</span></div></div>
       <div class="kpi"><div class="big">3–4</div><div class="lbl">human review gates <span class="m">(per workflow)</span></div></div>
-      <div class="kpi"><div class="big">37</div><div class="lbl">rubric checkpoints <span class="m">(incl. 5 code-scoped)</span></div></div>
-      <div class="kpi"><div class="big">20</div><div class="lbl">focused AI prompts</div></div>
+      <div class="kpi"><div class="big">39</div><div class="lbl">rubric checkpoints <span class="m">(34 per-question + 5 per-set)</span></div></div>
+      <div class="kpi"><div class="big">23</div><div class="lbl">focused AI prompts</div></div>
     </div>
   </div>
 </div></header>
@@ -295,7 +297,9 @@
     <span class="sec-tag"><span class="num">1</span> End-to-end flow</span>
     <h2 class="sec">One continuous run, four pauses for a human</h2>
     <p class="sec-lead">The faithful graph of the LangGraph run, checkpointed to Postgres — so it can pause at a
-      gate for hours and resume exactly where it left off. Dashed amber arrows are <b>self-correction loops</b>
+      gate for hours and resume exactly where it left off. Right after the outcomes are confirmed, a
+      <b>Prerequisite RAG</b> step grounds generation in graded prior-session context (see <a href="#prereq">§1b</a>).
+      Dashed amber arrows are <b>self-correction loops</b>
       (capped at 2); dashed green arrows are the <b>learning loop</b> — every gate <b>reject or improve</b> flows
       into memory, and memory injects learned rules back into <b>every step that reads them</b> — generate,
       refine, critic, optimize, variants &amp; improve (the green dashed fan). <b>Click any blue stage or diamond</b>
@@ -312,6 +316,34 @@
   </div>
 
   <div class="flow" id="flowDiagram"><!-- built by JS --></div>
+</div></section>
+
+<!-- ================= 1b · PREREQUISITE GROUNDING ================= -->
+<section class="block" id="prereq"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-tag"><span class="num">1b</span> Prerequisite grounding</span>
+    <h2 class="sec">Questions build on what students already learned — Corrective RAG</h2>
+    <p class="sec-lead">Before generating, the agent pulls a compact "what students already know" block from
+      each session's <b>prerequisite</b> sessions, so it can go <i>beyond</i> prior concepts instead of
+      re-testing them. It's <b>additive and never fatal</b> — if anything fails or a session has no
+      prerequisites, generation proceeds exactly as before. Applies to all three workflows.</p>
+  </div>
+  <div class="g4">
+    <div class="card"><h4><span class="ic b">1</span> Retrieve</h4>
+      <p>For each verified prerequisite session, vector-search its reading material using the current
+      outcomes as the query <span class="m">(prereq_top_k per session)</span>.</p></div>
+    <div class="card"><h4><span class="ic b">2</span> Correct</h4>
+      <p>A cheap cosine floor drops obvious noise, then <b>one LLM grader</b> keeps only genuinely relevant
+      passages — the self-correcting step. A stalled grader falls back instead of blocking generation.</p></div>
+    <div class="card"><h4><span class="ic b">3</span> Fallback</h4>
+      <p>If a prerequisite has no relevant passage, use its curated <b>Key Takeaways</b> — never the web.
+      The whole block is capped by a token budget.</p></div>
+    <div class="card"><h4><span class="ic b">4</span> Inject</h4>
+      <p>The assembled block is fed into the generation prompts (03 / 17 / 19) as grounding — "assume this
+      known; test application, not recall".</p></div>
+  </div>
+  <div class="callout">🎯 <b>Source of truth:</b> a session's verified prerequisite map (built in Phase 1);
+    retrieval + grading in <code>backend/agent/prereq_crag.py</code>. Master switch <code>PREREQ_ENABLED</code>.</div>
 </div></section>
 
 <!-- ================= 2 · GATES ================= -->
@@ -332,7 +364,7 @@
       <p>The freshly generated questions, each with its concept-coverage check. You <span class="k">accept</span>,
       <span class="k">improve</span>, or <span class="k">delete</span>. Deleting asks <i>why</i> — and that reason feeds learning.</p></div>
     <div class="card"><h4><span class="ic r">3</span> Rubric gate</h4>
-      <p>Each accepted question scored green / red against the 27 per-question checkpoints, with a
+      <p>Each accepted question scored green / red against the 29 text per-question checkpoints (+5 code-scoped), with a
       plain-language "what's wrong + a suggested fix". You <span class="k">approve · improve · reject</span>.</p></div>
     <div class="card"><h4><span class="ic r">4</span> Variants gate</h4>
       <p>Every approved question with its typed variants beneath it, each scored. You
@@ -355,11 +387,12 @@
       <b>scoped</b>: the code-quality checkpoints apply only to code questions, so a text question's bar is
       unchanged.</p>
   </div>
-  <h3 class="subh">27 per-question checkpoints · 4 categories · <span style="color:var(--red)">all required</span></h3>
+  <h3 class="subh">29 text-only per-question checkpoints · 4 categories · <span style="color:var(--red)">all required</span></h3>
   <div class="g4">
-    <div class="catcard"><h4>Question Text <span class="pill red">11/11</span></h4>
+    <div class="catcard"><h4>Question Text <span class="pill red">13/13</span></h4>
       <ul><li><b>Clarity</b> — understandable in one read</li><li>No platform/tool reference unless needed</li>
-      <li>No analogy as the question's basis</li><li>Tests understanding, not syntax recall</li><li>No unknown jargon</li></ul></div>
+      <li>No analogy as the question's basis</li><li>Tests understanding, not syntax recall</li><li>No unknown jargon</li>
+      <li>No meta-references / rote-memorization; concise stem; answerable only from stated content <span class="m">(1.11–1.14)</span></li></ul></div>
     <div class="catcard"><h4>Options <span class="pill red">8/8</span></h4>
       <ul><li><b>Uniform length</b> (~50–70 chars)</li><li>No partial correctness in wrong options</li>
       <li>Distractors meaningfully plausible</li><li>Parallel option format</li><li>No "None"/"All" misuse</li></ul></div>
@@ -381,7 +414,7 @@
       <li><b>FIB: one correct InlineBlank</b> at the tested token</li>
       <li><b>Error/fix tied to the learning outcome</b> — minimal, LO-explainable</li></ul></div>
   </div>
-  <p style="margin:12px 2px 0;font-size:12.5px;color:var(--mut)">Applicability is per question type: a text MCQ stays at <b>27</b> per-question points; a code-analysis MCQ adds 3 (→ 30), a fill-in-the-blank coding question adds 4 (→ 31). New checkpoints ride the same reject→distill→promote loop, so the rubric keeps learning for code too.</p>
+  <p style="margin:12px 2px 0;font-size:12.5px;color:var(--mut)">Applicability is per question type: a text MCQ stays at <b>29</b> per-question points; code questions add their applicable code-quality checkpoints (up to 5 → <b>34</b>). New checkpoints ride the same reject→distill→promote loop, so the rubric keeps learning for code too.</p>
 
   <h3 class="subh">5 per-set checkpoints · the whole set · all required</h3>
   <div class="g2">
@@ -401,6 +434,14 @@
   <div class="callout">Same rubric, two scopes: <code>per_question</code> inside the scoring loop,
     <code>per_set</code> once over the finished variant set before export.</div>
 
+  <div class="callout" style="border-left-color:var(--brand)">🔁 <b>Why the loop stopped is surfaced, not hidden.</b>
+    The rubric (and variants) auto-refine loop reports its exit reason to the run UI —
+    <span class="pill green">converged</span> (every checkpoint passed),
+    <span class="pill loop">no&nbsp;improvement</span> (a round changed nothing → stop early), or
+    <span class="pill loop">ceiling</span> (hit the round cap) — plus how many checkpoints were still unmet and sent to
+    the human gate. So a manager sees not just <i>how many</i> rounds ran but <i>whether every checkpoint actually
+    passed</i>. <span class="m">(<code>backend/agent/rubric.py</code> → the <code>LoopSummary</code> card.)</span></div>
+
   <!-- ===== LIVE WALKTHROUGH: one real question, five cases ===== -->
   <h3 class="subh">One real question, followed through five cases</h3>
   <div class="callout" style="border-left-color:var(--green)">
@@ -410,13 +451,13 @@
     <b style="color:var(--green)">OPTION&nbsp;2 — Rewriting tool schemas for different providers ✓ (keyed correct)</b> &nbsp;·&nbsp;
     OPTION&nbsp;3 — Optimizing network latency &nbsp;·&nbsp; OPTION&nbsp;4 — Encrypting data before sending</span><br>
     <span style="font-size:12.5px;color:var(--mut)">Pass needs <b>every</b> checkpoint met — Question
-    <b>11/11</b> · Options <b>8/8</b> · Answer-Validity <b>3/3</b> · Pedagogy <b>5/5</b>. Any single miss → RED.
+    <b>13/13</b> · Options <b>8/8</b> · Answer-Validity <b>3/3</b> · Pedagogy <b>5/5</b>. Any single miss → RED.
     The critic returns only the <i>failed</i> checkpoints; Python rolls them up.</span>
   </div>
   <div class="g2">
     <div class="card"><h4><span class="pill green">🟢 GREEN</span> Case 1 · clean → approve</h4>
       <p><b>Critic flags:</b> <code>problems: []</code> — nothing wrong.</p>
-      <p><b>Scoring:</b> Question 11/11 · Options 8/8 · Answer-Validity 3/3 · Pedagogy 5/5 — every checkpoint met.</p>
+      <p><b>Scoring:</b> Question 13/13 · Options 8/8 · Answer-Validity 3/3 · Pedagogy 5/5 — every checkpoint met.</p>
       <p><b>Outcome:</b> band <b>GREEN</b>, passes → shown at the rubric gate ready to <span class="k">approve</span>.</p></div>
 
     <div class="card"><h4><span class="pill red">🔴 RED</span> Case 2 · one minor miss → fail</h4>
@@ -547,7 +588,7 @@
       (accept · improve · delete the pool) → <b>rubric</b>
       (approve · improve · reject). The <span class="pill gate">variants gate</span> is skipped entirely.</p></div>
     <div class="card"><h4><span class="ic g">4</span> Same learning</h4>
-      <p>The <b>25-checkpoint rubric</b>, the <span class="pill loop">auto-optimize loop (≤2)</span>, and the
+      <p>The <b>39-checkpoint rubric</b> (34 per-question + 5 per-set), the <span class="pill loop">auto-optimize loop (≤2)</span>, and the
       <span class="pill mem">self-evolving memory</span> all apply — every reject / improve teaches, and
       learned rules are injected back into practice generation.</p></div>
   </div>
@@ -700,11 +741,35 @@ refine · optimize · variant-optimize · improve  <span class="h">→</span> ru
     gate decision, token and rupee — no per-session HTML to dig through.</div>
 </div></section>
 
+<!-- ================= 7b · SIGN-IN & OWNERSHIP ================= -->
+<section class="block" id="auth"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-tag"><span class="num">7b</span> Sign-in &amp; ownership</span>
+    <h2 class="sec">Mandatory Google sign-in, and every run is owned by its creator</h2>
+    <p class="sec-lead">Access is gated by <b>Google SSO (OIDC)</b> — the backend refuses to boot without
+      it, and restricts sign-in to an allowed domain. Every run is tagged with the user who started it, so
+      the workspace is naturally per-user.</p>
+  </div>
+  <div class="g3">
+    <div class="card"><h4><span class="ic b">🔐</span> Google SSO, domain-locked</h4>
+      <p>All routes require a signed-in session; sign-in is limited to <code>OIDC_ALLOWED_DOMAIN</code>
+      (e.g. <code>@nxtwave.co.in</code>). No anonymous access.</p></div>
+    <div class="card"><h4><span class="ic g">👤</span> Per-user runs</h4>
+      <p>Each run records its owner's email. History and results are filtered to the signed-in user, so people
+      only see their own generations.</p></div>
+    <div class="card"><h4><span class="ic p">🛡️</span> Admin oversight</h4>
+      <p>Admins (<code>ADMIN_EMAILS</code>) see everyone's runs and gate decisions — an audit trail of who
+      approved / rejected at each human gate.</p></div>
+  </div>
+  <div class="callout">🔑 Auth in <code>backend/api/auth.py</code>; per-run ownership + gate-decision audit in
+    <code>backend/agent/storage.py</code>.</div>
+</div></section>
+
 <!-- ================= 7 · PROMPTS ================= -->
 <section class="block" id="prompts"><div class="wrap">
   <div class="sec-head">
     <span class="sec-tag"><span class="num">8</span> The interactive blueprint</span>
-    <h2 class="sec">The 20 prompts — click any one to see its inputs &amp; outputs</h2>
+    <h2 class="sec">The 23 prompts — click any one to see its inputs &amp; outputs</h2>
     <p class="sec-lead">Each stage is one focused prompt. <b>Click a card to expand it</b> and see exactly what it
       reads in, what structured shape it returns, the model it runs on, and its intent. Generation/refine prompts
       are fed the learned feedback rules; the critic returns only failed checkpoints; the optimizer re-emits exact
@@ -723,12 +788,14 @@ refine · optimize · variant-optimize · improve  <span class="h">→</span> ru
 
 <script>
 /* ============================================================
-   Single source of truth: the 20 prompts (from backend/agent/prompts/*.md
+   Single source of truth: the 23 prompts (from backend/agent/prompts/*.md
    + nodes.py / rubric.py / variants.py / outcome_review.py). Flow nodes and the §7 grid both
    render + toggle from this. (Prompts 20–22 are mock-interview only — see 12-mock-interview-flow.html.)
    ============================================================ */
-const CRITIC = {model:"Claude Opus 4.5 · via OpenRouter", temp:"critic · temp 0.0"};
-const BASE   = {model:"Claude Sonnet 4.6 · via OpenRouter", temp:"author · temp 0.4"};
+// Models reflect the live deployment: generation on gpt-4o, evaluation on Claude Sonnet 4.6 (both via
+// OpenRouter). A gpt-4o proxy fallback (LLM_PROVIDER=proxy) covers OpenRouter credit outages.
+const CRITIC = {model:"claude-sonnet-4.6 · via OpenRouter", temp:"evaluation · temp 0.0"};
+const BASE   = {model:"gpt-4o · via OpenRouter", temp:"author · temp 0.4"};
 
 const PROMPTS = [
   { id:"p01", num:"01", name:"split_session", phase:"gen", stage:"Split",
@@ -806,7 +873,7 @@ const PROMPTS = [
     intent:"You are a strict MCQ quality critic. Given the source material, the rubric checkpoints, and a batch of questions, return only the checkpoints each question FAILS.",
     inputs:[
       ["set_content","Full reading material (ground truth)."],
-      ["checkpoints","The applicable per-question checkpoints — 27 base (+ the code-scoped 6.x for code questions)."],
+      ["checkpoints","The applicable per-question checkpoints — 29 text base (+ the code-scoped 6.x for code questions)."],
       ["feedback_rules","Top learned authoring rules."],
       ["questions","A batch (≤5) of questions to score."]],
     outputs:[
@@ -974,7 +1041,7 @@ const P = Object.fromEntries(PROMPTS.map(p=>[p.id,p]));
    + bounded re-plan loop before Generate, and the optional custom-split gate), a
    Self-evolving memory node fed by the three feedback gates, and memory → Generate
    ("injects learned rules"). Every blue stage/diamond stays clickable → its blueprint. */
-const VB_W = 1040, VB_H = 2040;
+const VB_W = 1040, VB_H = 2160;
 const N = {
   S:  {cx:430, cy:46,   w:250, h:50,  kind:"start",  icon:"▶",  title:"Start", desc:"course · session"},
   ASM:{cx:430, cy:140,  w:330, h:62,  kind:"mem",    icon:"📥", title:"Assemble", desc:"load Markdown · sections · detect coding + language"},
@@ -983,29 +1050,31 @@ const N = {
   PL: {cx:430, cy:428,  w:330, h:62,  kind:"ai", pid:"p02", icon:"🗂️", title:"Plan", desc:"key learning outcomes per set"},
   OG: {cx:430, cy:548,  w:350, h:66,  kind:"gate", icon:"👤", title:"Gate · Outcome review", desc:"edit / add / remove outcomes · confirm"},
   RP: {cx:150, cy:486,  w:210, h:60,  kind:"loop", pid:"p20", icon:"↻", title:"Re-plan", desc:"reviewer note / add N · uses prompt 23"},
-  GEN:{cx:430, cy:668,  w:330, h:62,  kind:"ai", pid:"p03", icon:"✍️", title:"Generate", desc:"one MCQ per outcome · uses learned rules"},
-  CC: {cx:430, cy:800,  w:184, h:108, kind:"dec", pid:"p04", title:"Covers its outcome?", hint:"04"},
-  RF: {cx:150, cy:800,  w:210, h:60,  kind:"loop", pid:"p05", icon:"↻", title:"Refine", desc:"rewrite the misses · uses learned rules"},
-  G1: {cx:430, cy:932,  w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 1 · Generation", desc:"accept · improve · delete"},
-  EV: {cx:430, cy:1052, w:330, h:62,  kind:"ai", pid:"p07", icon:"📊", title:"Rubric score", desc:"27 checkpoints · failures only"},
-  R1: {cx:430, cy:1176, w:150, h:98,  kind:"dec", title:"Pass?"},
-  OPT:{cx:150, cy:1114, w:210, h:60,  kind:"loop", pid:"p08", icon:"↻", title:"Optimize", desc:"fix the failures · uses learned rules"},
-  G2: {cx:430, cy:1304, w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 2 · Rubric", desc:"approve · improve · reject"},
-  VG: {cx:430, cy:1424, w:330, h:62,  kind:"ai", pid:"p11", icon:"🧬", title:"Variants generate", desc:"typed variants / question (text or code)"},
-  VS: {cx:430, cy:1520, w:330, h:62,  kind:"stage", icon:"🧪", title:"Score variants", desc:"per-question + per-set + type validator"},
-  R2: {cx:430, cy:1644, w:196, h:98,  kind:"dec", title:"Pass?"},
-  VO: {cx:150, cy:1582, w:210, h:60,  kind:"loop", pid:"p12", icon:"↻", title:"Optimize", desc:"fix variants · uses learned rules"},
-  G3: {cx:430, cy:1772, w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 3 · Variants", desc:"approve · improve · reject"},
-  EX: {cx:430, cy:1888, w:350, h:66,  kind:"export", icon:"📦", title:"Export", desc:"set_01/ + set_02/ · md · json · portal zip"},
-  D:  {cx:430, cy:1978, w:300, h:50,  kind:"start", icon:"✅", title:"Quiz ready for the portal"},
-  MEM:{cx:880, cy:1200, w:184, h:128, kind:"memcyl", icon:"🧠", title:"Self-evolving memory", desc:"rubric · learned rules"},
+  PRQ:{cx:430, cy:668,  w:350, h:66,  kind:"mem", icon:"📚", title:"Prerequisite RAG", desc:"prior-session context · cosine floor + LLM grader · fallback to takeaways"},
+  GEN:{cx:430, cy:788,  w:330, h:62,  kind:"ai", pid:"p03", icon:"✍️", title:"Generate", desc:"one MCQ per outcome · uses prereq context + learned rules"},
+  CC: {cx:430, cy:920,  w:184, h:108, kind:"dec", pid:"p04", title:"Covers its outcome?", hint:"04"},
+  RF: {cx:150, cy:920,  w:210, h:60,  kind:"loop", pid:"p05", icon:"↻", title:"Refine", desc:"rewrite the misses · uses learned rules"},
+  G1: {cx:430, cy:1052, w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 1 · Generation", desc:"accept · improve · delete"},
+  EV: {cx:430, cy:1172, w:330, h:62,  kind:"ai", pid:"p07", icon:"📊", title:"Rubric score", desc:"29 text checkpoints · failures only"},
+  R1: {cx:430, cy:1296, w:150, h:98,  kind:"dec", title:"Pass?"},
+  OPT:{cx:150, cy:1234, w:210, h:60,  kind:"loop", pid:"p08", icon:"↻", title:"Optimize", desc:"fix the failures · uses learned rules"},
+  G2: {cx:430, cy:1424, w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 2 · Rubric", desc:"approve · improve · reject"},
+  VG: {cx:430, cy:1544, w:330, h:62,  kind:"ai", pid:"p11", icon:"🧬", title:"Variants generate", desc:"typed variants / question (text or code)"},
+  VS: {cx:430, cy:1640, w:330, h:62,  kind:"stage", icon:"🧪", title:"Score variants", desc:"per-question + per-set + type validator"},
+  R2: {cx:430, cy:1764, w:196, h:98,  kind:"dec", title:"Pass?"},
+  VO: {cx:150, cy:1702, w:210, h:60,  kind:"loop", pid:"p12", icon:"↻", title:"Optimize", desc:"fix variants · uses learned rules"},
+  G3: {cx:430, cy:1892, w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 3 · Variants", desc:"approve · improve · reject"},
+  EX: {cx:430, cy:2008, w:350, h:66,  kind:"export", icon:"📦", title:"Export", desc:"set_01/ + set_02/ · md · json · portal zip"},
+  D:  {cx:430, cy:2098, w:300, h:50,  kind:"start", icon:"✅", title:"Quiz ready for the portal"},
+  MEM:{cx:880, cy:1320, w:184, h:128, kind:"memcyl", icon:"🧠", title:"Self-evolving memory", desc:"rubric · learned rules"},
 };
 /* [from, to, type, label]  type: flow | yes | branch | loop | mem | inject */
 const EDGES = [
   ["S","ASM","flow"], ["ASM","SPL","flow"],
   ["SPL","SG","flow","custom_split?"], ["SG","PL","flow"],
   ["PL","OG","flow"],
-  ["OG","GEN","yes","confirm → apply"], ["OG","RP","branch","re-plan"], ["RP","OG","loop","loop ≤3"],
+  ["OG","PRQ","yes","confirm → apply"], ["OG","RP","branch","re-plan"], ["RP","OG","loop","loop ≤3"],
+  ["PRQ","GEN","flow"],
   ["GEN","CC","flow"],
   ["CC","G1","yes","yes"], ["CC","RF","branch","no"], ["RF","CC","loop","loop ≤3"],
   ["G1","EV","flow"], ["EV","R1","flow"],
@@ -1140,22 +1209,24 @@ const PN = {
   PL: {cx:430, cy:236,  w:340, h:62,  kind:"ai", pid:"p16", icon:"🗂️", title:"Plan · whole session", desc:"outcomes · count = a multiple of 5"},
   OG: {cx:430, cy:356,  w:350, h:66,  kind:"gate", icon:"👤", title:"Gate · Outcome review", desc:"edit / add / remove outcomes · confirm"},
   RP: {cx:150, cy:294,  w:210, h:60,  kind:"loop", pid:"p20", icon:"↻", title:"Re-plan", desc:"reviewer note / add N · uses prompt 23"},
-  GEN:{cx:430, cy:476,  w:340, h:62,  kind:"ai", pid:"p17", icon:"✍️", title:"Generate the pool", desc:"all content types · one per outcome"},
-  CC: {cx:430, cy:610,  w:184, h:108, kind:"dec", pid:"p04", title:"Covers its outcome?"},
-  RF: {cx:150, cy:610,  w:210, h:60,  kind:"loop", pid:"p05", icon:"↻", title:"Refine", desc:"rewrite the misses · uses learned rules"},
-  G1: {cx:430, cy:742,  w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 1 · Generation", desc:"accept · improve · delete"},
-  EV: {cx:430, cy:862,  w:340, h:62,  kind:"ai", pid:"p07", icon:"📊", title:"Rubric score", desc:"27 checkpoints · failures only"},
-  R1: {cx:430, cy:986,  w:150, h:98,  kind:"dec", title:"Pass?"},
-  OPT:{cx:150, cy:924,  w:210, h:60,  kind:"loop", pid:"p08", icon:"↻", title:"Optimize", desc:"fix the failures · uses learned rules"},
-  G2: {cx:430, cy:1114, w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 2 · Rubric", desc:"approve · improve · reject"},
-  EX: {cx:430, cy:1230, w:360, h:66,  kind:"export", icon:"📦", title:"Export", desc:"mcq_practice/ · md · json · single portal zip"},
-  D:  {cx:430, cy:1320, w:340, h:50,  kind:"start", icon:"✅", title:"Practice quiz ready for the portal"},
-  MEM:{cx:880, cy:950,  w:184, h:128, kind:"memcyl", icon:"🧠", title:"Self-evolving memory", desc:"rubric · learned rules"},
+  PRQ:{cx:430, cy:476,  w:350, h:66,  kind:"mem", icon:"📚", title:"Prerequisite RAG", desc:"prior-session context · cosine floor + LLM grader · fallback to takeaways"},
+  GEN:{cx:430, cy:596,  w:340, h:62,  kind:"ai", pid:"p17", icon:"✍️", title:"Generate the pool", desc:"all content types · one per outcome · uses prereq context"},
+  CC: {cx:430, cy:730,  w:184, h:108, kind:"dec", pid:"p04", title:"Covers its outcome?"},
+  RF: {cx:150, cy:730,  w:210, h:60,  kind:"loop", pid:"p05", icon:"↻", title:"Refine", desc:"rewrite the misses · uses learned rules"},
+  G1: {cx:430, cy:862,  w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 1 · Generation", desc:"accept · improve · delete"},
+  EV: {cx:430, cy:982,  w:340, h:62,  kind:"ai", pid:"p07", icon:"📊", title:"Rubric score", desc:"29 text checkpoints · failures only"},
+  R1: {cx:430, cy:1106, w:150, h:98,  kind:"dec", title:"Pass?"},
+  OPT:{cx:150, cy:1044, w:210, h:60,  kind:"loop", pid:"p08", icon:"↻", title:"Optimize", desc:"fix the failures · uses learned rules"},
+  G2: {cx:430, cy:1234, w:350, h:66,  kind:"gate", icon:"👤", title:"Gate 2 · Rubric", desc:"approve · improve · reject"},
+  EX: {cx:430, cy:1350, w:360, h:66,  kind:"export", icon:"📦", title:"Export", desc:"mcq_practice/ · md · json · single portal zip"},
+  D:  {cx:430, cy:1440, w:340, h:50,  kind:"start", icon:"✅", title:"Practice quiz ready for the portal"},
+  MEM:{cx:880, cy:1070, w:184, h:128, kind:"memcyl", icon:"🧠", title:"Self-evolving memory", desc:"rubric · learned rules"},
 };
 const PEDGES = [
   ["S","ASM","flow"], ["ASM","PL","flow"],
   ["PL","OG","flow"],
-  ["OG","GEN","yes","confirm → apply"], ["OG","RP","branch","re-plan"], ["RP","OG","loop","loop ≤3"],
+  ["OG","PRQ","yes","confirm → apply"], ["OG","RP","branch","re-plan"], ["RP","OG","loop","loop ≤3"],
+  ["PRQ","GEN","flow"],
   ["GEN","CC","flow"],
   ["CC","G1","yes","yes"], ["CC","RF","branch","no"], ["RF","CC","loop","loop ≤3"],
   ["G1","EV","flow"], ["EV","R1","flow"],
@@ -1171,7 +1242,7 @@ function buildPracticeFlow(){
   const baseEdges = PEDGES.filter(e=>e[2]!=="inject").map(e=>edgeSVG(e, PN)).join("");
   const injectEdges = PEDGES.filter(e=>e[2]==="inject").map(e=>edgeSVG(e, PN)).join("");
   const nodes = Object.keys(PN).map(k=>boxSVG(PN[k])).join("");
-  host.innerHTML = `<div class="flowwrap"><svg class="flowsvg" viewBox="0 0 1040 1400" role="img" aria-label="MCQ Practice end-to-end agent flow">`+
+  host.innerHTML = `<div class="flowwrap"><svg class="flowsvg" viewBox="0 0 1040 1520" role="img" aria-label="MCQ Practice end-to-end agent flow">`+
     `<style>
       .e-flow{fill:none;stroke:var(--brand);stroke-width:2.2}
       .e-loop{fill:none;stroke:var(--amber);stroke-width:2;stroke-dasharray:6 5}

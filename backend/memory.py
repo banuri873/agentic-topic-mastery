@@ -25,6 +25,7 @@ from langgraph.store.postgres import PostgresStore
 from psycopg.rows import dict_row
 from psycopg_pool import ConnectionPool
 
+from backend.db import configure_connection, connect as _db_connect
 from backend.domain.rubric_seed import CATEGORY_MIN, CHECKPOINTS
 from backend.settings import settings
 
@@ -76,21 +77,35 @@ _POOL_KWARGS = {"autocommit": True, "prepare_threshold": 0, "row_factory": dict_
 def make_neon_pool(
     dsn: str, *, min_size: int = 1, max_size: int = 4, kwargs: dict[str, Any] | None = None
 ) -> ConnectionPool:
-    """A Neon-resilient ConnectionPool with the shared health-check + eager-open settings (Feature 5.3)."""
+    """A Neon-resilient ConnectionPool with the shared health-check + eager-open settings (Feature 5.3).
+
+    `configure` pins `search_path` on every connection: Neon's pooled endpoint hands out sessions with
+    an empty search_path, which makes every unqualified table name fail. See `backend/db.py`.
+    """
     return ConnectionPool(
         dsn, min_size=min_size, max_size=max_size,
         kwargs=dict(_POOL_KWARGS) if kwargs is None else kwargs,
+        configure=configure_connection,
         check=ConnectionPool.check_connection, max_idle=120, reconnect_timeout=10, open=True,
     )
 
 
 @contextmanager
 def open_store() -> Iterator[PostgresStore]:
-    """Open the PostgresStore with semantic indexing enabled and ensure its schema."""
+    """Open the PostgresStore with semantic indexing enabled and ensure its schema.
+
+    Backed by `make_neon_pool` rather than `from_conn_string` so the `search_path` pin applies — a raw
+    connection to Neon's pooled endpoint has an empty search_path and every bare table name fails
+    (see `backend/db.py`). Same construction as `app_store()`, just scoped to the `with` block.
+    """
     index = {"embed": _build_embeddings(), "dims": settings.embedding_dims}
-    with PostgresStore.from_conn_string(settings.postgres_store_dsn, index=index) as store:
+    pool = make_neon_pool(settings.postgres_store_dsn)
+    try:
+        store = PostgresStore(pool, index=index)
         store.setup()  # idempotent: creates store tables + pgvector extension
         yield store
+    finally:
+        pool.close()
 
 
 _APP_STORE_CM = None  # kept alive so the underlying pool isn't garbage-collected/closed
@@ -182,6 +197,31 @@ def clear_session_content(store: PostgresStore, course: str, session: str) -> in
     return len(keys)
 
 
+def clear_course(store: PostgresStore, course: str) -> dict[str, int]:
+    """Delete every `content`/`outcomes`/`source` item for a whole course; returns per-namespace counts.
+
+    Needed by the catalog importer's full-replace: `clear_session_content` handles one session's chunks,
+    but retiring a renamed course slug (`introduction_to_generative_ai` → `intro_to_generative_ai`) has
+    to remove its outcomes and source items too, or the old slug keeps appearing in the UI course list
+    with content nothing can reach.
+
+    Deletes through `store.delete` rather than SQL against `store`/`store_vectors`, so the matching
+    vector rows are removed by the store itself.
+    """
+    removed: dict[str, int] = {}
+    for namespace in ("content", "outcomes", "source"):
+        count = 0
+        for session_ns in store.list_namespaces(prefix=(namespace, course), max_depth=3):
+            session_ns = tuple(session_ns)
+            if len(session_ns) < 3 or session_ns[1] != course:
+                continue
+            for item in _only(store.search(session_ns, limit=_LIST_LIMIT), session_ns):
+                store.delete(session_ns, item.key)
+                count += 1
+        removed[namespace] = count
+    return removed
+
+
 def _retry_once(fn):
     """Run `fn`; on a connection-level error retry exactly once. The pool's `check_connection` has
     by then replaced the dead Neon connection, so the second attempt succeeds. (Feature 5.3)"""
@@ -199,6 +239,30 @@ def list_courses(store: PostgresStore) -> list[str]:
     return _retry_once(_q)
 
 
+def _catalog_session_order(course: str) -> dict[str, tuple[int, int]]:
+    """Map each session slug → its production sequence key `(topic_order, seq_order)`.
+
+    The ordering authority is the relational catalog (`catalog_topics.topic_order` +
+    `catalog_sessions.seq_order`), imported from the course export. The KV store the dropdown
+    reads carries no order, so we join by slug (a verified 1:1 match with `session_slug`).
+    Returns `{}` if the catalog is absent (fresh DB / legacy course) so callers fall back to
+    alphabetical order without error.
+    """
+    sql = """
+        SELECT s.session_slug, t.topic_order, s.seq_order
+        FROM catalog_sessions s
+        JOIN catalog_topics t ON s.topic_id = t.topic_id
+        JOIN catalog_courses co ON t.course_id = co.course_id
+        WHERE co.course_slug = %s
+    """
+    try:
+        with _db_connect() as conn:
+            rows = conn.execute(sql, (course,)).fetchall()
+    except Exception:
+        return {}
+    return {slug: (topic_order, seq_order) for slug, topic_order, seq_order in rows}
+
+
 def list_sessions(store: PostgresStore, course: str) -> list[dict[str, Any]]:
     """Sessions for a course → powers the course→session dropdown.
 
@@ -206,6 +270,9 @@ def list_sessions(store: PostgresStore, course: str) -> list[dict[str, Any]]:
     session: title + module), instead of scanning every chunk's full text. The original
     per-session loop did ~2N remote round-trips (~45s); a content scan pulled ~180 full-text
     chunks (~3s); this reads ~N small rows (sub-second).
+
+    Ordered by production sequence (topic order, then session order) from the relational
+    catalog. Sessions with no catalog row (legacy courses) sort last, alphabetically.
     """
     def _q():
         prefix = ("outcomes", course)
@@ -220,7 +287,11 @@ def list_sessions(store: PostgresStore, course: str) -> list[dict[str, Any]]:
                 "session_title": value.get("session_title") or ns[2],
                 "module": value.get("module", ""),
             })
-        return sorted(rows, key=lambda r: r["session"])
+        order = _catalog_session_order(course)
+        # (0, topic, seq) for catalogued sessions keeps them ahead of (1, 0, slug) fallbacks.
+        rows.sort(key=lambda r: (0, *order[r["session"]]) if r["session"] in order
+                  else (1, 0, r["session"]))
+        return rows
     return _retry_once(_q)
 
 
@@ -285,6 +356,36 @@ def put_outcomes(
         },
         index=False,  # outcomes are not semantically searched
     )
+
+
+# ── Prerequisites (Phase 2 — verified prerequisite map, fetched by identifier) ───
+
+def put_prerequisites(
+    store: PostgresStore,
+    course: str,
+    session: str,
+    *,
+    prerequisites: list[dict[str, Any]],
+) -> None:
+    """Store a session's human-verified prerequisite map.
+
+    One item per session, keyed `"_"`. Not embedded (`index=False`) — it's fetched by identifier
+    like `outcomes`/`source`, never semantically searched. Each prerequisite carries enough to build
+    the generation context without a second lookup: `course_slug`, `session_slug`, `title`, the
+    prerequisite's curated `takeaways`, and the `why`.
+    """
+    store.put(
+        ("prerequisites", course, session),
+        "_",
+        {"prerequisites": list(prerequisites), "updated_at": datetime.now(timezone.utc).isoformat()},
+        index=False,
+    )
+
+
+def get_prerequisites(store: PostgresStore, course: str, session: str) -> list[dict[str, Any]]:
+    """The session's verified prerequisites (empty list for a course entry point or unknown session)."""
+    item = store.get(("prerequisites", course, session), "_")
+    return list((item.value.get("prerequisites") or [])) if item else []
 
 
 # ── Rubric ─────────────────────────────────────────────────────────────────────

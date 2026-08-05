@@ -10,14 +10,14 @@
 | `AGENT_STORE_DSN` | ⬜ | operational tables (`agent_runs`, `agent_step_events`) | falls back to `POSTGRES_STORE_DSN` |
 | `LANGGRAPH_CHECKPOINT_DSN` | ⬜ | graph checkpoints (`PostgresSaver`) | falls back to `POSTGRES_STORE_DSN` |
 | `OPENROUTER_API_KEY` | ✅ | LLM (generation/critic) | — |
-| `OPENROUTER_MODEL` | ⬜ | the model | `anthropic/claude-haiku-4-5` |
+| `OPENROUTER_MODEL` | ⬜ | the generation model (critic uses `CRITIC_MODEL`, default `anthropic/claude-opus-4.5`) | `anthropic/claude-sonnet-4.6` |
 | `OPENROUTER_BASE_URL` | ⬜ | OpenRouter endpoint | `https://openrouter.ai/api/v1` |
 | `EMBEDDING_API_KEY` / `EMBEDDING_BASE_URL` / `EMBEDDING_MODEL` / `EMBEDDING_DIMS` | ⬜ | embeddings (optional; chunks stored without vectors by default) | `…/v1` · `openai/text-embedding-3-small` · `1536` |
 | `CHUNK_TARGET` / `CHUNK_MAX` / `CHUNK_OVERLAP` | ⬜ | chunking | `400` / `550` / `60` |
 | `GENERATED_QUIZZES_DIR` | ⬜ | export root | `./generated_quizzes` (rel. to `.env`) |
 | `LLM_MAX_CONCURRENCY` | ⬜ | `pmap` thread-pool size | `6` |
 | `CRITIC_BATCH_SIZE` | ⬜ | questions per rubric/variant critic call | `8` |
-| `PRICE_INPUT_PER_M` / `PRICE_OUTPUT_PER_M` | ⬜ | Haiku list price (the $ token estimate) | `1.0` / `5.0` |
+| `PRICE_INPUT_PER_M` / `PRICE_OUTPUT_PER_M` | ⬜ | list price for the $ token estimate (defaults are Haiku list price; the actual default models are Sonnet 4.6 / Opus 4.5, so these estimates may under-state real cost — set to the deployed models' prices for accuracy) | `1.0` / `5.0` |
 | `USD_TO_INR` | ⬜ | ₹ display rate | `83.5` |
 | `RUBRIC_PROMOTE_THRESHOLD` | ⬜ | rule hit_count before a checkpoint is promoted | `3` |
 | `LANGSMITH_TRACING` / `LANGSMITH_API_KEY` / `LANGSMITH_PROJECT` | ⬜ | optional tracing | `false` / — / `agentic-mcq-workflow` |
@@ -41,7 +41,7 @@ CREATE EXTENSION IF NOT EXISTS vector;   -- only if EMBEDDING_* is configured
 ```
 
 ## 3. Dependencies
-Backend: `langgraph`, `langchain-openai`, `langgraph-checkpoint-postgres`, `langgraph` store (`PostgresStore`), `psycopg[binary]`, `psycopg_pool`, `pydantic>=2`, `pydantic-settings`, `flask`, `flask-cors`, `openpyxl` (curriculum xlsx only), `langsmith` (optional tracing), `httpx`. Frontend: `react`, `react-router-dom`, `vite`.
+Backend: `langgraph`, `langchain-openai`, `langgraph-checkpoint-postgres`, `langgraph` store (`PostgresStore`), `psycopg[binary]`, `psycopg_pool`, `pydantic>=2`, `pydantic-settings`, `fastapi`, `uvicorn`, `authlib` (Google SSO/OIDC), `openpyxl` (curriculum xlsx only), `langsmith` (optional tracing), `httpx`. Frontend: `react`, `react-router-dom`, `vite`.
 
 ## 4. Local development
 ```bash
@@ -53,19 +53,20 @@ python -m backend.ingestion.cli --tree reading_materials/ \
        [--curriculum Gen-AI-Course-Curriculum.xlsx] [--dry-run]
 
 # 2. servers
-python -m backend.api.app                                 # API on :5001 (no auto-reload)
-# FLASK_RELOAD=true python -m backend.api.app             # dev: auto-reload on code change (kills any
+uvicorn backend.api.main:app --port 5001                  # API on :5001 (no auto-reload)
+# FASTAPI_RELOAD=true uvicorn backend.api.main:app --port 5001 --reload
+#                                                         # dev: auto-reload on code change (kills any
 #                                                           in-flight run on save; warms once). Opt-in.
 cd frontend && npm install && npm run dev                 # Vite :5173 (proxies /api → :5001)
 ```
-> The API entrypoint is `backend/api/app.py`'s `__main__` (`app.run(..., use_reloader=$FLASK_RELOAD)`).
+> The API entrypoint is `backend/api/main.py`'s `app` (an ASGI FastAPI app served by uvicorn; reload gated on `$FASTAPI_RELOAD`).
 > Auto-reload is **off by default** on purpose: the process holds long-lived Neon pools + drives runs
 > on in-process daemon threads, so a reload would re-open pools and kill active runs. Turn it on only
 > while iterating on backend code.
 Open `http://localhost:5173`, pick a course + session, click Generate.
 
 ## 5. Production
-- **Gunicorn** (threaded for SSE + the per-run driver threads): `gunicorn -w 1 --threads 32 --worker-class gthread --timeout 0 backend.api.app:app --bind 0.0.0.0:5001`. A single worker keeps the in-process `RunBus` + run-driver threads coherent (multi-worker would need a shared pub/sub — out of scope).
+- **Gunicorn + uvicorn worker** (for SSE + the per-run driver threads): `gunicorn -k uvicorn.workers.UvicornWorker -w 1 --timeout 0 backend.api.main:app --bind 0.0.0.0:5001`. A single worker keeps the in-process `RunBus` + run-driver threads coherent (multi-worker would need a shared pub/sub — out of scope).
 - **Nginx for SSE:** `location /api/agent/stream/ { proxy_pass http://localhost:5001; proxy_buffering off; proxy_read_timeout 1h; }`.
 - **Frontend:** `npm run build`; serve the static bundle; point it at the API base.
 - **Resilience:** on restart, `warm_agent()` runs `init_tracing()` + `reconcile_stalled()` (orphaned `running` → `stalled`) so the UI never shows a phantom live run.

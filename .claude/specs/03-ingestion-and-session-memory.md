@@ -10,7 +10,7 @@ Memory (LangGraph `PostgresStore`, `02 §4`) holds:
 |---|---|---|---|---|---|
 | 1 | **Session content** | `("content", course, session)` | the ingested reading material, chunked (embedding optional) | (search/QA) | ingestion |
 | 2 | **Session source + outcomes** | `("source", …)`, `("outcomes", …)` | the **exact full Markdown** + derived learning outcomes | `assemble` (loads full source — never sampled) | ingestion |
-| 3 | **Rubric** (one global) | `("rubric_checkpoints",)`, `("rubric_config",)` | the 37 checkpoints (32 base + 5 code-scoped) + per-category min points, seeded from `backend/domain/rubric_seed.py` | `rubric_score`/`variants_score` (`load_rubric`) | seed on boot · feedback promotion |
+| 3 | **Rubric** (one global) | `("rubric_checkpoints",)`, `("rubric_config",)` | the 39 checkpoints (34 per-question: 29 text-only + 5 code-scoped; plus 5 per-set) + per-category min points, seeded from `backend/domain/rubric_seed.py` | `rubric_score`/`variants_score` (`load_rubric`) | seed on boot · feedback promotion |
 | 4 | **Feedback** | `("feedback",)` | short authoring rules distilled from human rejections (category-tagged; embedded; `hit_count`+`aliases`, never deleted) | generation/optimization prompts (top-k or semantically relevant per `feedback_retrieval_mode`) | the gates (`05`) |
 
 Plus per-run telemetry: `("provenance", run_id)` (every LLM call) and `("run_cost", run_id)` (exact spend). Generated questions are **exported, never stored in memory**. A concrete reject → rule → checkpoint-promotion demo is in `06 §7`.

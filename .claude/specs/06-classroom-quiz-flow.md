@@ -25,7 +25,7 @@ does the work, pausing three times for a person to make the calls:
    each one actually cover the goal it was written for? Anything weak is rewritten and re-checked.
 3. **Checkpoint 1 — a human reviews the questions** and can accept, improve, or delete each one.
    Deleting asks *why*, and that reason teaches the system.
-4. The accepted questions are **graded against a 30-point quality checklist** (the rubric). Anything
+4. The accepted questions are **graded against the per-question quality rubric** (29 checkpoints for a text question; more for code). Anything
    that falls short is automatically rewritten and re-graded.
 5. **Checkpoint 2 — a human reviews the graded questions** and approves, improves, or rejects each.
    A rejection requires a reason, which again teaches the system.
@@ -76,7 +76,7 @@ only standard it grades against is the rubric.
         (downloadable from the done screen — Feature 6)
 ```
 
-**Loops:** outcome-gate re-plan ≤3 (Feature F.2); concept-check⟲refine ≤3 (per set); rubric evaluate⟲optimize ≤2; variant evaluate⟲optimize ≤2. **Memory writes:** only at the gates — a category-tagged feedback rule (which may promote a checkpoint) from a **reject or an improve** (Feature 6: feedback → LLM rewrite via P14 → memory). **Quality gate:** the rubric (37 checkpoints; code ones scoped to code questions), scored in Python from the critic's failures-only output.
+**Loops:** outcome-gate re-plan ≤3 (Feature F.2); concept-check⟲refine ≤3 (per set); rubric evaluate⟲optimize ≤2; variant evaluate⟲optimize ≤2. **Memory writes:** only at the gates — a category-tagged feedback rule (which may promote a checkpoint) from a **reject or an improve** (Feature 6: feedback → LLM rewrite via P14 → memory). **Quality gate:** the rubric (39 checkpoints; code ones scoped to code questions), scored in Python from the critic's failures-only output.
 
 ---
 
@@ -129,7 +129,7 @@ The full input→output blueprint for each of the 23 prompts is in `05 §2` and 
 
 **GATE 1 · generation.** After both sets finish, the run pauses. The reviewer sees the questions in a **Set 1 / Set 2** two-column view with each question's concept-check, and chooses **accept / improve / delete**. Improve (Feature 6) asks for feedback → P14 rewrites the question → the reviewer confirms; deleting asks **why**. Both feed learning. `collect_accepted` applies the decisions and distills generic authoring rules (P06) from the run's not-met + human reasons (drop reasons + improve feedback).
 
-**rubric_score.** The accepted questions are scored against the 27 per-question checkpoints (P07, batched 8/call via `pmap`); `score_question` bands each green (all met) / red (any miss). Failures (any RED) are rewritten by P08 optimize; round 2 **re-scores only the changed subset** and merges (≤ `MAX_RUBRIC_ROUNDS=2`). P09 writes a plain-language "what's wrong + suggested fix" briefing for every non-green question.
+**rubric_score.** The accepted questions are scored against the per-question checkpoints (29 for a text question, up to 33 for code) (P07, batched 8/call via `pmap`); `score_question` bands each green (all met) / red (any miss). Failures (any RED) are rewritten by P08 optimize; round 2 **re-scores only the changed subset** and merges (≤ `MAX_RUBRIC_ROUNDS=2`). P09 writes a plain-language "what's wrong + suggested fix" briefing for every non-green question.
 
 **GATE 2 · rubric.** The reviewer sees each question with its band, failed checkpoints, and briefing, and chooses **approve / improve / reject**. **Reject requires a reason** → `_handle_rejection` distills a category-tagged rule (P10) into `("feedback",)` and, on recurrence (`hit_count ≥ rubric_promote_threshold`), promotes that checkpoint's `met_when`. **Improve** (Feature 6) applies the P14 rewrite and distills the feedback the same way (`improve.persist_improve_feedback`). `finalize` parks the approved survivors.
 
@@ -144,7 +144,7 @@ The full input→output blueprint for each of the 23 prompts is in `05 §2` and 
 ---
 
 ## 5. The rubric (recap — full detail in `04`)
-27 per-question checkpoints in 4 categories (Question Text 11 · Options 8 · Answer Validity 3 · Pedagogy 5) + 5 per-set (redundancy 1.4 · Type & Format 4.1–4.4) + **5 code-scoped (`6.x`, "Code Question Quality")** that apply only to code question types (Feature 7) — so a text question's applicable max is 27, a code-analysis MC's is 30, a FIB's is 31. Pass = **every** applicable checkpoint met (strict binary — no minimums). Band: 🟢 all met · 🔴 any miss. No amber. The LLM returns only failures; Python scores.
+29 per-question checkpoints in 4 categories (Question Text 13 · Options 8 · Answer Validity 3 · Pedagogy 5) + 5 per-set (redundancy 1.4 · Type & Format 4.1–4.4) + **5 code-scoped (`6.x`, "Code Question Quality")** that apply only to code question types (Feature 7) — so a text question's applicable max is 29, a code-analysis MC's is 32, a FIB's is 33. Pass = **every** applicable checkpoint met (strict binary — no minimums). Band: 🟢 all met · 🔴 any miss. No amber. The LLM returns only failures; Python scores.
 
 ---
 

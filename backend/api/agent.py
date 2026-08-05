@@ -28,6 +28,11 @@ router = APIRouter(prefix="/api/agent")
 
 WORKFLOWS = ("classroom_quiz", "mcq_practice", "module_quiz", "mock_interview")
 
+# Server-side ceiling on how many runs /runs will return. The History page requests exactly this
+# many (mirrored as MAX_RUNS in frontend/src/lib/api.js) and tells the user when it's truncated, so
+# keep the two in sync — this is the authoritative cap.
+MAX_RUNS_LIMIT = 500
+
 
 def _authorize_run(run_id: str, user: dict) -> None:
     """Per-user ownership: a run may only be accessed by the user who started it — unless the caller
@@ -250,7 +255,7 @@ def cost():
 def runs(course: str | None = None, session: str | None = None, limit: int = 50,
          user: dict = Depends(require_user)):
     try:
-        limit = min(int(limit), 200)
+        limit = min(int(limit), MAX_RUNS_LIMIT)
     except (TypeError, ValueError):
         limit = 50
     # Non-admins see only their own runs; admins (ADMIN_EMAILS) see everyone's.

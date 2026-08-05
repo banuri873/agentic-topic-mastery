@@ -113,7 +113,7 @@
   <div class="brand"><span class="dot">⬡</span> Mock Interview · Feature 11</div>
   <nav class="topnav">
     <a href="#flow">Pipeline</a><a href="#fetch">How it fetches</a><a href="#engine">Evidence engine</a>
-    <a href="#gate">Review &amp; learning</a><a href="#sources">94 sources</a><a href="#cost">Cost</a>
+    <a href="#gate">Review &amp; learning</a><a href="#sources">94 sources</a><a href="#cost">Cost</a><a href="#auth">Sign-in</a>
   </nav>
 </div></div>
 
@@ -220,8 +220,10 @@
       <p>For each question the model re-reads the evidence and reports <b>only the companies the snippets
         actually support</b> — dropping any hallucinated attribution. Steered by the self-evolving skill.</p></div>
     <div class="card"><h4><span class="ic r">⚖️</span> 6 · The strict bar</h4>
-      <p>Publish only with <b>&gt; 1 independent live domain + a grounded company + resolving links</b>.
-        Everything else is queued or dropped.</p></div>
+      <p>Publish only with <b>&gt; 1 independent live domain + a grounded company + resolving links</b> —
+        <b>OR</b> a single <b>company-tagged page</b> whose URL directly names the company
+        (AmbitionBox / Glassdoor / Levels / Exponent), where the URL itself is authoritative proof and the
+        second source is waived. Everything else is queued or dropped.</p></div>
   </div>
 </div></section>
 
@@ -288,9 +290,11 @@
   </div>
   <div class="g2">
     <div class="card"><h4><span class="ic b">🤖</span> LLM (OpenRouter)</h4>
-      <p>Extraction, harvest-filter, grounding + the inline distiller run on <code>claude-haiku-4-5</code> /
-        the Sonnet critic. The driver reads OpenRouter's cumulative usage <b>before/after</b> the run and
-        stores the exact <b>₹/$</b> diff — surfaced as <code>cost_usd</code> / <code>cost_inr</code>.</p></div>
+      <p>Outcome extraction and harvest-filter run on the author model (<code>gpt-4o</code>); grounding /
+        evidence-verification and the inline distiller run on the evaluation model
+        (<code>claude-sonnet-4.6</code>) — both via OpenRouter (gpt-4o proxy fallback for credit outages).
+        The driver reads OpenRouter's cumulative usage <b>before/after</b> the run and stores the exact
+        <b>₹/$</b> diff — surfaced as <code>cost_usd</code> / <code>cost_inr</code>.</p></div>
     <div class="card"><h4><span class="ic p">🔦</span> Tavily search credits</h4>
       <p>~1 query per outcome + the bounded research loop ⇒ roughly <b>15–60 searches/run</b>. This is the
         only cost outside the OpenRouter meter; it's small and tracked in your Tavily dashboard.</p></div>
@@ -298,6 +302,27 @@
   <div class="callout"><b>Order of magnitude:</b> a topic run is typically well under <b>$1</b> of LLM spend
     plus a few dozen Tavily credits — and re-runs get cheaper as the bank dedupes and the skill prunes weak
     candidates.</div>
+</div></section>
+
+<!-- ───────────────────────── SIGN-IN & OWNERSHIP ───────────────────────── -->
+<section class="block" id="auth"><div class="wrap">
+  <div class="sec-head">
+    <div class="sec-tag"><span class="num">7</span> Sign-in &amp; ownership</div>
+    <h2 class="sec">Mandatory Google sign-in — every run owned by its creator</h2>
+    <p class="sec-lead">Same access model as every workflow: the backend refuses to boot without Google SSO
+      (OIDC), sign-in is domain-locked, and each mock-interview run is tagged with the user who started it.</p>
+  </div>
+  <div class="g3">
+    <div class="card"><h4><span class="ic b">🔐</span> Google SSO, domain-locked</h4>
+      <p>All routes require a signed-in session; sign-in is limited to <code>OIDC_ALLOWED_DOMAIN</code>
+        (e.g. <code>@nxtwave.co.in</code>). No anonymous access.</p></div>
+    <div class="card"><h4><span class="ic g">👤</span> Per-user runs</h4>
+      <p>Each run records its owner's email; history and results are filtered to the signed-in user.</p></div>
+    <div class="card"><h4><span class="ic p">🛡️</span> Admin oversight</h4>
+      <p>Admins (<code>ADMIN_EMAILS</code>) see everyone's runs and the gate-decision audit trail.</p></div>
+  </div>
+  <div class="callout">🔑 Auth in <code>backend/api/auth.py</code>; per-run ownership in
+    <code>backend/agent/storage.py</code>.</div>
 </div></section>
 
 <div class="foot">Feature 11 · Mock Interview · agentic-mcq-generation-workflow — companion to

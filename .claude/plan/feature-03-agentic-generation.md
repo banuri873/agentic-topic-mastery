@@ -2,7 +2,7 @@
 
 Turns a stored session into **concept-checked, human-accepted MCQs**, parks them for the rubric
 phase, and writes them into the repo in the parent app's structured quiz format. This is the first
-agentic step; the 30-checkpoint rubric, variants, and portal zip are the next phase.
+agentic step; the rubric (now 39 checkpoints), variants, and portal zip are the next phase.
 
 ## Flow
 
@@ -131,6 +131,6 @@ LLM = `anthropic/claude-haiku-4-5` via OpenRouter (`settings.openrouter_*`). Vit
 
 ## Out of scope (next phase)
 
-30-checkpoint **rubric critic**, **variants** (`classroom_quiz_prompt.md`), category-grouped
+**rubric critic** (now 39 checkpoints), **variants** (`classroom_quiz_prompt.md`), category-grouped
 feedback→checkpoint promotion, and the portal **zip** bundle. Ingestion, content/rubric API, and
 `domain/{scoring,rubric_seed}.py` are unchanged.

@@ -1172,3 +1172,13 @@ select:disabled {
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150px;
 }
 .sidebar-user .btn-sm { padding: 2px 8px; font-size: 11.5px; align-self: flex-start; }
+
+/* ── Auto-refine loop summary (rubric/variants stop_reason) ─────────────────── */
+.loop-summary { padding: 12px 14px; margin: 10px 0; }
+.loop-summary-title { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 8px; }
+.loop-line { display: flex; align-items: baseline; gap: 8px; font-size: 13px; padding: 3px 0; }
+.loop-icon { flex-shrink: 0; }
+.loop-name { font-weight: 700; min-width: 62px; color: var(--text); }
+.loop-detail { color: var(--muted); }
+.loop-ok .loop-detail { color: var(--green); }
+.loop-warn .loop-detail { color: var(--amber); }

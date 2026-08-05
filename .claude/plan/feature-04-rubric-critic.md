@@ -37,7 +37,7 @@
 The generation phase (split → plan → generate → concept-check → human-accept) produces
 concept-checked, human-accepted MCQs. Concept-check only proves *covers its outcome + faithful to
 text*. This feature adds the **quality bar**: score every accepted question against the **25
-per-question rubric checkpoints** (clarity, distractor plausibility, answer validity, pedagogy),
+per-question rubric checkpoints** (now 34 per-question [29 text + 5 code-scoped]; 39 total) (clarity, distractor plausibility, answer validity, pedagogy),
 auto-fix the failures, then put the still-failing ones in front of a human reviewer who
 approves / edits / rejects. Rejections teach the system — distilled into category-tagged feedback
 rules that inject into future runs and, on recurrence, **auto-refine the rubric checkpoints
@@ -47,7 +47,7 @@ The foundation already exists and is reused as-is:
 - `domain/scoring.py` → `score_question(met, scope)` — tallies the 5 categories, applies the strict
   pass rule (**every** applicable checkpoint met), returns `category_points/band(green|red)/pass`. The
   LLM only returns `met{cp_id:bool}` + reasons; **scoring is deterministic Python**, not the model's job.
-- `domain/rubric_seed.py` → the 30 checkpoints (we use the **25 per-question** ones here).
+- `domain/rubric_seed.py` → the 30 checkpoints (now 39: 34 per-question [29 text + 5 code-scoped] + 5 per-set; we use the per-question ones here).
 - `memory.py` → `load_rubric()`, the `("feedback",)` rule store, the `ready_for_rubric` hand-off.
 
 This phase runs **in the same LangGraph run** as generation — a second interrupt/resume cycle on
@@ -59,7 +59,7 @@ variants phase, next).
 - **Continuation, same run.** After the generation accept-gate resumes, the graph flows straight
   into `evaluate → optimize ⟲ → rubric_gate → finalize`. Two human gates per run (generation, then
   rubric), distinguished by a `gate` discriminator on the interrupt payload.
-- **Per-question only.** Score against the **25 per-question checkpoints** (4 categories: Question
+- **Per-question only.** Score against the **25 per-question checkpoints** (now 34 per-question: 29 text + 5 code-scoped; 39 total) (4 categories: Question
   Text Quality, Options Quality, Correct Answer Validity, Pedagogy). **Defer all per-set (4.x type/
   format, 1.4 redundancy) checkpoints to the variants phase** — they're variant-dependent and
   redundancy is already covered by concept-check's distinct-outcome guarantee. Keeps scope tight.
@@ -121,7 +121,7 @@ SSE for the UI.
 
 | # | File | Node | In → Out |
 |---|------|------|----------|
-| 07 | `07_rubric_critic.md` | rubric_score (evaluate) | `{{checkpoints}}` (25 per-Q: id, criterion, met_when, good/bad example) · `{{set_content}}` (source for these Qs) · `{{questions}}` (batch ≤5 rendered) · `{{feedback_rules}}` (top-k by category) → JSON per qid: `{met:{cp_id:bool}, reasons:{cp_id:str}}` (reason only for not-met). Temp 0. |
+| 07 | `07_rubric_critic.md` | rubric_score (evaluate) | `{{checkpoints}}` (per-Q; now 34: 29 text + 5 code-scoped — id, criterion, met_when, good/bad example) · `{{set_content}}` (source for these Qs) · `{{questions}}` (batch ≤5 rendered) · `{{feedback_rules}}` (top-k by category) → JSON per qid: `{met:{cp_id:bool}, reasons:{cp_id:str}}` (reason only for not-met). Temp 0. |
 | 08 | `08_rubric_optimize.md` | rubric_score (optimize) | `{{failing_questions}}` (each: full Q + its not-met checkpoint ids + reasons) · `{{set_content}}` · `{{feedback_rules}}` → improved MD `-END-` blocks, **same QUESTION_KEY**, fixing exactly the cited checkpoints without breaking the others. |
 | 09 | `09_gate_briefing.md` | rubric_gate (P9) | `{{question}}` · `{{failed_checkpoints}}` (id + name + criterion + critic reason) · `{{source_excerpt}}` → `{summary, suggested_fix}` — plain-language, no jargon, no verdict. Cached on `(run_id, qid)`. |
 | 10 | `10_rubric_feedback_distill.md` | finalize (P8) | `{{rejection}}` (Q summary + reasons + note) · `{{category}}` · `{{existing_rules}}` → `{rule, checkpoint_ref?, promote?}` — ONE generic ≤1-sentence imperative scoped to the category, no session facts. |
