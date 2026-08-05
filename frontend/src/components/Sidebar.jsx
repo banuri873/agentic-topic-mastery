@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { NavLink, useSearchParams } from "react-router-dom";
+import { NavLink, useSearchParams } from "react-router";
 import { useWorkspace } from "../context/Workspace.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { withParams } from "../lib/navigation.js";

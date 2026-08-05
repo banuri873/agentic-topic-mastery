@@ -28,7 +28,7 @@ shared is the genuinely type-agnostic middle of the graph: the **rubric scoring 
 (`rubric_score` / `rubric_gate` / `finalize`) and `collect_accepted`, made **label-neutral** (they
 already key off `qid`; the only coupling is three hardcoded `("set_a","set_b")` loops in
 `rubric_score`, which become "iterate the labels present"). Zero terminology bleed, no duplication
-of the 25-checkpoint critic loop.
+of the per-question critic loop (now 34 checkpoints: 29 text + 5 code-scoped; 39 total).
 
 ### Terminology map (no confusion between the two)
 
@@ -57,7 +57,7 @@ quality + learning behavior is inherited because practice reuses these nodes/hel
 3. **Generation human gate** — accept / edit / **drop (with reason)** / **improve** (Feature 6
    LLM rewrite). Reuses `collect_accepted` → `distill_and_persist` turns not-met + human reasons
    into generic feedback rules.
-4. **Rubric scoring** against all 25 checkpoints, **evaluate ⟲ optimize up to 2 rounds**
+4. **Rubric scoring** against all per-question checkpoints (now 34: 29 text + 5 code-scoped; 39 total), **evaluate ⟲ optimize up to 2 rounds**
    (`MAX_RUBRIC_ROUNDS=2`) — reuses `rubric_score` unchanged.
 5. **Rubric human gate** — approve / edit / **reject (mandatory reason)** / improve. Reuses
    `rubric_gate`.
@@ -104,6 +104,8 @@ START → assemble → [ split | generate_practice_pool ]            (route on w
 - **`backend/domain/state.py`** — add `workflow: str` to `QuizState` (default `"classroom_quiz"`).
 - **`backend/api/agent.py`** (`run()`) — read + validate
   `workflow ∈ {"classroom_quiz","mcq_practice"}` (400 otherwise); pass to `start_run`.
+  (The accepted set later grew to all 4 workflows — `classroom_quiz`, `mcq_practice`, `module_quiz`,
+  `mock_interview` — added by Features 9 & 11.)
 - **`backend/agent/run.py`** (`start_run`) — add `workflow="classroom_quiz"` arg; include in the
   `payload`; persist on the run record (`storage.record_run` — add a `workflow` field; default
   classroom for existing rows).
@@ -205,3 +207,14 @@ so nothing is duplicated:
    `set_*` folders for the practice run.
 6. Frontend: single "Practice questions" list, two gates, no variants UI, summary + zip download.
 7. Regression: classroom run still shows the 3-gate + variants flow with Set 1 / Set 2.
+
+---
+
+## Phase 2 addendum — Prerequisite context (Corrective RAG)
+
+`generate_practice_pool` now injects a **prerequisite context** block into prompt 17: for the session
+being generated, it retrieves passages from its *prerequisite* sessions' reading material, an LLM grader
+keeps only the relevant ones (falling back to the prerequisites' curated Key Takeaways when a
+prerequisite's passages don't pass), and the generator is told to build on that prior knowledge without
+re-testing it. Course-grounded (no web), additive, and degrades to the original behaviour when absent.
+Full design + verification: `.claude/specs/11-prerequisite-crag.md`.

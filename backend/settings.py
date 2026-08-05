@@ -162,9 +162,13 @@ class Settings(BaseSettings):
     # default, which (a) can exceed a low OpenRouter balance → HTTP 402, and (b) is far more than any
     # single generation/critic call needs. 16k is ample for a whole-session question pool + variants.
     llm_max_tokens: int = 16000
-    # OpenRouter list price for the agent model (USD per 1M tokens) — only for the report's $ estimate.
-    price_input_per_m: float = 1.0      # claude-haiku-4-5 input
-    price_output_per_m: float = 5.0     # claude-haiku-4-5 output
+    # List price for the report's $ ESTIMATE fallback (USD per 1M tokens) — a single flat rate applied
+    # to all tokens. Defaults are gpt-4o list price (the generation model, which dominates token
+    # volume); override per-deploy via PRICE_INPUT_PER_M / PRICE_OUTPUT_PER_M. The normally-displayed
+    # per-run cost is the EXACT OpenRouter balance diff (backend/agent/cost.py); this estimate is only
+    # used when that snapshot is unavailable (e.g. under LLM_PROVIDER=proxy).
+    price_input_per_m: float = 2.5      # gpt-4o input
+    price_output_per_m: float = 10.0    # gpt-4o output
     # USD → INR conversion for displaying cost in Rupees (Feature 5.4). FALLBACK rate, used only when
     # the live FX fetch is unavailable/disabled. The live rate (cost.usd_to_inr_rate()) is preferred
     # so ₹ figures track the drifting rupee value automatically; override here via USD_TO_INR=...
@@ -201,6 +205,17 @@ class Settings(BaseSettings):
     interview_min_sources: int = 2
     interview_research_rounds: int = 3
     tavily_max_results: int = 6          # results per Tavily query
+
+    # ── Prerequisite context (Phase 2 — Corrective RAG over prior sessions) ─────────
+    prereq_enabled: bool = True          # master switch for injecting prior-session context
+    prereq_max_sessions: int = 4         # how many of a session's prerequisites to pull from
+    prereq_top_k: int = 3                # chunks retrieved per prerequisite session
+    prereq_similarity_floor: float = 0.15  # low on purpose: text-embedding-3-small scores are compressed
+                                           # (relevant chunks ~0.2–0.26), so the GRADER is the real gate, not this floor
+    prereq_token_budget: int = 1000      # approx-token cap for the whole injected block
+    prereq_grader_on_gen_model: bool = False  # flip True to grade on the cheaper gen model (saves ~3×);
+                                              # kept False until grading-quality is validated vs the critic (A1)
+    prereq_grader_timeout: int = 20      # seconds; a stalled grader falls back instead of blocking generation
     # License-clean company-tagged GitHub repos (spec 10 §F.2 group C, URL-verified). "owner/repo".
     interview_github_repos: list[str] = [
         "llmgenai/LLMInterviewQuestions",

@@ -87,7 +87,7 @@ class RubricDecision(BaseModel):   qid: str; action: Literal["approve","edit","r
 class VariantDecision(BaseModel):  # same shape as RubricDecision (variants gate)
 ```
 
-A `Checkpoint` model + the 30 seed rows live in `backend/domain/rubric_seed.py` (`04`). There is **no** `WorkflowKind`, `VariantSet`, `MemoryContext`, `AgentParams`, `BloomDistribution`, `FlagEvent`, or `SessionRef` model in the built system — generation is driven directly by the loaded session + injected feedback rules.
+A `Checkpoint` model + the 39 seed rows (34 per-question: 29 text-only + 5 code-scoped; plus 5 per-set) live in `backend/domain/rubric_seed.py` (`04`). There is **no** `WorkflowKind`, `VariantSet`, `MemoryContext`, `AgentParams`, `BloomDistribution`, `FlagEvent`, or `SessionRef` model in the built system — generation is driven directly by the loaded session + injected feedback rules.
 
 ## 4. The memory layer — LangGraph `PostgresStore` (not raw SQL)
 
@@ -98,7 +98,7 @@ The pre-build spec proposed hand-rolled SQL tables (`course_content`, `feedback_
 | `("content", course, session)` | `content_hash` (sha256) | `{text, chunk_index, heading_path, token_count, session_title, module}` | `["text"]` if embedded, else `False` | session chunks |
 | `("source", course, session)` | `"_"` | `{text (full MD), session_title, module}` | `False` | the exact original reading material (assemble loads this — never sampled) |
 | `("outcomes", course, session)` | `"_"` | `{session_title, module, outcomes[], confidence}` | `False` | learning outcomes |
-| `("rubric_checkpoints",)` | `id` (`"1.1"`…`"6.5"`) | `{id, category, scope, name, criterion, met_when, bad_example, good_example, applies_to_types?}` | `False` | the 37 checkpoints (32 base + 5 code-scoped; `applies_to_types` set on the `6.x`) |
+| `("rubric_checkpoints",)` | `id` (`"1.1"`…`"6.5"`) | `{id, category, scope, name, criterion, met_when, bad_example, good_example, applies_to_types?}` | `False` | the 39 checkpoints (34 per-question: 29 text-only + 5 code-scoped; plus 5 per-set; `applies_to_types` set on the `6.x`) |
 | `("rubric_config",)` | `"{scope}:{category}"` | `{scope, category, min_points}` | `False` | per-(scope,category) required points = full count (strict: all checkpoints must be met) |
 | `("feedback",)` | normalized-rule hash | `{rule, hit_count, source, category, checkpoint_ref, aliases[], superseded_by?}` | `["rule"]` when `feedback_retrieval_mode`≠`frequency`, else `False` | learned authoring rules (embedded for semantic retrieval; `aliases` = paraphrases folded in; `superseded_by` set on rows merged by `fold` — kept, skipped at read) |
 | `("provenance", run_id)` | zero-padded seq | `{seq, stage, prompt_name, filled, model, started_at, duration_ms, input_tokens, output_tokens, output_summary}` | `False` | every LLM call (cost/latency report) |

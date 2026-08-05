@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import { useWorkspace } from "../context/Workspace.jsx";
 import { useKeepSearch } from "../lib/navigation.js";
 import { api, FALLBACK_USD_INR } from "../lib/api.js";

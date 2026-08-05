@@ -1,4 +1,4 @@
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { useNavigate, useSearchParams } from "react-router";
 
 // Selection (course/session) lives ONLY in the URL query string (see context/Workspace.jsx).
 // Bare-path navigation drops that query string and wipes the selection on every page hop, so

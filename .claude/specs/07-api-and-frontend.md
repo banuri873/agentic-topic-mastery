@@ -1,6 +1,6 @@
 # 07 — HTTP/SSE API + React Frontend (as-built)
 
-> The Flask blueprints **and** the React app that drives them. Internal tool — no auth; `run_id` acts as a capability. Base: Flask on `:5001`; the Vite dev server (`:5173`) proxies `/api` to it. The classroom flow is in `06`.
+> The FastAPI routers **and** the React app that drives them. **Auth is mandatory Google SSO/OIDC (Authlib) — always enforced**: the `require_user` dependency guards the content/rubric/feedback/agent routers, and the app fails fast at boot via `require_auth_ready`. Endpoints: `/api/auth/login`, `/callback`, `/me`, `/logout`. Runs are owned per-user; `ADMIN_EMAILS` see all. Base: FastAPI + uvicorn on `:5001` (entrypoint `backend/api/main.py`); the Vite dev server (`:5173`) proxies `/api` to it. The classroom flow is in `06`.
 
 ---
 
@@ -21,7 +21,7 @@
 // 201
 { "run_id": "…" }
 ```
-Spawns one daemon thread (`run.start_run`) that drives the graph to the first gate. The `workflow` field selects the branch (`classroom_quiz` | `mcq_practice` | `module_quiz`); module_quiz takes `sessions[]` + `module_name` instead of a single `session` (`session = slugify(module_name)`). Optional `target_outcome_count` (Feature F — validated as 0 or a positive multiple of 5) and `custom_split` (Feature C — classroom only) are threaded into `QuizState`. No `set_name`/`params` field, no `/run-batch`, no group runs. `/exists` is keyed by `(course, session-or-module-slug, workflow)`.
+Spawns one daemon thread (`run.start_run`) that drives the graph to the first gate. The `workflow` field selects the branch (`classroom_quiz` | `mcq_practice` | `module_quiz` | `mock_interview`); module_quiz takes `sessions[]` + `module_name` instead of a single `session` (`session = slugify(module_name)`). Optional `target_outcome_count` (Feature F — validated as 0 or a positive multiple of 5) and `custom_split` (Feature C — classroom only) are threaded into `QuizState`. No `set_name`/`params` field, no `/run-batch`, no group runs. `/exists` is keyed by `(course, session-or-module-slug, workflow)`.
 
 ### GET `/stream/<run_id>` — SSE
 Replays the durable history (`agent_step_events`) then tails the live `RunBus`. Events: `assemble`, `split`, `set_plan`, `question`, `concept_check`/`refine`, `rubric_critic`, `variant_bases`, `variant`, `variant_critic`, `awaiting_human` (carries the gate discriminator + cards), `export`, `complete`, `error`.
@@ -59,7 +59,7 @@ Replays the durable history (`agent_step_events`) then tails the live `RunBus`. 
 | `GET /api/rubric` | — | `{category_min:{per_question:{cat:min}, per_set:{cat:min}}, checkpoints:[{id,category,scope,name,criterion,met_when,bad_example,good_example}]}` |
 | `GET /api/health` | — | `{status:"ok"}` |
 
-> There are **no** `/api/eval/*`, `/api/feedback`, `/api/memory`, `/api/agent/params`, `/run-batch`, or `/api/agent/group/*` routes — those were pre-build proposals. The rubric is read-only via `/api/rubric` (it is editable in code/seed + grows via the learning loop). The API key never reaches the browser — cost is proxied through `/api/agent/cost`.
+> There are **no** `/api/eval/*`, `/api/memory`, `/api/agent/params`, `/run-batch`, or `/api/agent/group/*` routes — those were pre-build proposals. **`/api/feedback-rules` DOES exist** — it returns the learned feedback rules and powers the `FeedbackRulesView` page. The rubric is read-only via `/api/rubric` (it is editable in code/seed + grows via the learning loop). The API key never reaches the browser — cost is proxied through `/api/agent/cost`.
 
 ## A.3 SSE event model
 One `data:` JSON per event (`id:` = `agent_step_events.id`). Key payloads:
@@ -95,16 +95,16 @@ UI ─POST /resume(variant decisions)──▶ … export ── complete(done)
 # Part B — Frontend (`frontend/`, React + Vite)
 
 ## B.1 Stack & layout
-**React 18 + Vite + React Router**; SSE via native `EventSource`; a `fetch` wrapper (`lib/api.js`) + a `Workspace` context + the `useAgentRun` hook (no Redux). The Vite dev server (`:5173`) serves source via HMR and proxies `/api` → Flask (`:5001`). `npm run build` produces the static bundle.
+**React 18 + Vite + React Router**; SSE via native `EventSource`; a `fetch` wrapper (`lib/api.js`) + a `Workspace` context + the `useAgentRun` hook (no Redux). The Vite dev server (`:5173`) serves source via HMR and proxies `/api` → FastAPI/uvicorn (`:5001`). `npm run build` produces the static bundle.
 
 ```
 frontend/src/
-  main.jsx · App.jsx                  # Router: / · /generate · /run/:runId · /history · /rubric
+  main.jsx · App.jsx                  # Router: / · /generate · /run/:runId · /history · /rubric · /learned · /login
   lib/        api.js                  # one method per route
               pipelineState.js        # derivePipeline(events) → phase + per-stage status for the graph
   context/    Workspace.jsx           # (course, session) selection + courses/sessions fetch + retry()
   hooks/      useAgentRun.js          # start run · stream SSE · resume; owns status + result + gate cards
-  pages/      ContentLibrary · Generate · History · RubricView · FeedbackRulesView
+  pages/      ContentLibrary · FeedbackRulesView · Generate · History · Login · RubricView   # 6 pages
   components/ PipelineGraph · PipelineStepper · GateBanner · ProgressNote
               QuestionCard · RubricCard · VariantCard · ScoringCard · RejectBox · ImproveBox
               BaseVariantGroup · SetsLayout · SetColumn · CostBadge · InterviewTable

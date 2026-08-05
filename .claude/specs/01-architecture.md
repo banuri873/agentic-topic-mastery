@@ -6,12 +6,14 @@
 
 ```
 ┌── React frontend (Vite) — 07 ──────────────────────────────────────────┐
-│  pages (ContentLibrary · Generate/Run · History · RubricView)           │
+│  6 pages (Login · ContentLibrary · Generate/Run · History · RubricView  │
+│           · FeedbackRulesView)                                          │
 │  + Workspace context + useAgentRun hook + EventSource (SSE)             │
 └───────────────┬──────────────────────────────────────────────────────────┘
-                │ REST + SSE  (Vite dev proxy → Flask)
-┌───────────────▼── Flask API — 07 (backend/api/) ────────────────────────┐
-│  blueprints: agent · content · rubric   (+ /api/health)                 │
+                │ REST + SSE  (Vite dev proxy → FastAPI :5001)
+┌───────────────▼── FastAPI/uvicorn API — 07 (backend/api/, entry main.py) ┐
+│  routers: agent · content · rubric · auth   (+ /api/health)             │
+│  mandatory Google SSO/OIDC (Authlib); require_user guards data/agent    │
 └───────────────┬──────────────────────────────────────────────────────────┘
                 │ start_run / resume_run / recover_run / get_result
 ┌───────────────▼── backend/agent/run.py — one daemon thread per run ─────┐
@@ -20,7 +22,7 @@
 └───────────────┬───────────────────────────────────────────┬─────────────┘
                 │ LLM + embeddings                            │ persistence
                 ▼                                             ▼
-   OpenRouter (claude-haiku-4-5,              Neon Postgres:
+   OpenRouter (claude-sonnet-4.6 / critic claude-opus-4.5,              Neon Postgres:
     text-embedding-3-small)                   · PostgresStore  (memory: content, source,
                                                 outcomes, rubric, feedback, provenance, run_cost)
                                               · PostgresSaver  (graph checkpoints)
@@ -61,13 +63,16 @@ backend/
   domain/
     state.py             QuizState (TypedDict) + reducers + MAX_*_ROUNDS
     models.py            Question · CriticScore · HumanDecision · RubricDecision · VariantDecision · …
-    rubric_seed.py       Checkpoint model · 37 checkpoints (32 base + 5 code-scoped) · CATEGORY_MIN per scope
+    rubric_seed.py       Checkpoint model · 39 checkpoints (34 per-question: 29 text-only + 5 code-scoped; plus 5 per-set) · CATEGORY_MIN per scope
     scoring.py           score_question (category points · pass · band)
   api/
-    app.py               Flask create_app · blueprint registration · /api/health
+    main.py              FastAPI app · router registration · SessionMiddleware · OIDC boot check · /api/health
+    auth.py              /api/auth: Google SSO login · callback · logout · me · require_user/require_admin guards
+    schemas.py           Pydantic request/response models for the API
     agent.py             /api/agent: run · stream · resume · recover · dismiss · pause · cancel · cost · runs · run
     content.py           /api/content: courses · sessions · session · upload
     rubric.py            /api/rubric (GET)
+    feedback.py          /api/feedback-rules (GET) — learned authoring rules
   ingestion/
     cli.py               python -m backend.ingestion.cli --tree reading_materials/ …
     parse.py             chunk_markdown · extract_title · derive_outcomes · slugify

@@ -1,12 +1,12 @@
-# 04 — Evaluation Rubric (the 37 checkpoints, as-built)
+# 04 — Evaluation Rubric (the 39 checkpoints, as-built)
 
 > How a generated question is scored and the pass rule. There is **one rubric**, **no gold/example dataset**, **no file at eval time** — the rubric *is* the criteria and it **lives in memory** (seeded from code, grown by feedback). Scoring is deliberately simple: the LLM critic returns **which checkpoints failed**; Python totals **1 point per met checkpoint, by category**, and computes the band.
 
-## 1. What we score — 37 checkpoints in 6 categories
+## 1. What we score — 39 checkpoints in 6 categories
 
-Defined once in `backend/domain/rubric_seed.py` and **seeded into memory** (`("rubric_checkpoints",)`) on first boot. **32 are per-question (27 base + 5 code-scoped), 5 are per-set.** Each checkpoint may carry an `applies_to_types` (Feature 7): the 5 code checkpoints apply **only to code question types**, so a text question is still scored on the 27 per-question + 5 per-set and is unaffected. New checkpoints (Feature A/B): **1.11** "No Meta-References to the Source Material" and **1.12** "No Rote Fact or Table-Value Memorization" — backfilled into an already-seeded store by `ensure_rubric_checkpoints` (idempotent, by id).
+Defined once in `backend/domain/rubric_seed.py` and **seeded into memory** (`("rubric_checkpoints",)`) on first boot. **34 are per-question (29 text-only + 5 code-scoped), 5 are per-set.** Each checkpoint may carry an `applies_to_types` (Feature 7): the 5 code checkpoints apply **only to code question types**, so a text question is still scored on the 29 text-only per-question + 5 per-set and is unaffected. New checkpoints (Feature A/B): **1.11** "No Meta-References to the Source Material" and **1.12** "No Rote Fact or Table-Value Memorization" — backfilled into an already-seeded store by `ensure_rubric_checkpoints` (idempotent, by id).
 
-### Per-question — base (27 checkpoints, 4 categories; apply to every question)
+### Per-question — base (29 checkpoints, 4 categories; apply to every question)
 | Category | Checkpoints | Max | Min to pass |
 |---|---|---|---|
 | **Question Text Quality** | 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12 | 11 | all met |
@@ -67,7 +67,7 @@ There is **no amber** — the rubric is an unambiguous pass/fail gate. The UI ba
 ## 4. The rubric lives in memory (not a file)
 
 ```
-backend/domain/rubric_seed.py (35 Checkpoints + CATEGORY_MIN, code)
+backend/domain/rubric_seed.py (39 Checkpoints + CATEGORY_MIN, code)
         │  seed_rubric_if_empty() on first boot · ensure_rubric_checkpoints() backfills new ids
         ▼
 PostgresStore: ("rubric_checkpoints",) + ("rubric_config",)   ← source of truth at eval time
@@ -101,9 +101,9 @@ Before the rubric, `concept_check` (prompt 04, `05`) verifies each generated que
 2. **Recurring → checkpoint promotion.** When a rule's `hit_count ≥ rubric_promote_threshold`, `promote_checkpoint_from_feedback(...)` sharpens that checkpoint's `met_when` **in the same category**, in memory. Never crosses categories. (`03 §3`, `06 §7`.)
 
 ## Definition of Done
-- [ ] The 37 checkpoints (32 base + 5 code-scoped) live in memory (`("rubric_checkpoints",)`), seeded from `rubric_seed.py`; **no xlsx, no `eval_schema.json`**.
+- [ ] The 39 checkpoints (34 per-question: 29 text-only + 5 code-scoped; plus 5 per-set) live in memory (`("rubric_checkpoints",)`), seeded from `rubric_seed.py`; **no xlsx, no `eval_schema.json`**.
 - [ ] The LLM returns **failures only**; `score_question` (Python) computes category points + pass + 🟢/🔴 (red = any checkpoint unmet).
 - [ ] Pass = **every applicable checkpoint met** (strict, no minimums, no amber); no 1–5 scale / normalized / critical.
-- [ ] `per_question` checkpoints (25 base, +5 code-scoped for code questions) gate the rubric/variant loops; `per_set` checkpoints (5) score the finished set.
+- [ ] `per_question` checkpoints (29 text-only, +5 code-scoped for code questions) gate the rubric/variant loops; `per_set` checkpoints (5) score the finished set.
 - [ ] `GET /api/rubric` serves the rubric from memory; feedback is stored by category and promotes a checkpoint within that category (§7).
 - [ ] **No gold dataset / few-shot / offline harness anywhere.**

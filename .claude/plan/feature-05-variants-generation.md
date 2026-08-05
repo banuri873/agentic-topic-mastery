@@ -24,7 +24,7 @@ parked survivors in `("ready_for_variants", …)`, set `status=done`, and the UI
 "Generate variants" callout. This sub-feature builds the deferred final phase **plus** an end-to-end
 transparency deliverable for managers.
 
-For every rubric-approved base question: generate the **8 typed variants** (per the variant guide),
+For every rubric-approved base question: generate the **9 typed text variants** (v2, fill, tf_true, tf_false, sb_two, multi, all, none, match; plus 8 code variant types for coding sessions) (per the variant guide),
 **rubric-check** them, pause at a **third human gate**, then **export** the portal files (md + json +
 reading_material), the **parent-convention portal ZIPs**, and a **self-contained manager_review.html**
 that documents the whole run (stages, prompts, gates, rubrics, timing, learning).
@@ -37,7 +37,8 @@ that documents the whole run (stages, prompts, gates, rubrics, timing, learning)
    block MUST use the exact portal keys (TOPIC, SUB_TOPIC, CONCEPT, QUESTION_ID/KEY,
    BASE_QUESTION_KEYS, QUESTION_TEXT, CONTENT_TYPE, QUESTION_TYPE, LEARNING_OUTCOME, CODE,
    CODE_LANGUAGE, OPTION_x[_ID], CORRECT_OPTION, EXPLANATION, BLOOM_LEVEL) — that's what the json/zip
-   conversion depends on. The **8 variant types are fixed/hardcoded** (no extensibility registry).
+   conversion depends on. The variant types are fixed/hardcoded (no extensibility registry) — **9 text
+   types** (v2, fill, tf_true, tf_false, sb_two, multi, all, none, match) **+ 8 code types** for coding sessions.
 3. **Rubric checking of variants** = per-question rubric on each variant (reuse 07/08) + per-set
    checkpoints via `score_question(scope="per_set")` (deterministic `score_variant_set`) + a
    **deterministic variant-type structural validator**.
@@ -71,9 +72,9 @@ API resume already handle N gates.
 
 ### Backend variant nodes (backend/agent/variants.py, mirrors rubric.py)
 
-- **VARIANT_TYPES** module constant — list of 8 `{suffix, label, format_hint, validator}` (tf_true,
-  tf_false, sb_two, fill, multi, all, none, plus standard `v2`). Drives the generation prompt's type
-  list, the validator, and the per-set variety check.
+- **VARIANT_TYPES** module constant — list of 9 text `{suffix, label, format_hint, validator}` (tf_true,
+  tf_false, sb_two, fill, multi, all, none, match, plus standard `v2`), alongside 8 code variant types
+  for coding sessions. Drives the generation prompt's type list, the validator, and the per-set variety check.
 - **variants_generate** — group `rubric_approved` by `set_label`; per base question, ONE LLM call
   (prompt 11) emits the full typed variant set as `-END-` blocks → `parse_mcq_blocks` → set
   `base_question_keys = base.question_key`, `variant_type`, inherit topic/sub_topic/bloom/outcome,
@@ -86,8 +87,8 @@ API resume already handle N gates.
     the sentinel last option + correct = last).
   - route failing → optimize (prompt 12, preserves QUESTION_KEY + variant type); loop.
   - per-set (deterministic): `score_variant_set(variants_of_set)` builds `met` mechanically (4.1 ≥3
-    distinct types; 4.2 both tf_true & tf_false present; 4.3 code shown; 4.4 met if no match type; 1.4
-    distinct base concepts) → `score_question(met,"per_set")` → `set_variant_scores{label}`.
+    distinct types; 4.2 both tf_true & tf_false present; 4.3 code shown; 4.4 match-the-following type
+    (now built/generated); 1.4 distinct base concepts) → `score_question(met,"per_set")` → `set_variant_scores{label}`.
   - briefings for flagged variants (prompt 13, batched, computed before the interrupt).
 - **variants_gate** — `interrupt({gate:"variants", cards[grouped by base], set_scores})`; carry full
   cards on the `awaiting_human` emit (Feature 4.2 fix). Returns `{variant_decisions}`.
@@ -150,7 +151,7 @@ The variants phase both **reads** and **writes** the shared `("feedback",)` memo
 - **Frontend**: `lib/pipelineState.js` adds `variants`/`variant_review` stages (`finalize` no longer
   terminal); `PipelineGraph.jsx` adds a variants cluster + loop arc; `useAgentRun.js` handles
   `gate:"variants"` + `variantsByBase` (keyed by `base_question_keys`); **NEW `BaseVariantGroup.jsx`**
-  (base question header + its 8 variants beneath, used live AND at the gate); **NEW `VariantCard.jsx`**
+  (base question header + its typed variants beneath — 9 text (+8 code), used live AND at the gate); **NEW `VariantCard.jsx`**
   (mirror `RubricCard`); `Generate.jsx` variants sub-phases + done summary with exported paths.
 
 ---
@@ -165,7 +166,7 @@ Cost must also become **visible**.
 - **Latency:** parallelize all independent LLM calls with a **bounded thread pool (max 6)** + auto-retry
   on transient/429s. Target ~12 min → ~3–4 min.
 - **Cost (mostly lossless — same outputs):** (1) **Fewer, fuller batches** — critic scoring batch size
-  **5 → 8** (`critic_batch_size`), amortizing the re-sent `set_content` + 25 checkpoints → ~⅓ fewer
+  **5 → 8** (`critic_batch_size`), amortizing the re-sent `set_content` + 29 per-question checkpoints → ~⅓ fewer
   calls and input tokens; (2) **Round 2 re-scores only what changed** (the optimized subset), merged
   with round-1 passing scores — for BOTH `rubric_score` and `variants_score`; (3) **Trim the optimize
   trigger (variants only)** — auto-fix any RED / wrong-format (strict binary: any miss is RED); (4) briefings
@@ -266,7 +267,7 @@ orphaned `running` runs → `stalled` on startup, with clear History labels + Re
 - **New `components/SetsLayout.jsx`** — two-column shell: **Set 1 (set_a) left, Set 2 (set_b) right**
   (stacks on narrow screens), labelled header per column.
 - **Scoring grid + variants (live and gate):** split by `set_label` into the two columns; within each,
-  each base question (text + options + correct answer) is a header with its 8 variants beneath
+  each base question (text + options + correct answer) is a header with its typed variants beneath
   (`BaseVariantGroup`, extended to render the base's options). Generation keeps its two columns, restyled.
 
 ### 4) Pipeline graph clarity
@@ -381,8 +382,8 @@ The gap is the UI not *capturing* a reason on every reject. Fix the capture:
   `build_manager_review_html` for `get_result`/debugging). Runs still write `set_01/ set_02/` + portal
   zips.
 - **`.claude/plan/06-classroom-quiz-flow.html`** is the manager deliverable — a complete, full-screen
-  architecture of the as-built system: end-to-end flow (3 gates + loops), the 3 gates, the 30-checkpoint
-  rubric + banding, the 8 variant types + exact portal export, the self-evolving memory loop, cost
+  architecture of the as-built system: end-to-end flow (3 gates + loops), the 3 gates, the 39-checkpoint
+  rubric (34 per-question [29 text + 5 code-scoped] + 5 per-set) + banding, the 9 text (+8 code) variant types + exact portal export, the self-evolving memory loop, cost
   ₹/$ + speed + LangSmith, and the 13 prompts. (Post-5.4 the doc was redesigned into a **light/blue,
   interactive** site: a hand-built **SVG flow graph** replicating the LangGraph topology — down-spine
   pipeline, decision diamonds, dashed self-correction loop-backs, and the **Self-evolving memory
@@ -449,7 +450,8 @@ one full run yields the same exports/bands.
 
 ## Out of scope (whole feature)
 
-A variant-type extensibility registry (the 8 are hardcoded; future types → new prompt later), the
-match-the-following type (4.4 auto-met), an in-app report page/endpoint, dark theme/toggle, and any
-change to generation/rubric scoring math. Memory note: `[[feature-05-variants-generation]]` linking
-`[[feature-04-rubric-critic]]`.
+A variant-type extensibility registry (the types are hardcoded; future types → new prompt later),
+an in-app report page/endpoint, dark theme/toggle, and any
+change to generation/rubric scoring math. (Shipped later: the match-the-following type — originally
+deferred here as "4.4 auto-met" — is now a generated text variant type.) Memory note:
+`[[feature-05-variants-generation]]` linking `[[feature-04-rubric-critic]]`.

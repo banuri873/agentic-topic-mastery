@@ -10,11 +10,11 @@ assemble → split → ⟨Send⟩ process_set ×2  (set_a, set_b)
         → rubric_score ⟲ optimize → 👤 rubric_gate (Gate 2) → finalize
         → variants_generate → variants_score ⟲ optimize → 👤 variants_gate (Gate 3) → export_finalize → END
 ```
-One session in → **Set 1 / Set 2** processed in parallel → each approved base question + its **typed variants** → portal files per set. Three mandatory human gates. All scored by the **one rubric** (37 checkpoints; `04`). **Feature 7:** in a coding session each base is classified — code-related bases get a **code variant set** (prompt 15, in the session's language), conceptual bases get the **text variant set** (prompt 11, 9 types incl. `match`); a non-coding session is unchanged.
+One session in → **Set 1 / Set 2** processed in parallel → each approved base question + its **typed variants** → portal files per set. Three mandatory human gates. All scored by the **one rubric** (39 checkpoints; `04`). **Feature 7:** in a coding session each base is classified — code-related bases get a **code variant set** (prompt 15, in the session's language), conceptual bases get the **text variant set** (prompt 11, 9 types incl. `match`); a non-coding session is unchanged.
 
 ## 2. The 23 prompts (`backend/agent/prompts/`)
 
-Two models: **critic** (`get_critic_llm`, temp 0.0) for stable verdicts; **author** (`get_llm`, temp 0.4) for generation/rewrites. Both are `anthropic/claude-haiku-4-5` via OpenRouter.
+Two models: **critic** (`get_critic_llm`, temp 0.0) for stable verdicts; **author** (`get_llm`, temp 0.4) for generation/rewrites. The author is `anthropic/claude-sonnet-4.6`; the critic is a stronger `anthropic/claude-opus-4.5` (settings.py defaults) — both via OpenRouter.
 
 | # | Prompt | Node / phase | Model | Inputs → Output |
 |---|---|---|---|---|

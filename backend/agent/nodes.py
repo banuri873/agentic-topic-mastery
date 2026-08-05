@@ -25,6 +25,7 @@ from backend.agent.mcq_parser import parse_mcq_blocks, parse_one_block, render_c
 from backend.agent.provenance import _sum_usage, make_usage_cb, record_prompt, record_result, traced
 from backend.domain.models import Question
 from backend.domain.state import MAX_REFINE_ROUNDS, MIN_REFINE_ROUNDS
+from backend.agent.prereq_crag import get_prereq_context
 from backend.memory import app_store, get_source
 
 
@@ -461,10 +462,17 @@ def process_set(state: Dict[str, Any]) -> Dict[str, Any]:
     emit(run_id, "plan", {"set": label, "outcomes": outcomes, "count": len(outcomes)})
 
     # 2) GENERATE — one MCQ per outcome
+    # Corrective-RAG prior-session context (what students already learned in this session's prereqs).
+    try:
+        _pctx = get_prereq_context(app_store(), state.get("course", ""), state.get("session", ""), outcomes)
+        prerequisite_context = _pctx.block or "(none)"
+    except Exception:
+        prerequisite_context = "(none)"
     gen_prompt = fill(
         load_prompt("03_generate_mcq"),
         reading_material=set_text,
         learning_outcomes="\n".join(f"{i+1}. {o}" for i, o in enumerate(outcomes)),
+        prerequisite_context=prerequisite_context,
         question_count=str(len(outcomes)),
         feedback_rules=rules_block(),
     )

@@ -23,7 +23,7 @@ It is "merge" where classroom is "split", and it keeps variants where practice d
   titles (editable). Slugified → folder + History label. Does NOT use the (empty) `module` metadata.
 - **Size:** **≥6 concepts selected per session** (the floor `MODULE_MIN_PER_SESSION = 6`), **no upper
   cap**; total bases = sum across sessions. Selection is **per session**, not a global dedupe.
-- **Variants:** same as classroom — base → 8 typed variants per base + a separate variants gate.
+- **Variants:** same as classroom — base → its typed variants per base (9 text, +8 code) + a separate variants gate.
 - **Rubric:** reuse the existing rubric; **every** base is assessment-level (APPLY/ANALYZE/EVALUATE,
   scenario stems) — **no `BLOOM_LEVEL: REMEMBER`/`UNDERSTAND`**.
 - **Code types:** auto-detect — if ANY selected session is coding, the variants phase adds code types.

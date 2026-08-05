@@ -37,7 +37,7 @@ with PostgresStore.from_conn_string(STORE_DSN, index=IndexConfig(embed=embedding
 |---|---|---|---|---|
 | Reading-material chunks | `("content", course, session)` | `content_hash` | `{text, heading_path, session_title, module, chunk_index}` | `index=["text"]` |
 | Session outcomes | `("outcomes", course, session)` | `"_"` | `{session_title, module, outcomes[], confidence}` | `index=False` |
-| Rubric checkpoints (30) | `("rubric_checkpoints",)` | checkpoint id (`"1.1"`) | full `Checkpoint` dict | `index=False` |
+| Rubric checkpoints (39) | `("rubric_checkpoints",)` | checkpoint id (`"1.1"`) | full `Checkpoint` dict | `index=False` |
 | Rubric config (per-cat mins) | `("rubric_config",)` | `f"{scope}:{category}"` | `{scope, category, min_points}` | `index=False` |
 | Feedback rules | `("feedback", category)` | `rule_id` | rule dict | created empty (later feature) |
 
@@ -56,7 +56,7 @@ session title/module read from the matching `("outcomes", …)` item.
 - `agentic-mcq-generation-workflow/reading_materials/<course>/<file>.md` — 3 courses, 77 `.md`
   (`building_llm_applications` 26, `introduction_to_ai_for_finance` 26, `introduction_to_generative_ai` 25).
 - `Gen-AI-Course-Curriculum.xlsx` — optional enrichment (titles/modules/outcomes); ingest must succeed without it.
-- `backend/domain/rubric_seed.py` — 30 `Checkpoint`s + `CATEGORY_MIN` (reused as-is for seeding).
+- `backend/domain/rubric_seed.py` — 39 `Checkpoint`s (34 per-question [29 text + 5 code-scoped] + 5 per-set) + `CATEGORY_MIN` (reused as-is for seeding).
 
 Mapping: `course` = directory; `session` = filename stem; `session_title` = first H1 else humanized filename;
 `module`/`outcomes` from curriculum if matched, else outcomes derived from heading leaves.
@@ -74,7 +74,7 @@ agentic-mcq-generation-workflow/
                                       put_chunk/get_session/list_courses/list_sessions,
                                       put_outcomes, seed_rubric_if_empty/load_rubric
     domain/
-      rubric_seed.py            EXISTS — 30 checkpoints, reused
+      rubric_seed.py            EXISTS — 39 checkpoints, reused
       scoring.py                MOVED from backend/eval/scoring.py (pure; eval/ removed)
     ingestion/
       parse.py                  NEW — markdown -> heading-aware chunks (extract+chunk; code fences whole)
@@ -106,7 +106,7 @@ agentic-mcq-generation-workflow/
      course, session), key, {...}, index=["text"])`.
    - `put_outcomes(store, course, session, …)`, `get_session(store, course, session)` (search no-query,
      sort by `chunk_index`), `list_courses(store)` / `list_sessions(store, course)` via `list_namespaces`.
-   - `seed_rubric_if_empty(store)`: if `("rubric",)` empty, `put` all 30 `CHECKPOINTS` + `CATEGORY_MIN`
+   - `seed_rubric_if_empty(store)`: if `("rubric",)` empty, `put` all 39 `CHECKPOINTS` + `CATEGORY_MIN`
      rows (`index=False`). `load_rubric(store)`: read them back.
 6. Move `backend/eval/scoring.py` → `backend/domain/scoring.py`; update its import path; delete empty `eval/`.
 7. `ingestion/parse.py`: split `.md` on ATX headings (`#`..`####`), carry `heading_path`, keep fenced
@@ -130,11 +130,11 @@ agentic-mcq-generation-workflow/
    - `len(get_session(store, "building_llm_applications", "<a-session>"))` > 0 and chunks sorted by `chunk_index`.
    - `store.search(("content","introduction_to_generative_ai"), query="prompt engineering", limit=3)`
      returns relevant chunks (confirms embeddings populated + semantic search works).
-   - `load_rubric(store)` → 30 checkpoints + the `CATEGORY_MIN` config.
+   - `load_rubric(store)` → 39 checkpoints + the `CATEGORY_MIN` config.
 3. **Store tables exist:** `psql "$POSTGRES_STORE_DSN" -c "\dt"` shows the PostgresStore tables (`store`,
-   vector table); a `count(*)` on the store table ≈ chunks + 77 outcomes + 30 rubric + config rows.
+   vector table); a `count(*)` on the store table ≈ chunks + 77 outcomes + 39 rubric + config rows.
 4. **Idempotency:** run the ingest twice — second run re-embeds ~0 chunks (hash skip), counts unchanged.
-5. **Existing self-tests still pass:** `python -m backend.domain.rubric_seed` (30 checkpoints) and
+5. **Existing self-tests still pass:** `python -m backend.domain.rubric_seed` (39 checkpoints) and
    `python -m backend.domain.scoring` (green/red, after the move).
 
 ## Out of scope (later features)

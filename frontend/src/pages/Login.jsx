@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { useAuth } from "../context/AuthContext.jsx";
 
 // The sign-in screen. Uses a plain <a> for the login link: it's a top-level navigation to the OIDC

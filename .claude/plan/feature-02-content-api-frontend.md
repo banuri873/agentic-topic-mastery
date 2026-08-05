@@ -22,7 +22,7 @@ A user can:
   title + learning-outcomes header);
 - **upload a new session** (file or pasted Markdown) — stored **without embeddings**, **auto-loaded**
   so it appears in the dropdown and is viewable immediately;
-- view the **rubric** (30 checkpoints, all required to pass), read-only.
+- view the **rubric** (39 checkpoints, all required to pass), read-only.
 
 ## Layout (inside `agentic-mcq-generation-workflow/`)
 

@@ -24,14 +24,14 @@ from __future__ import annotations
 import argparse
 import json
 
-import psycopg
-
-from backend.settings import settings
+from backend.db import connect as db_connect
 
 
 def _fetch():
     """Pull the raw signal in three cheap queries. Returns (runs, critic_by_run, feedback_ts)."""
-    with psycopg.connect(settings.agent_dsn) as conn:
+    # `db_connect()` pins `search_path` (Neon's pooled endpoint hands out an empty one, which makes
+    # every bare table name fail); it defaults to `settings.agent_dsn`. See backend/db.py.
+    with db_connect() as conn:
         with conn.cursor() as cur:
             cur.execute("SELECT run_id, workflow, started_at FROM agent_runs ORDER BY started_at ASC")
             runs = [{"run_id": r[0], "workflow": r[1], "started_at": r[2]} for r in cur.fetchall()]

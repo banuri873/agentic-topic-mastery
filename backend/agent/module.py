@@ -27,6 +27,8 @@ from backend.agent.feedback import rules_block
 from backend.agent.llm import fill, get_critic_llm, get_llm, load_prompt
 from backend.agent.mcq_parser import parse_mcq_blocks, parse_one_block, structural_ok
 from backend.agent.nodes import _OneCheck, _PlanResult, _refine, _run_concept_check
+from backend.agent.prereq_crag import get_prereq_context_multi
+from backend.memory import app_store
 from backend.agent.provenance import _sum_usage, make_usage_cb, record_prompt, record_result, traced
 from backend.domain.models import Question
 from backend.domain.state import MAX_REFINE_ROUNDS, MIN_REFINE_ROUNDS
@@ -102,10 +104,18 @@ def generate_module(state: Dict[str, Any]) -> Dict[str, Any]:
     check_stop(run_id)   # bail before the (costly) generation if a stop was already requested
 
     # 2) GENERATE — one base MCQ per consolidated outcome, mixed easy/medium/hard (prompt 19).
+    # Corrective-RAG: union of the module sessions' prerequisites (minus the module's own sessions).
+    try:
+        _pctx = get_prereq_context_multi(
+            app_store(), state.get("course", ""), state.get("sessions", []), outcomes)
+        prerequisite_context = _pctx.block or "(none)"
+    except Exception:
+        prerequisite_context = "(none)"
     gen_prompt = fill(
         load_prompt("19_module_generate"),
         reading_material=set_text,
         learning_outcomes="\n".join(f"{i+1}. {o}" for i, o in enumerate(outcomes)),
+        prerequisite_context=prerequisite_context,
         question_count=str(len(outcomes)),
         feedback_rules=rules_block(),
     )

@@ -14,11 +14,11 @@ import queue
 import threading
 from typing import Any, Dict, List, Optional
 
-import psycopg
 from psycopg_pool import ConnectionPool
 
 from backend.agent.coordinator import get_coordinator
 from backend.memory import make_neon_pool
+from backend.db import connect as db_connect
 from backend.settings import settings
 
 _log = logging.getLogger(__name__)
@@ -121,7 +121,7 @@ def emit(run_id: str, node: str, payload: Dict[str, Any], level: str = "info") -
 def load_history(run_id: str) -> List[Dict[str, Any]]:
     """Persisted events for a run (for SSE replay when the in-memory/live buffer is gone)."""
     try:
-        with psycopg.connect(settings.agent_dsn) as conn:
+        with db_connect() as conn:
             with conn.cursor() as cur:
                 cur.execute(
                     "SELECT node, level, payload FROM agent_step_events "

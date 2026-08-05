@@ -7,7 +7,7 @@
 
 ## 1. What passing means
 
-Every generated question is graded against a fixed checklist of **30 quality rules** — things like
+Every generated question is graded against a fixed checklist of **39 checkpoints (34 per-question: 29 text-only + 5 code-scoped; plus 5 per-set)** — things like
 "the question is clear", "the wrong options are believable", "the marked answer is actually correct",
 "it teaches understanding, not memorisation".
 
@@ -99,7 +99,7 @@ attention to *next time*; it never overrides this question's grade.
 | Piece | Location |
 |---|---|
 | The grading arithmetic (strict pass/fail) | `backend/domain/scoring.py` → `score_question` |
-| The 30 rules and their categories | `backend/domain/rubric_seed.py` |
+| The 39 checkpoints and their categories | `backend/domain/rubric_seed.py` |
 | The AI reviewer + retry/fail-safe | `backend/agent/rubric.py` → `_run_critic_batch` |
 | The reviewer's instructions | `backend/agent/prompts/07_rubric_critic.md` |
 | The accuracy checker | `backend/agent/critic_eval.py` |

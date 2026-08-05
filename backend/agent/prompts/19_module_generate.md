@@ -38,6 +38,19 @@ unexplained item "indicates" or "means" beyond the text.
 ## LEARNING OUTCOMES (one question each, set `CONCEPT`/`LEARNING_OUTCOME` to the outcome)
 {{learning_outcomes}}
 
+## PREREQUISITE CONTEXT — WHAT STUDENTS ALREADY LEARNED (grounding, NOT a test target)
+Students taking this module quiz have already completed the prerequisite sessions summarised below
+(these come BEFORE the module's own sessions). Treat all of it as **already known**:
+- **Assume this knowledge** — build questions that go *beyond* it; never spend a question re-checking a
+  prerequisite concept, and never write a question whose correct answer is merely one of these prior concepts.
+- **For CODE questions especially:** you may freely use this already-learned syntax, APIs, libraries and
+  patterns in the stem, code, and options **without explaining or defining them** — as if the student
+  already knows them. Prefer questions that make the student *apply, trace, debug, or extend* that prior
+  syntax inside THIS module's material, rather than recall it.
+- If this section says "(none)", treat the material as foundational and generate normally.
+
+{{prerequisite_context}}
+
 ## FEEDBACK RULES (learned from past review — obey every one)
 {{feedback_rules}}
 
