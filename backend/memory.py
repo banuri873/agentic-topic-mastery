@@ -874,3 +874,141 @@ def get_interview_bank(store: PostgresStore, course: str, topic: str) -> list[di
     items = _only(store.search(ns, limit=_LIST_LIMIT), ns)
     rows = [it.value for it in items]
     return sorted(rows, key=lambda r: (r.get("company_count", 0), r.get("last_seen", "")), reverse=True)
+
+
+# ── Content Audit (Feature 12) — GLOBAL, cross-run cache of the EXTERNAL source-of-truth ──────────
+# Reused across all runs & sessions so a fact/document isn't re-fetched every run. Portal content is
+# NEVER cached here — only the documentation the agent retrieved and the per-entity currency verdict
+# distilled from it. Same upsert-merge shape as the interview bank (SHA256 key, first/last_*, run_ids).
+_AUDIT_EVIDENCE_NS = ("audit_evidence",)      # key = entity hash → per-entity currency fact
+_AUDIT_DOC_NS = ("audit_doc_cache",)          # key = url hash → a fetched documentation page
+_AUDIT_SEARCH_NS = ("audit_search_cache",)    # key = query hash → a search's result urls
+_AUDIT_LESSONS_NS = ("audit_lessons",)        # key = lesson hash → a learned audit rule
+
+
+def _now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def iso_age_days(last_iso: str) -> float:
+    """Age in days of an ISO timestamp; a huge number if missing/unparseable (→ treat as stale)."""
+    if not last_iso:
+        return 1e9
+    try:
+        ts = datetime.fromisoformat(last_iso)
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=timezone.utc)
+        return max(0.0, (datetime.now(timezone.utc) - ts).total_seconds() / 86400.0)
+    except Exception:
+        return 1e9
+
+
+# — per-entity currency fact —
+def get_audit_entity(store: PostgresStore, entity: str) -> dict[str, Any] | None:
+    it = store.get(_AUDIT_EVIDENCE_NS, _rule_key(entity))
+    return dict(it.value) if it is not None else None
+
+
+def put_audit_entity(store: PostgresStore, entity: str, *, entity_type: str = "",
+                     verdict: str = "uncertain", reason: str = "",
+                     source_urls: list[str] | None = None, evidence: str = "",
+                     confidence: float = 0.0, run_id: str = "",
+                     human_verified: bool = False) -> bool:
+    """Upsert one entity's currency fact. Returns True if newly inserted, False if merged/updated.
+
+    A `human_verified` write always wins (reviewer correction) and pins the verdict."""
+    if not (entity or "").strip():
+        return False
+    key = _rule_key(entity)
+    now = _now_iso()
+    urls = list(dict.fromkeys(source_urls or []))
+    existing = store.get(_AUDIT_EVIDENCE_NS, key)
+    if existing is not None:
+        v = dict(existing.value)
+        # Don't let an automated re-check overwrite a human-verified verdict (unless this write is human).
+        if v.get("human_verified") and not human_verified:
+            v["last_checked"] = now
+            v["run_ids"] = list(dict.fromkeys((v.get("run_ids") or []) + ([run_id] if run_id else [])))
+            store.put(_AUDIT_EVIDENCE_NS, key, v, index=["entity"])
+            return False
+        v.update({
+            "entity": entity, "entity_type": entity_type or v.get("entity_type", ""),
+            "verdict": verdict, "reason": reason,
+            "source_urls": list(dict.fromkeys((v.get("source_urls") or []) + urls)),
+            "evidence": evidence or v.get("evidence", ""), "confidence": confidence,
+            "last_checked": now, "human_verified": bool(human_verified or v.get("human_verified")),
+            "run_ids": list(dict.fromkeys((v.get("run_ids") or []) + ([run_id] if run_id else []))),
+        })
+        store.put(_AUDIT_EVIDENCE_NS, key, v, index=["entity"])
+        return False
+    store.put(_AUDIT_EVIDENCE_NS, key, {
+        "entity": entity, "entity_type": entity_type, "verdict": verdict, "reason": reason,
+        "source_urls": urls, "evidence": evidence, "confidence": confidence,
+        "first_checked": now, "last_checked": now, "human_verified": human_verified,
+        "run_ids": [run_id] if run_id else [],
+    }, index=["entity"])
+    return True
+
+
+# — raw fetched-doc cache —
+def get_cached_doc(store: PostgresStore, url: str) -> dict[str, Any] | None:
+    it = store.get(_AUDIT_DOC_NS, _rule_key(url))
+    return dict(it.value) if it is not None else None
+
+
+def put_cached_doc(store: PostgresStore, url: str, text: str) -> None:
+    if not (url or "").strip():
+        return
+    store.put(_AUDIT_DOC_NS, _rule_key(url),
+              {"url": url, "text": text or "", "fetched_at": _now_iso()}, index=False)
+
+
+# — search-results cache —
+def get_cached_search(store: PostgresStore, query: str) -> dict[str, Any] | None:
+    it = store.get(_AUDIT_SEARCH_NS, _rule_key(query))
+    return dict(it.value) if it is not None else None
+
+
+def put_cached_search(store: PostgresStore, query: str, urls: list[str], *, blob: str = "") -> None:
+    if not (query or "").strip():
+        return
+    store.put(_AUDIT_SEARCH_NS, _rule_key(query),
+              {"query": query, "urls": list(urls or []), "blob": blob, "fetched_at": _now_iso()},
+              index=False)
+
+
+# — learned audit lessons (self-evolving accuracy) —
+def put_audit_lesson(store: PostgresStore, lesson: str, *, category: str = "", run_id: str = "") -> bool:
+    """Upsert a learned lesson (distilled from a reviewer Disagree). Bumps hit_count on recurrence."""
+    if not (lesson or "").strip():
+        return False
+    key = _rule_key(lesson)
+    now = _now_iso()
+    existing = store.get(_AUDIT_LESSONS_NS, key)
+    if existing is not None:
+        v = dict(existing.value)
+        v["hit_count"] = int(v.get("hit_count", 1)) + 1
+        v["last_seen"] = now
+        v["run_ids"] = list(dict.fromkeys((v.get("run_ids") or []) + ([run_id] if run_id else [])))
+        store.put(_AUDIT_LESSONS_NS, key, v, index=["lesson"])
+        return False
+    store.put(_AUDIT_LESSONS_NS, key, {
+        "lesson": lesson, "category": category, "hit_count": 1,
+        "first_seen": now, "last_seen": now, "run_ids": [run_id] if run_id else [],
+    }, index=["lesson"])
+    return True
+
+
+def get_audit_lessons(store: PostgresStore, *, query: str | None = None, limit: int = 8) -> list[dict[str, Any]]:
+    """Top learned lessons to inject into judging. Semantic when `query` given (index=["lesson"]),
+    else by frequency (hit_count) then recency. Fail-open to [] on any store error."""
+    try:
+        if query:
+            items = _only(store.search(_AUDIT_LESSONS_NS, query=query, limit=max(limit, 12)), _AUDIT_LESSONS_NS)
+        else:
+            items = _only(store.search(_AUDIT_LESSONS_NS, limit=_LIST_LIMIT), _AUDIT_LESSONS_NS)
+    except Exception:
+        return []
+    rows = [it.value for it in items]
+    rows.sort(key=lambda r: (int(r.get("hit_count", 1)), r.get("last_seen", "")), reverse=True)
+    return rows[:limit]

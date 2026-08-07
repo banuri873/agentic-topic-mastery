@@ -17,6 +17,7 @@ import BaseVariantGroup from "../components/BaseVariantGroup.jsx";
 import GateBanner from "../components/GateBanner.jsx";
 import OutcomeGate from "../components/OutcomeGate.jsx";
 import SplitGate from "../components/SplitGate.jsx";
+import AuditGate from "../components/AuditGate.jsx";
 import ProgressNote from "../components/ProgressNote.jsx";
 import Modal from "../components/Modal.jsx";
 import Markdown from "../components/Markdown.jsx";
@@ -38,10 +39,10 @@ export default function Generate() {
   const [moduleNameTouched, setModuleNameTouched] = useState(false);
 
   const { events, sets, gate, rubricCards, criticScores, scoringQuestions,
-    variantCards, variantScores, variantsByBase, perSetVariantScores, variantBases, result,
+    variantCards, variantScores, variantsByBase, perSetVariantScores, variantBases, result, runCost,
     awaitingHuman, status, workflow, live, stopping, inRubric, inVariants, singleSet, emptySet,
-    isPractice, isInterview, variantGate, rubricGate, pool, interviewMd, interviewCount, interviewQueue, interviewPublished,
-    interviewOutcomes, interviewPerSession, outcomeData, splitData, loopInfo,
+    isPractice, isInterview, isAudit, variantGate, rubricGate, pool, interviewMd, interviewCount, interviewQueue, interviewPublished,
+    interviewOutcomes, interviewPerSession, outcomeData, splitData, auditData, loopInfo,
     resume, recover, pause, cancel } = useAgentRun(runId);
   // Review decisions persist to localStorage per run (Feature — never lose reviewing progress): a
   // browser/server reload rehydrates the reviewer's accept/reject/improve choices; a successful submit
@@ -59,6 +60,8 @@ export default function Generate() {
   const [targetCount, setTargetCount] = useState(0);
   // Opt in to the editable split gate (Feature C; classroom only).
   const [customSplit, setCustomSplit] = useState(false);
+  // Content-audit only (Feature 12): bypass the docs/evidence cache and re-check everything fresh.
+  const [forceRefresh, setForceRefresh] = useState(false);
   // A run is "practice"/"module" once we know its workflow (from run meta/events), else the pre-run choice.
   const practice = runId ? (workflow === "mcq_practice" || isPractice) : selectedWorkflow === "mcq_practice";
   const moduleRun = runId ? workflow === "module_quiz" : selectedWorkflow === "module_quiz";
@@ -66,6 +69,12 @@ export default function Generate() {
   // `isInterview` (set the moment outcomes/harvest/verify events arrive) so the view never flashes the
   // classroom lane before getRun resolves.
   const interviewRun = runId ? (workflow === "mock_interview" || isInterview) : selectedWorkflow === "mock_interview";
+  // Content Currency Audit (Feature 12) — a single-session audit workflow.
+  // `content_audit` is a standalone workflow (graph.py). Trust EITHER the resolved workflow OR the
+  // event-derived `isAudit` (audit_* events) so the audit layout is correct the moment audit events
+  // arrive — before the `workflow` string resolves — instead of flashing the classroom Set 1/Set 2
+  // columns + "Classroom Quiz" pill.
+  const auditRun = runId ? (workflow === "content_audit" || isAudit) : selectedWorkflow === "content_audit";
   // Both module + interview merge several selected sessions → reuse the multi-session picker.
   const mergeRun = moduleRun || interviewRun;
   // "flat" = a single merged column (practice's pool or the module body) rather than Set 1 | Set 2.
@@ -107,7 +116,8 @@ export default function Generate() {
         : moduleRun
         ? await api.startModuleQuiz(course, selectedSessions, moduleName.trim(), targetCount)
         : await api.startRun(course, session, selectedWorkflow, targetCount,
-                             selectedWorkflow === "classroom_quiz" && customSplit);
+                             selectedWorkflow === "classroom_quiz" && customSplit,
+                             selectedWorkflow === "content_audit" && forceRefresh);
       navigate(`/run/${run_id}`);
     } catch (e) { setError(e); }
     finally { setStarting(false); }
@@ -193,6 +203,12 @@ export default function Generate() {
     setSubmitting(true);
     try { await resume(assignment); } finally { setSubmitting(false); }
   }
+  // Content-audit gate (Feature 12): send {action: "refine"|"finish", grades} (dict-resume, like the
+  // outcome gate). "refine" loops back to the gate with re-judged items; "finish" finalizes.
+  async function submitAudit(payload) {
+    setSubmitting(true);
+    try { await resume(payload); } finally { setSubmitting(false); }
+  }
 
   const flaggedCount = rubricCards.filter((c) => !c.pass).length;
   const vFlaggedCount = variantCards.filter((c) => !c.pass).length;
@@ -252,7 +268,7 @@ export default function Generate() {
     <div className="view">
       <header className="view-head view-head-row">
         <div>
-          <h1 className="view-title">Generate quiz</h1>
+          <h1 className="view-title">{auditRun ? "Content audit" : "Generate quiz"}</h1>
           <p className="view-sub">
             {session ? <>Session: <strong>{session}</strong></> : "Select a session in the sidebar to begin."}
           </p>
@@ -282,10 +298,13 @@ export default function Generate() {
               <button type="button"
                 className={"btn btn-sm" + (selectedWorkflow === "mock_interview" ? " btn-primary" : " btn-ghost")}
                 onClick={() => setSelectedWorkflow("mock_interview")}>Mock Interview</button>
+              <button type="button"
+                className={"btn btn-sm" + (selectedWorkflow === "content_audit" ? " btn-primary" : " btn-ghost")}
+                onClick={() => setSelectedWorkflow("content_audit")}>Content Audit</button>
             </div>
           )}
-          {/* Target count (Feature F) — multiples of 5; not applicable to mock interview (harvested). */}
-          {!runId && selectedWorkflow !== "mock_interview" && (
+          {/* Target count (Feature F) — multiples of 5; not applicable to mock interview / content audit. */}
+          {!runId && selectedWorkflow !== "mock_interview" && selectedWorkflow !== "content_audit" && (
             <label className="count-pick" title={
               selectedWorkflow === "mcq_practice" ? "Total questions in the practice pool"
                 : selectedWorkflow === "module_quiz" ? "Minimum questions per merged session"
@@ -307,12 +326,33 @@ export default function Generate() {
               <span className="muted">Custom split</span>
             </label>
           )}
+          {/* Force refresh (Feature 12) — content audit only. Re-fetch docs, ignore the cache. */}
+          {!runId && selectedWorkflow === "content_audit" && (
+            <label className="count-pick" title="Ignore the cached documentation and re-check every entity from scratch">
+              <input type="checkbox" checked={forceRefresh}
+                onChange={(e) => setForceRefresh(e.target.checked)} style={{ marginRight: 6 }} />
+              <span className="muted">Force refresh</span>
+            </label>
+          )}
           {runId && <span className={"status-pill status-" + status}>{status.replace("_", " ")}</span>}
-          {runId && <span className="workflow-pill">{interviewRun ? "Mock Interview" : moduleRun ? "Module Quiz" : practice ? "MCQ Practice" : "Classroom Quiz"}</span>}
+          {runId && <span className="workflow-pill">{auditRun ? "Content Audit" : interviewRun ? "Mock Interview" : moduleRun ? "Module Quiz" : practice ? "MCQ Practice" : "Classroom Quiz"}</span>}
+          {/* Live per-run cost (Feature 5.2) — shown at any status (running / at a gate / done), not
+              only in the done summary, so the audit gate reflects its cost-so-far. */}
+          {runId && runCost && (runCost.usd != null || runCost.estimate != null) && (() => {
+            const exact = runCost.usd != null;
+            const inr = exact ? runCost.inr : runCost.estimateInr;
+            const usd = exact ? runCost.usd : runCost.estimate;
+            return (
+              <span className="run-cost" title={exact ? "Exact OpenRouter usage for this run so far" : "Token-price estimate (exact cost appears once priced)"}>
+                💰 This run: <strong>₹{(inr ?? 0).toLocaleString("en-IN")}</strong>{" "}
+                <span className="muted">(≈${usd.toFixed(3)}{exact ? (runCost.exact ? "" : ", approx") : ", est."})</span>
+              </span>
+            );
+          })()}
           <button className="btn btn-primary" disabled={starting ||
             (runId ? false : mergeRun ? (!course || selectedSessions.length === 0 || !moduleName.trim()) : (!course || !session))}
             onClick={runId ? () => navigate("/generate") : start}>
-            {starting ? "Starting…" : runId ? "New run ▸" : interviewRun ? "Harvest interview questions ▸" : moduleRun ? "Generate module quiz ▸" : practice ? "Generate practice ▸" : "Generate quiz ▸"}
+            {starting ? "Starting…" : runId ? "New run ▸" : auditRun ? "Run content audit ▸" : interviewRun ? "Harvest interview questions ▸" : moduleRun ? "Generate module quiz ▸" : practice ? "Generate practice ▸" : "Generate quiz ▸"}
           </button>
         </div>
       </header>
@@ -405,11 +445,19 @@ export default function Generate() {
       )}
 
       {!runId && !error && !mergeRun && (
-        <section className={"hero" + (practice ? " hero-practice" : "")} aria-label="Get started">
+        <section className={"hero" + (practice ? " hero-practice" : "") + (auditRun ? " hero-audit" : "")} aria-label="Get started">
           <div className="hero-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
           <div className="hero-inner">
-            <span className="hero-eyebrow">{practice ? "MCQ Practice" : "Classroom Quiz"} · AI-generated</span>
-            {practice ? (
+            <span className="hero-eyebrow">
+              {auditRun ? "Content Audit · grounded in live docs"
+                : (practice ? "MCQ Practice" : "Classroom Quiz") + " · AI-generated"}
+            </span>
+            {auditRun ? (
+              <h1 className="hero-title">
+                Audit a session for <span className="hero-hl">stale content</span><br />
+                against live documentation.
+              </h1>
+            ) : practice ? (
               <h1 className="hero-title">
                 Create <span className="hero-hl">MCQ practice sets</span><br />
                 from any session using AI.
@@ -421,12 +469,14 @@ export default function Generate() {
               </h1>
             )}
             <p className="hero-sub">
-              {practice
+              {auditRun
+                ? "Check this session's reading material, quizzes, coding questions, slides & transcript against authoritative docs — every item gets a status and source-cited fixes you review before anything is written."
+                : practice
                 ? "Turn a whole session into a varied, rubric-checked MCQ pool — every question type, count in multiples of 5, no variants."
                 : "Split a session into Set 1 / Set 2, auto-generate and rubric-check the questions, then export portal-ready files."}
             </p>
             <button className="hero-cta" disabled={!course || !session || starting} onClick={start}>
-              {starting ? "Starting…" : practice ? "Generate practice set" : "Generate quiz"}
+              {starting ? "Starting…" : auditRun ? "Run content audit" : practice ? "Generate practice set" : "Generate quiz"}
               <span className="hero-cta-arrow" aria-hidden="true">→</span>
             </button>
             {!(course && session) && (
@@ -502,9 +552,9 @@ export default function Generate() {
           )}
 
           {/* The detailed graph is the classroom/practice/module topology — hidden for mock_interview
-              (its lane is shown by the stepper above) and until the workflow resolves on reload, so the
-              classroom Split SVG never flashes on a mock_interview run. */}
-          {workflow && !interviewRun && (
+              and content_audit (their lanes are the stepper above; `auditRun` includes the event-derived
+              `isAudit`), and until the workflow resolves on reload. */}
+          {workflow && !interviewRun && !auditRun && (
             <details className="graph-details" open>
               <summary>Detailed pipeline view</summary>
               <PipelineGraph events={events} />
@@ -526,6 +576,12 @@ export default function Generate() {
           {atGate && gate === "outcomes" && outcomeData && (
             <OutcomeGate data={outcomeData} busy={submitting}
               onConfirm={submitOutcomes} onReplan={replanOutcomes} />
+          )}
+
+          {/* Content-audit gate (Feature 12) — every item judged Correct/Incorrect/Uncertain; the
+              key={round} remounts the gate fresh each re-judge round so grades reset. */}
+          {atGate && gate === "audit" && auditData && (
+            <AuditGate key={auditData.round || 0} data={auditData} busy={submitting} onSubmit={submitAudit} />
           )}
 
           {/* Interview review gate — only the under-evidenced rows reach a human (Part 3). */}
@@ -704,7 +760,23 @@ export default function Generate() {
           {/* Final summary — files exported, run complete (quiz workflows; interview has its own below) */}
           {!interviewRun && result && (result.status === "done" || status === "done") && (
             <div className="card summary-bar">
-              {practice ? (
+              {auditRun ? (
+                <>
+                  <h2 className="section-title">Content audit complete ✓</h2>
+                  <div className="summary-badges">
+                    <span className="badge">{result.audit_summary?.total ?? 0} items</span>
+                    <span className="badge badge-ok">{result.audit_summary?.correct ?? 0} correct</span>
+                    {result.audit_summary?.incorrect > 0 &&
+                      <span className="badge badge-warn">{result.audit_summary.incorrect} incorrect</span>}
+                    <span className="badge">{result.audit_summary?.uncertain ?? 0} uncertain</span>
+                    {result.audit_summary?.accuracy != null &&
+                      <span className="badge badge-ok">accuracy {Math.round(result.audit_summary.accuracy * 100)}%
+                        {" "}({result.audit_summary.agreed}/{result.audit_summary.graded})</span>}
+                    {result.audit_summary?.applied > 0 &&
+                      <span className="badge badge-ok">✍️ applied {result.audit_summary.applied} fix{result.audit_summary.applied === 1 ? "" : "es"}</span>}
+                  </div>
+                </>
+              ) : practice ? (
                 <>
                   <h2 className="section-title">Practice quiz exported ✓</h2>
                   <div className="summary-badges">
@@ -749,7 +821,18 @@ export default function Generate() {
                   <ul>
                     {result.exported.map((e, i) => (
                       <li key={i}>
-                        {e.report
+                        {e.report && e.set === "content_audit"
+                          ? (
+                            <>
+                              📄 audit report · <code>{e.report.split("/").slice(-4).join("/")}</code>
+                              {e.zip && (
+                                <a className="btn btn-sm dl-btn" href={api.downloadUrl(runId, e.set)} download>
+                                  ⬇ Download report
+                                </a>
+                              )}
+                            </>
+                          )
+                          : e.report
                           ? <>📄 manager review · <code>{e.report}</code></>
                           : (
                             <>
@@ -812,7 +895,7 @@ export default function Generate() {
               A small/single-section session yields a single set (the empty half is skipped by
               design) — show just that column with a note instead of an empty Set 2.
               Suppressed for mock_interview (it has no Set 1/Set 2 — it renders a table below). */}
-          {!interviewRun && !inRubric && !flat && !atNonGenGate && (
+          {!interviewRun && !auditRun && !inRubric && !flat && !atNonGenGate && (
             singleSet ? (
               <>
                 <div className="card single-set-note">

@@ -30,6 +30,7 @@ class RunBody(BaseModel):
     workflow: str = "classroom_quiz"
     target_outcome_count: Any = 0        # kept Any → replicate int(... or 0) + its exact error
     custom_split: bool = False
+    force_refresh: bool = False          # content_audit: bypass the docs/evidence cache this run
     sessions: List[Any] = []
     module_name: str = ""
     topic_name: str = ""

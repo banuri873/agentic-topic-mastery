@@ -190,7 +190,8 @@ def _accumulate_cost(run_id: str, before: Optional[float]) -> None:
 def start_run(course: str, session: str, workflow: str = "classroom_quiz",
               sessions: List[str] | None = None, module_name: str = "",
               topic_name: str = "", target_outcome_count: int = 0,
-              custom_split: bool = False, user_email: str | None = None) -> str:
+              custom_split: bool = False, force_refresh: bool = False,
+              user_email: str | None = None) -> str:
     ensure_schema()
     run_id = uuid.uuid4().hex
     record_run(run_id, course, session, "running", workflow, user_email=user_email)
@@ -198,7 +199,8 @@ def start_run(course: str, session: str, workflow: str = "classroom_quiz",
     payload = {"run_id": run_id, "course": course, "session": session,
                "workflow": workflow, "status": "running",
                "target_outcome_count": int(target_outcome_count or 0),
-               "custom_split": bool(custom_split)}
+               "custom_split": bool(custom_split),
+               "force_refresh": bool(force_refresh)}   # content_audit: bypass the docs/evidence cache
     if workflow == "module_quiz":
         # `session` is the slugified module identity; `sessions` are the ids to merge (Feature 9).
         payload["sessions"] = list(sessions or [])

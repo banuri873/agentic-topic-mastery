@@ -80,6 +80,28 @@ def get_critic_llm() -> ChatOpenAI:
     )
 
 
+@lru_cache(maxsize=1)
+def get_audit_llm() -> ChatOpenAI:
+    """Low-temperature model for the content-audit investigator agent (Feature 12).
+
+    Uses the GENERATION model (Sonnet, cheaper than the Opus critic) at temperature 0 because the
+    investigator runs a multi-step tool-using loop (search_docs / fetch_doc) per flagged item — the
+    Opus critic would be needlessly expensive across `audit_max_verify_items × audit_verify_max_steps`
+    calls. Callers `.bind_tools([...])` on this to enable tool-calling (the one place in the app that
+    does). Deterministic verdicts (temp 0) matter for a currency judgment."""
+    base, key, gen_model, _critic = _provider()
+    return ChatOpenAI(
+        model=gen_model,
+        base_url=base,
+        api_key=key,
+        temperature=0.0,
+        max_tokens=settings.llm_max_tokens,
+        max_retries=2,
+        timeout=60,
+        extra_body=_proxy_metadata("audit"),
+    )
+
+
 def load_prompt(name: str) -> str:
     """Read a prompt template from backend/agent/prompts/ (e.g. '01_split_session')."""
     return (_PROMPTS / f"{name}.md").read_text(encoding="utf-8")

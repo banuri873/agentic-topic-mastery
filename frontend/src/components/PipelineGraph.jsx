@@ -230,15 +230,15 @@ function Flow({ events }) {
       ...setNodes("set_b", B),
       group("lbl_gen", "Generation", 1010, 139),
       stage("accept", "Accept", 1010, 165, top.accept),
-      group("lbl_rubric", "Rubric", 1160, 139),
-      stage("evaluate", "Evaluate", 1160, 165, top.evaluate, evalBadge),
-      stage("optimize", "Optimize", 1320, 165, top.optimize, optBadge),
-      stage("review", "Rubric review", 1490, 165, top.review),
-      group("lbl_variants", "Variants", 1670, 139),
-      stage("variants", "Variants", 1670, 165, top.variants,
+      group("lbl_rubric", "Rubric", 1200, 139),
+      stage("evaluate", "Evaluate", 1200, 165, top.evaluate, evalBadge),
+      stage("optimize", "Optimize", 1400, 165, top.optimize, optBadge),
+      stage("review", "Rubric review", 1600, 165, top.review),
+      group("lbl_variants", "Variants", 1810, 139),
+      stage("variants", "Variants", 1810, 165, top.variants,
         top.vround ? `×${top.vround}` : (top.sawVariantOpt ? "scored+fixed" : undefined)),
-      stage("variant_review", "Variant review", 1840, 165, top.variantReview),
-      stage("done", "Done", 2020, 165, top.done),
+      stage("variant_review", "Variant review", 2010, 165, top.variantReview),
+      stage("done", "Done", 2210, 165, top.done),
     ];
 
     const fwd = (s, t, on) => ({

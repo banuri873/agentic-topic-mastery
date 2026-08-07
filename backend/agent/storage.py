@@ -7,9 +7,13 @@ LangGraph's own checkpoint tables are created separately by `PostgresSaver.setup
 from __future__ import annotations
 
 import json
+import logging
+import time
 
 from backend.db import connect as db_connect
 from backend.settings import settings
+
+_log = logging.getLogger(__name__)
 
 _DDL = """
 CREATE TABLE IF NOT EXISTS agent_runs (
@@ -146,18 +150,24 @@ def list_runs(limit: int = 50, course: str | None = None, session: str | None = 
         where.append("user_email = %s"); params.append(user_email)
     clause = (" WHERE " + " AND ".join(where)) if where else ""
     params.append(limit)
-    with db_connect() as conn:
-        with conn.cursor() as cur:
-            cur.execute(
-                "SELECT run_id, course, session, status, started_at, finished_at, workflow, user_email "
-                f"FROM agent_runs{clause} ORDER BY started_at DESC LIMIT %s",
-                params,
-            )
-            cols = ["run_id", "course", "session", "status", "started_at", "finished_at", "workflow", "user_email"]
-            return [
-                {c: (v.isoformat() if hasattr(v, "isoformat") else v) for c, v in zip(cols, row)}
-                for row in cur.fetchall()
-            ]
+    cols = ["run_id", "course", "session", "status", "started_at", "finished_at", "workflow", "user_email"]
+    sql = ("SELECT run_id, course, session, status, started_at, finished_at, workflow, user_email "
+           f"FROM agent_runs{clause} ORDER BY started_at DESC LIMIT %s")
+    # Retry transient connect/DNS blips (Neon) so History doesn't hard-fail on a momentary drop.
+    last_exc = None
+    for attempt in range(3):
+        try:
+            with db_connect() as conn, conn.cursor() as cur:
+                cur.execute(sql, params)
+                return [
+                    {c: (v.isoformat() if hasattr(v, "isoformat") else v) for c, v in zip(cols, row)}
+                    for row in cur.fetchall()
+                ]
+        except Exception as exc:
+            last_exc = exc
+            _log.warning("list_runs attempt %d/3 failed (%s) — retrying", attempt + 1, type(exc).__name__)
+            time.sleep(0.4)
+    raise last_exc
 
 
 def get_run_status(run_id: str) -> str | None:

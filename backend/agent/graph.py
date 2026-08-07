@@ -16,6 +16,10 @@ from __future__ import annotations
 from langgraph.checkpoint.postgres import PostgresSaver
 from langgraph.graph import END, START, StateGraph
 
+from backend.agent.audit import (
+    audit_gate, draft_fixes, finalize_audit, gather_artifacts, judge_items, refine_judgments,
+    route_after_audit_gate, scan_claims, verify_sources,
+)
 from backend.agent.module import generate_module, plan_module
 from backend.agent.mock_interview import export_md, extract_outcomes, harvest, interview_gate, verify
 from backend.agent.nodes import (
@@ -68,6 +72,8 @@ def _route_after_assemble(state) -> str:
         return "plan_module"
     if wf == "mock_interview":
         return "extract_outcomes"
+    if wf == "content_audit":
+        return "gather_artifacts"          # Feature 12 — audit branch (no split/plan/variants)
     return "split"
 
 
@@ -124,13 +130,22 @@ def build_graph():
     g.add_node("verify", verify)
     g.add_node("interview_gate", interview_gate)   # Part 3 — exception-only human review queue
     g.add_node("export_md", export_md)
+    # Feature 12 (content_audit branch) — gather → scan → verify(entity cache) → judge → gate ⟲ refine.
+    g.add_node("gather_artifacts", gather_artifacts)
+    g.add_node("scan_claims", scan_claims)
+    g.add_node("verify_sources", verify_sources)
+    g.add_node("judge_items", judge_items)
+    g.add_node("draft_fixes", draft_fixes)
+    g.add_node("audit_gate", audit_gate)
+    g.add_node("refine_judgments", refine_judgments)
+    g.add_node("finalize_audit", finalize_audit)
 
     g.add_edge(START, "assemble")
     # Fork on the product workflow: classroom splits into Set 1/Set 2; practice keeps one pool;
     # module_quiz merges sessions; mock_interview harvests. Each generation workflow starts with a
     # PLAN node feeding the shared outcome-review gate (Feature F.2).
     g.add_conditional_edges("assemble", _route_after_assemble,
-                            ["split", "plan_practice", "plan_module", "extract_outcomes"])
+                            ["split", "plan_practice", "plan_module", "extract_outcomes", "gather_artifacts"])
 
     # ── Classroom branch ── split → (optional editable split gate, Feature C) → plan both sets.
     g.add_conditional_edges("split", route_after_split, ["split_gate", "plan_sets"])
@@ -179,6 +194,17 @@ def build_graph():
     g.add_edge("verify", "interview_gate")     # auto-publish corroborated; queue under-evidenced for review
     g.add_edge("interview_gate", "export_md")  # gate resumes here (or passes straight through if nothing queued)
     g.add_edge("export_md", END)
+
+    # ── Content-audit branch (Feature 12) ── gather → scan → verify → judge → gate ⟲ refine → finalize.
+    g.add_edge("gather_artifacts", "scan_claims")
+    g.add_edge("scan_claims", "verify_sources")
+    g.add_edge("verify_sources", "judge_items")
+    g.add_edge("judge_items", "draft_fixes")       # draft a correction per flagged item…
+    g.add_edge("draft_fixes", "audit_gate")        # …then review + approve at the gate
+    g.add_conditional_edges("audit_gate", route_after_audit_gate,
+                            ["refine_judgments", "finalize_audit"])   # gate resumes here
+    g.add_edge("refine_judgments", "draft_fixes")  # re-judge → re-draft → back to the gate
+    g.add_edge("finalize_audit", END)
 
     _GRAPH = g.compile(checkpointer=_saver())
     return _GRAPH

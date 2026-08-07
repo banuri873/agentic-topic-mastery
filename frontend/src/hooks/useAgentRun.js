@@ -2,6 +2,18 @@ import { useEffect, useRef, useState, useCallback } from "react";
 import { api } from "../lib/api.js";
 import { derivePipeline } from "../lib/pipelineState.js";
 
+// Pull the per-run cost out of a getRun() response (Feature 5.2). Available at ANY time (not just at
+// done) — the exact OpenRouter usage diff (`cost_usd`), with a token-price estimate fallback. Returns
+// null when neither is present yet, so the UI can hide the pill until the first segment is priced.
+function pickCost(d) {
+  if (!d) return null;
+  const usd = d.cost_usd ?? null;
+  const estimate = d.cost_estimate ?? null;
+  if (usd == null && estimate == null) return null;
+  return { usd, inr: d.cost_inr ?? null, exact: !!d.cost_exact,
+    estimate, estimateInr: d.cost_estimate_inr ?? null, rate: d.usd_to_inr ?? null };
+}
+
 // Subscribes to a run's SSE stream and accumulates state for the run view:
 //   events[]            — raw node events (pipeline graph + stepper)
 //   sets {set_a,set_b}  — generation questions (from `question` + `set_done`)
@@ -24,6 +36,7 @@ export function useAgentRun(runId) {
   const [perSetVariantScores, setPerSetVariantScores] = useState({}); // {set_label: {band, ...}}
   const [variantBases, setVariantBases] = useState([]);         // [{key, question_text, concept, set_label}]
   const [result, setResult] = useState(null);                   // terminal snapshot for the done summary
+  const [runCost, setRunCost] = useState(null);                 // per-run cost, live (not just at done): {usd, inr, estimate, ...}
   const [awaitingHuman, setAwaitingHuman] = useState(false);
   const [status, setStatus] = useState("running");
   const [workflow, setWorkflow] = useState("");                 // "" until resolved → avoids a classroom-lane flash on reload of an interview run
@@ -35,6 +48,7 @@ export function useAgentRun(runId) {
   const [interviewPerSession, setInterviewPerSession] = useState([]);  // [{title, n}] per-session outcome coverage
   const [outcomeData, setOutcomeData] = useState(null);         // outcome-review gate (Feature F.2)
   const [splitData, setSplitData] = useState(null);             // editable split gate (Feature C)
+  const [auditData, setAuditData] = useState(null);             // content-audit gate (Feature 12): {findings, summary}
   const [loopInfo, setLoopInfo] = useState({});                 // {rubric,variants}: {rounds,stop_reason,remaining_unmet,ceiling}
   const [live, setLive] = useState(true);
   const [stopping, setStopping] = useState(false);              // reviewer pause/cancel in flight (Feature 10)
@@ -117,6 +131,11 @@ export function useAgentRun(runId) {
         if (g === "split") setSplitData({
           sections: ev.payload.sections || [], set_a: ev.payload.set_a || [], set_b: ev.payload.set_b || [],
         });
+        if (g === "audit") setAuditData({
+          findings: ev.payload.findings || [], summary: ev.payload.summary || {},
+          sourceAllowlist: ev.payload.source_allowlist || [],
+          round: ev.payload.round || 0, maxRounds: ev.payload.max_rounds || 0,
+        });
         if (g === "rubric" && Array.isArray(ev.payload.cards)) setRubricCards(ev.payload.cards);
         if (g === "variants") {
           if (Array.isArray(ev.payload.cards)) setVariantCards(ev.payload.cards);
@@ -126,6 +145,9 @@ export function useAgentRun(runId) {
         setAwaitingHuman(true);
         setStatus("awaiting_human");
         setLive(true);
+        // Parking at a gate ends a driver segment → the run cost is now priced. Refresh it so the
+        // per-run cost pill shows the cost-so-far at the gate (e.g. the audit review), not only at done.
+        api.getRun(rid).then((d) => setRunCost((c) => pickCost(d) || c)).catch(() => {});
       } else if (ev.node === "finalize" || ev.node === "export") {
         setAwaitingHuman(false);   // a phase resumed past its gate → no action pending
       } else if (ev.node === "complete") {
@@ -133,6 +155,7 @@ export function useAgentRun(runId) {
         // authoritative run status: finalize + close ONLY if the server says the run is truly terminal.
         // Otherwise the run is still parked at a gate — ignore this event and keep streaming.
         api.getRun(rid).then((d) => {
+          setRunCost((c) => pickCost(d) || c);
           if (d.status === "done" || d.status === "error") {
             setStatus("done"); setAwaitingHuman(false); setStopping(false); setResult(d);
             esRef.current?.close();
@@ -162,7 +185,9 @@ export function useAgentRun(runId) {
     setResult(null); setAwaitingHuman(false); setStatus("running"); setWorkflow(""); setLive(true);
     setStopping(false); setInterviewMd(""); setInterviewCount(0); setInterviewQueue([]); setInterviewPublished([]);
     setInterviewOutcomes([]); setInterviewPerSession([]); setOutcomeData(null); setSplitData(null);
+    setAuditData(null);
     setLoopInfo({});
+    setRunCost(null);
     recoveredRef.current = false;
 
     // Check the run's server-side state first: a stalled run (running but no live driver) is
@@ -172,6 +197,7 @@ export function useAgentRun(runId) {
       if (d.status) setStatus(d.status);
       if (d.workflow) setWorkflow(d.workflow);
       setLive(!!d.live);
+      setRunCost(pickCost(d));      // per-run cost so far (available at any status, not just done)
       if (terminal) setResult(d);   // authoritative snapshot for the done summary (no live-status race)
       // Parked at a gate → seed the gate FROM THE CHECKPOINT (`d.gate` from get_interrupt_payload),
       // not just from the SSE replay. The `awaiting_human` SSE event is written by an async batch
@@ -191,6 +217,7 @@ export function useAgentRun(runId) {
           outcomes: g.outcomes || {}, replanRound: g.replan_round || 0, maxReplan: g.max_replan || 0,
         });
         if (g.gate === "split") setSplitData({ sections: g.sections || [], set_a: g.set_a || [], set_b: g.set_b || [] });
+        if (g.gate === "audit") setAuditData({ findings: g.findings || [], summary: g.summary || {}, sourceAllowlist: g.source_allowlist || [], round: g.round || 0, maxRounds: g.max_rounds || 0 });
         if (g.gate === "interview") {
           if (Array.isArray(g.cards)) setInterviewQueue(g.cards);
           if (Array.isArray(g.published)) setInterviewPublished(g.published);
@@ -247,13 +274,23 @@ export function useAgentRun(runId) {
     } catch { setStopping(false); }
   }, [runId]);
 
-  const { phase, inRubric, inVariants, now, singleSet, emptySet, isPractice, isInterview, variantGate, rubricGate } = derivePipeline(events, workflow);
+  // While the run is live and not yet terminal, refresh the per-run cost every ~20s so the header pill
+  // tracks a long run (cost accrues per driver segment). Cheap: one getRun; stops once terminal.
+  useEffect(() => {
+    if (!runId || !live || status === "done" || status === "error") return;
+    const t = setInterval(() => {
+      api.getRun(runId).then((d) => setRunCost((c) => pickCost(d) || c)).catch(() => {});
+    }, 20000);
+    return () => clearInterval(t);
+  }, [runId, live, status]);
+
+  const { phase, inRubric, inVariants, now, singleSet, emptySet, isPractice, isInterview, isAudit, variantGate, rubricGate } = derivePipeline(events, workflow);
   return {
     events, sets, gate, rubricCards, criticScores, scoringQuestions,
-    variantCards, variantScores, variantsByBase, perSetVariantScores, variantBases, result,
+    variantCards, variantScores, variantsByBase, perSetVariantScores, variantBases, result, runCost,
     awaitingHuman, status, workflow, live, stopping, phase, inRubric, inVariants, now, singleSet, emptySet,
-    isPractice, isInterview, variantGate, rubricGate, pool: sets.pool, interviewMd, interviewCount, interviewQueue, interviewPublished,
-    interviewOutcomes, interviewPerSession, outcomeData, splitData, loopInfo,
+    isPractice, isInterview, isAudit, variantGate, rubricGate, pool: sets.pool, interviewMd, interviewCount, interviewQueue, interviewPublished,
+    interviewOutcomes, interviewPerSession, outcomeData, splitData, auditData, loopInfo,
     resume, recover, pause, cancel,
   };
 }
