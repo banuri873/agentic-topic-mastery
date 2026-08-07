@@ -266,6 +266,50 @@ class Settings(BaseSettings):
         "whizlabs.com",
     ]
 
+    # ── Content Currency Audit (Feature 12) — audit a session's artifacts against live docs ──
+    # A 5th workflow ("content_audit"). For a user-picked session it gathers the reading material,
+    # every generated quiz (classroom/mcq_practice/module_quiz), coding questions, transcript, and
+    # slides, then checks each against authoritative sources for staleness and proposes constraint-
+    # aware, source-verified replacements. See spec + plan (mighty-squishing-rabbit).
+    audit_enabled: bool = True
+    # How many FLAGGED items get a deep tool-using investigator agent per run (cost ceiling, alongside
+    # audit_verify_max_steps). Items beyond this are reported as "needs review" (logged, never dropped).
+    audit_max_verify_items: int = 18     # bounded so Verify completes in reasonable wall-clock (fewer,
+                                         # more-specific entities after the scan tweak); rest → "needs review"
+    # Max ReAct tool iterations (search_docs / fetch_doc) the investigator agent may take per item.
+    audit_verify_max_steps: int = 6
+    audit_verify_timeout: int = 60       # seconds per item; a stalled agent → "needs review" (fail-open)
+    audit_tavily_max_results: int = 5    # results per audit search (independent of the interview knob)
+    audit_slide_extract_enabled: bool = True   # fetch+extract Google-Slides pubembed text; else title-only
+    # ── Cross-run cache freshness (Feature 12) — applies to the EXTERNAL documentation/evidence cache
+    # ONLY, never portal content (which is re-scanned + re-judged every run). Verdict-dependent TTL: a
+    # 'current' fact can go stale, a 'deprecated' one is stable, an 'uncertain' one retries soon, a
+    # human-verified one is pinned longest. A cached entity older than its TTL (or a run with
+    # force_refresh) is re-investigated on the web.
+    audit_ttl_current_days: int = 30
+    audit_ttl_deprecated_days: int = 90
+    audit_ttl_uncertain_days: int = 5
+    audit_ttl_human_verified_days: int = 180
+    audit_doc_cache_ttl_days: int = 14         # raw fetched-doc / search-result cache
+    # In-run correctness loop (Agree/Disagree → re-judge). Bounds the audit_gate ⟲ refine loop so it
+    # always terminates; a lesson recurring this many times is pinned as high-confidence.
+    audit_max_refine_rounds: int = 5
+    audit_promote_threshold: int = 3
+    # PREFERRED authoritative documentation domains for currency checks (official docs first). This is a
+    # ranking preference for the investigator agent, NOT a hard filter — relevant articles/resources are
+    # allowed, but official docs are trusted most. Extend per-course in .env (AUDIT_SOURCE_ALLOWLIST).
+    audit_source_allowlist: list[str] = [
+        "docs.python.org", "python.org", "docs.langchain.com", "python.langchain.com",
+        "langchain-ai.github.io", "platform.openai.com", "openai.com", "docs.anthropic.com",
+        "ai.google.dev", "cloud.google.com", "aws.amazon.com", "learn.microsoft.com",
+        "huggingface.co", "docs.llamaindex.ai", "docs.crewai.com", "docs.smith.langchain.com",
+        "pytorch.org", "tensorflow.org", "keras.io", "numpy.org", "pandas.pydata.org",
+        "scikit-learn.org", "fastapi.tiangolo.com", "docs.pydantic.dev", "flask.palletsprojects.com",
+        "streamlit.io", "docs.streamlit.io", "docs.trychroma.com", "qdrant.tech", "weaviate.io",
+        "docs.pinecone.io", "github.com", "docs.github.com", "developer.mozilla.org",
+        "arxiv.org", "en.wikipedia.org",
+    ]
+
     @property
     def effective_embedding_api_key(self) -> str:
         # Embeddings default to the same OpenRouter endpoint as generation, so a .env that only sets

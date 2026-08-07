@@ -31,11 +31,24 @@ function presentStatus(r) {
 export default function History() {
   const [runs, setRuns] = useState(null);
   const [error, setError] = useState(null);
+  const [refreshing, setRefreshing] = useState(false);
   const navigate = useKeepSearch();
   const [searchParams] = useSearchParams();
 
-  const load = () => api.listRuns({ limit: MAX_RUNS }).then((d) => setRuns(d.runs || [])).catch(setError);
-  useEffect(() => { load(); }, []);
+  // `silent` = a background/auto refresh: keep showing the current list on a transient failure
+  // (e.g. a momentary DB blip) instead of blanking to an error.
+  const load = ({ silent = false } = {}) => {
+    setRefreshing(true);
+    return api.listRuns({ limit: MAX_RUNS })
+      .then((d) => { setRuns(d.runs || []); setError(null); })
+      .catch((e) => { if (!silent) setError(e); })
+      .finally(() => setRefreshing(false));
+  };
+  useEffect(() => {
+    load();
+    const t = setInterval(() => load({ silent: true }), 15000);   // keep the list fresh without a reload
+    return () => clearInterval(t);
+  }, []);
 
   async function resume(runId) {
     try { await api.recoverRun(runId); } catch { /* opening the run will retry/auto-recover */ }
@@ -51,12 +64,24 @@ export default function History() {
 
   return (
     <div className="view">
-      <header className="view-head">
-        <h1 className="view-title">History{runs && runs.length ? ` · ${runs.length} run${runs.length === 1 ? "" : "s"}` : ""}</h1>
-        <p className="view-sub">Past runs — open one to review its pipeline, or resume a paused run. Stalled runs are not executing and cost nothing.{runs && runs.length >= MAX_RUNS ? ` Showing the most recent ${MAX_RUNS}.` : ""}</p>
+      <header className="view-head view-head-row">
+        <div>
+          <h1 className="view-title">History{runs && runs.length ? ` · ${runs.length} run${runs.length === 1 ? "" : "s"}` : ""}</h1>
+          <p className="view-sub">Past runs — open one to review its pipeline, or resume a paused run. Stalled runs are not executing and cost nothing.{runs && runs.length >= MAX_RUNS ? ` Showing the most recent ${MAX_RUNS}.` : ""}</p>
+        </div>
+        <button className="btn btn-sm btn-ghost" onClick={() => load()} disabled={refreshing}>
+          {refreshing ? "Refreshing…" : "↻ Refresh"}
+        </button>
       </header>
 
-      {error && <div className="card"><ErrorState error={error} /></div>}
+      {error && (
+        <div className="card">
+          <ErrorState error={error} />
+          <button className="btn btn-sm btn-primary" style={{ marginTop: 8 }} onClick={() => { setError(null); load(); }}>
+            Retry
+          </button>
+        </div>
+      )}
       {!error && runs === null && <div className="card"><Loading label="Loading runs…" /></div>}
       {!error && runs && runs.length === 0 && (
         <div className="card"><Empty icon="🕘" label="No runs yet — generate a quiz to see it here." /></div>
@@ -70,32 +95,35 @@ export default function History() {
             <tbody>
               {runs.map((r) => {
                 const s = presentStatus(r);
+                const stop = (fn) => (e) => { e.stopPropagation(); fn(); };
                 return (
-                  <tr key={r.run_id}>
+                  // The whole row opens the run — robust even if the action column is off-screen.
+                  <tr key={r.run_id} className="history-row" onClick={() => navigate(`/run/${r.run_id}`)}
+                      title="Open this run">
                     <td className="muted">{fmt(r.started_at)}</td>
-                    <td>{r.course}</td>
-                    <td>{r.session}</td>
+                    <td className="history-cell-wrap">{r.course}</td>
+                    <td className="history-cell-wrap">{r.session}</td>
                     <td>
                       <span className={"run-status run-status-" + s.cls} title={s.note}>
                         <span className="run-status-icon">{s.icon}</span> {s.label}
                       </span>
                       {s.note && <span className="run-status-note muted"> · {s.note}</span>}
                     </td>
-                    <td className="history-actions">
+                    <td className="history-actions" onClick={(e) => e.stopPropagation()}>
                       {isStalled(r) && (
                         <>
-                          <button className="btn btn-sm btn-primary" onClick={() => resume(r.run_id)}>Resume ▸</button>
-                          <button className="btn btn-sm btn-ghost" onClick={() => dismiss(r.run_id)}>Dismiss</button>
+                          <button className="btn btn-sm btn-primary" onClick={stop(() => resume(r.run_id))}>Resume ▸</button>
+                          <button className="btn btn-sm btn-ghost" onClick={stop(() => dismiss(r.run_id))}>Dismiss</button>
                         </>
                       )}
                       {r.status === "awaiting_human" && (
                         <>
-                          <button className="btn btn-sm btn-primary" onClick={() => navigate(`/run/${r.run_id}`)}>Open ▸</button>
-                          <button className="btn btn-sm btn-ghost" onClick={() => dismiss(r.run_id)}>Dismiss</button>
+                          <button className="btn btn-sm btn-primary" onClick={stop(() => navigate(`/run/${r.run_id}`))}>Open ▸</button>
+                          <button className="btn btn-sm btn-ghost" onClick={stop(() => dismiss(r.run_id))}>Dismiss</button>
                         </>
                       )}
                       {!isStalled(r) && r.status !== "awaiting_human" && (
-                        <Link className="btn btn-sm" to={withParams(`/run/${r.run_id}`, searchParams)}>Open ▸</Link>
+                        <Link className="btn btn-sm" to={withParams(`/run/${r.run_id}`, searchParams)} onClick={(e) => e.stopPropagation()}>Open ▸</Link>
                       )}
                     </td>
                   </tr>

@@ -29,6 +29,16 @@ const INTERVIEW_STAGES = [
   { key: "done", label: "Done" },
 ];
 
+// Content Audit (Feature 12): its own lane — gather → scan → verify → review → done. No split/variants.
+const AUDIT_STAGES = [
+  { key: "assemble", label: "Load" },
+  { key: "gather", label: "Gather" },
+  { key: "scan", label: "Scan" },
+  { key: "verify", label: "Verify" },
+  { key: "review", label: "Review" },
+  { key: "done", label: "Done" },
+];
+
 export function derivePipeline(events, workflow) {
   // Until the workflow resolves (reload) AND no events have arrived yet, show a neutral loading state —
   // never flash the classroom Split lane on a mock_interview run.
@@ -91,7 +101,57 @@ export function derivePipeline(events, workflow) {
   const isInterview = workflow === "mock_interview"
     || events.some((e) => (e.payload || {}).workflow === "mock_interview")
     || seen.has("outcomes") || seen.has("harvest") || seen.has("verify") || seen.has("interview_export");
+  // Content Audit (Feature 12): detect from the run's workflow OR its distinctive audit_* event nodes.
+  const isAudit = workflow === "content_audit"
+    || events.some((e) => String(e.node || "").startsWith("audit_"));
+  // The audit can run as a prerequisite gate INSIDE a generation run, so "in the audit phase" means
+  // audit events have arrived but generation hasn't started yet. Once a generation node appears, the
+  // run has left the audit phase (and the detailed generation graph should come back).
+  const genStarted = seen.has("split") || seen.has("question")
+    || seen.has("collected") || seen.has("critic");
+  const auditActive = isAudit && !genStarted;
   const noSplit = isPractice || isModule;
+
+  // ── Content Audit lane: self-contained stepper/now, returned early (no classroom stage logic). ──
+  if (auditActive) {
+    const auditGate = events.some((e) => e.node === "awaiting_human" && (e.payload || {}).gate === "audit");
+    const adone = completed && gateIdx <= termIdx;
+    const has = (n) => seen.has(n);
+    const past = (...ns) => ns.some((n) => has(n)) || auditGate || adone;
+    const ast = {
+      assemble: has("assemble") ? "done" : "active",
+      gather: past("audit_scan", "audit_verify", "audit_draft", "audit_export") ? "done"
+        : has("audit_gather") ? "active" : (has("assemble") ? "active" : "pending"),
+      scan: past("audit_verify", "audit_draft", "audit_export") ? "done"
+        : has("audit_scan") ? "active" : "pending",
+      verify: past("audit_draft", "audit_export") ? "done" : has("audit_verify") ? "active" : "pending",
+      review: adone ? "done" : auditGate ? "active" : "pending",
+      done: adone ? "done" : "pending",
+    };
+    const sum = events.map((e) => (e.node === "audit_draft" ? e.payload || {} : null))
+      .reverse().find(Boolean) || {};
+    const tally = sum.total
+      ? ` — ${sum.total} items · ${sum.suggested || 0} change suggested · ${sum.needs_review || 0} needs review`
+      : "";
+    const vp = events.map((e) => (e.node === "audit_verify" ? e.payload || {} : null)).reverse().find(Boolean) || {};
+    let anow;
+    if (errored) anow = "⚠ The audit hit an error.";
+    else if (adone) anow = `✓ Audit complete — report written${tally}.`;
+    else if (auditGate) anow = `✋ Review the audit findings${tally} — approve fixes to apply.`;
+    else if (has("audit_draft")) anow = "✍ Drafting suggested corrections for the flagged items…";
+    else if (has("audit_verify")) anow = `🔎 Verifying ${vp.entities ? vp.entities + " " : ""}flagged entities against live documentation…`;
+    else if (has("audit_scan")) anow = "🧪 Scanning the content for staleness…";
+    else if (has("audit_gather")) anow = "📦 Gathering the session's artifacts…";
+    else if (has("assemble")) anow = "📖 Loading the session…";
+    else anow = "Starting…";
+    return {
+      phase: adone ? "done" : "audit", inRubric: false, inVariants: false, now: anow,
+      stages: AUDIT_STAGES.map((s) => ({ ...s, status: ast[s.key] || "pending" })),
+      scored, flagged, vflagged, singleSet: false, emptySet: null,
+      isPractice: false, isModule: false, isInterview: false, isAudit: true,
+      variantGate: false, rubricGate: false,
+    };
+  }
 
   // Order-aware: a gate opened AFTER the last complete/export means the run is parked at a gate, not
   // done — so a stray/superseded mid-run `complete` (duplicate-driver bug) can't paint a false
@@ -212,5 +272,5 @@ export function derivePipeline(events, workflow) {
   // they let the UI tell "still generating/scoring" (pre-gate) apart from "exporting" (post-submit) so
   // the export step isn't mislabelled — for practice (exports after the rubric gate, no variants) as well
   // as classroom/module (export after the variants gate).
-  return { phase, inRubric, inVariants, now, stages, scored, flagged, vflagged, singleSet, emptySet, isPractice, isModule, isInterview: false, variantGate, rubricGate };
+  return { phase, inRubric, inVariants, now, stages, scored, flagged, vflagged, singleSet, emptySet, isPractice, isModule, isInterview: false, isAudit: false, variantGate, rubricGate };
 }

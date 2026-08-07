@@ -26,7 +26,7 @@ from backend.settings import settings
 
 router = APIRouter(prefix="/api/agent")
 
-WORKFLOWS = ("classroom_quiz", "mcq_practice", "module_quiz", "mock_interview")
+WORKFLOWS = ("classroom_quiz", "mcq_practice", "module_quiz", "mock_interview", "content_audit")
 
 # Server-side ceiling on how many runs /runs will return. The History page requests exactly this
 # many (mirrored as MAX_RUNS in frontend/src/lib/api.js) and tells the user when it's truncated, so
@@ -89,8 +89,10 @@ def run(body: RunBody, user: dict = Depends(require_user)):
         raise ApiError("course and session are required", "missing_params", 400)
     # Optional editable split gate (Feature C) — classroom only; ignored by other workflows.
     custom_split = bool(body.custom_split) and workflow == "classroom_quiz"
+    # Force-refresh the docs/evidence cache — content_audit only (Feature 12).
+    force_refresh = bool(body.force_refresh) and workflow == "content_audit"
     run_id = start_run(course, session, workflow, target_outcome_count=target_count,
-                       custom_split=custom_split, user_email=user["email"])
+                       custom_split=custom_split, force_refresh=force_refresh, user_email=user["email"])
     return {"run_id": run_id}
 
 

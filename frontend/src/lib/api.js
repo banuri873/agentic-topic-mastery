@@ -53,12 +53,12 @@ export const api = {
   // workflow: "classroom_quiz" (default) | "mcq_practice" (Feature 8). `targetCount` (Feature F,
   // multiple of 5; 0 = agent decides) sets the per-set (classroom) / total-pool (practice) size.
   // `customSplit` (Feature C, classroom only) opens the editable split gate.
-  startRun: (course, session, workflow = "classroom_quiz", targetCount = 0, customSplit = false) =>
+  startRun: (course, session, workflow = "classroom_quiz", targetCount = 0, customSplit = false, forceRefresh = false) =>
     fetch("/api/agent/run", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ course, session, workflow, target_outcome_count: targetCount,
-                             custom_split: customSplit }),
+                             custom_split: customSplit, force_refresh: forceRefresh }),
     }).then(j),
   // Module Quiz (Feature 9): merge several selected sessions; `moduleName` is the run/export identity.
   // `targetCount` (Feature F) sets the per-session question floor.

@@ -136,6 +136,20 @@ class QuizState(TypedDict, total=False):
     interview_queued: List[Dict[str, Any]]             # under-evidenced rows awaiting human review (Part 3)
     interview_decisions: Dict[str, Any]                # {row_id: {action: approve|edit|reject, ...}} (Part 3)
 
+    # ── Content Currency Audit (Feature 12) — a single-session, LINEAR workflow (no parallel set
+    # branches), so these are plain last-writer-wins (no reducers, like mock_interview).
+    audit_artifacts: List[Dict[str, Any]]              # gathered auditable items [{item_id, kind, ref, before, ...}]
+    audit_claims: List[Dict[str, Any]]                 # per-item extracted entities + staleness risk (scan output)
+    audit_entities: Dict[str, Any]                     # {entity: currency fact} established/reused this run
+    audit_findings: List[Dict[str, Any]]               # per-item judgment {status: correct|incorrect|uncertain, …}
+    audit_grades: Dict[str, Any]                        # {item_id: {agree, reason?, corrected_status?}} (reviewer)
+    audit_action: str                                  # reviewer choice at the gate: "refine" | "finish"
+    audit_refine_round: int                            # in-run re-judge rounds run (bounded)
+    audit_decisions: Dict[str, Any]                    # (legacy/dormant) accept/edit/reject for the replacement phase
+    audit_report_path: str                             # path to the written audit report (md)
+    audit_summary: Dict[str, Any]                      # {total, correct, incorrect, uncertain, graded, accuracy}
+    force_refresh: bool                                # bypass the docs/evidence cache this run (re-fetch all)
+
     status: str                                        # running | awaiting_human | done | error
 
 
