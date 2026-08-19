@@ -4,12 +4,12 @@
 
 ## 1. What we score — 39 checkpoints in 6 categories
 
-Defined once in `backend/domain/rubric_seed.py` and **seeded into memory** (`("rubric_checkpoints",)`) on first boot. **34 are per-question (29 text-only + 5 code-scoped), 5 are per-set.** Each checkpoint may carry an `applies_to_types` (Feature 7): the 5 code checkpoints apply **only to code question types**, so a text question is still scored on the 29 text-only per-question + 5 per-set and is unaffected. New checkpoints (Feature A/B): **1.11** "No Meta-References to the Source Material" and **1.12** "No Rote Fact or Table-Value Memorization" — backfilled into an already-seeded store by `ensure_rubric_checkpoints` (idempotent, by id).
+Defined once in `backend/domain/rubric_seed.py` and **seeded into memory** (`("rubric_checkpoints",)`) on first boot. **34 are per-question (29 text-only + 5 code-scoped), 5 are per-set.** Each checkpoint may carry an `applies_to_types` (Feature 7): the 5 code checkpoints apply **only to code question types**, so a text question is still scored on the 29 text-only per-question + 5 per-set and is unaffected. New checkpoints (Feature A/B): **1.11** "No Meta-References to the Source Material", **1.12** "No Rote Fact or Table-Value Memorization", **1.13** "Concise, Direct Stem — No Formulaic Persona Wrapper", and **1.14** "Premise Answerable Only From Stated Content" — backfilled into an already-seeded store by `ensure_rubric_checkpoints` (idempotent, by id).
 
 ### Per-question — base (29 checkpoints, 4 categories; apply to every question)
 | Category | Checkpoints | Max | Min to pass |
 |---|---|---|---|
-| **Question Text Quality** | 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12 | 11 | all met |
+| **Question Text Quality** | 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14 | 13 | all met |
 | **Options Quality** | 2.1–2.8 | 8 | all met |
 | **Correct Answer Validity** | 3.1–3.3 | 3 | all met |
 | **Pedagogy and Learning Value** | 5.1–5.5 | 5 | all met |
@@ -26,7 +26,7 @@ Applied only when the question's `QUESTION_TYPE` is a code type (`CODE_ANALYSIS`
 | **6.4** FIB single correct blank | `FIB_CODING` | exactly one `<InlineBlank>` at the tested token, correct fill |
 | **6.5** Error/fix tied to the LO | code MC | injected error arises only from violating the outcome; minimal fix |
 
-So an applicable max is **27** (text) · **30** (code-analysis MC: 27 + 6.1/6.2/6.5) · **31** (FIB: 27 + 6.1–6.4).
+So an applicable max is **29** (text) · **32** (code-analysis MC: 29 + 6.1/6.2/6.5) · **33** (FIB: 29 + 6.1–6.4).
 
 ### Per-set (5 checkpoints, 2 categories) — scored on the finished set/variant set
 | Category | Checkpoints | Max | Min to pass |

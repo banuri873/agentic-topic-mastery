@@ -21,10 +21,10 @@
 // 201
 { "run_id": "…" }
 ```
-Spawns one daemon thread (`run.start_run`) that drives the graph to the first gate. The `workflow` field selects the branch (`classroom_quiz` | `mcq_practice` | `module_quiz` | `mock_interview`); module_quiz takes `sessions[]` + `module_name` instead of a single `session` (`session = slugify(module_name)`). Optional `target_outcome_count` (Feature F — validated as 0 or a positive multiple of 5) and `custom_split` (Feature C — classroom only) are threaded into `QuizState`. No `set_name`/`params` field, no `/run-batch`, no group runs. `/exists` is keyed by `(course, session-or-module-slug, workflow)`.
+Spawns one daemon thread (`run.start_run`) that drives the graph to the first gate. The `workflow` field selects the branch (`classroom_quiz` | `mcq_practice` | `module_quiz` | `mock_interview` | `content_audit`); module_quiz takes `sessions[]` + `module_name` instead of a single `session` (`session = slugify(module_name)`). Optional `target_outcome_count` (Feature F — validated as 0 or a positive multiple of 5), `custom_split` (Feature C — classroom only), and `force_refresh` (Feature 12 — content_audit only; re-fetches the docs/evidence cache instead of reusing it) are threaded into `QuizState`. No `set_name`/`params` field, no `/run-batch`, no group runs. `/exists` is keyed by `(course, session-or-module-slug, workflow)`.
 
 ### GET `/stream/<run_id>` — SSE
-Replays the durable history (`agent_step_events`) then tails the live `RunBus`. Events: `assemble`, `split`, `set_plan`, `question`, `concept_check`/`refine`, `rubric_critic`, `variant_bases`, `variant`, `variant_critic`, `awaiting_human` (carries the gate discriminator + cards), `export`, `complete`, `error`.
+Replays the durable history (`agent_step_events`) then tails the live `RunBus`. Events: `assemble`, `split`, `set_plan`, `question`, `concept_check`/`refine`, `rubric_critic`, `variant_bases`, `variant`, `variant_critic`, `awaiting_human` (carries the gate discriminator + cards), `export`, `complete`, `error`. The `content_audit` workflow (Feature 12) emits its own node events: `audit_gather`, `audit_scan`, `audit_verify`, `audit_judge`, `audit_draft`, `audit_refine`, `audit_export` (plus `awaiting_human` at the audit gate).
 
 ### POST `/resume/<run_id>` — resume after a gate
 ```jsonc
@@ -73,7 +73,7 @@ One `data:` JSON per event (`id:` = `agent_step_events.id`). Key payloads:
 | `rubric_critic` | `qid`, `band`, `failed_checkpoints`, `pass` |
 | `variant_bases` | the approved bases (text + options + correct) |
 | `variant` / `variant_critic` | `base_question_keys`, `variant_type`, `band`, … |
-| `awaiting_human` | `gate: "split"|"outcomes"|"generation"|"rubric"|"variants"|"interview"`, the cards/payload (split: sections + per-set idx; outcomes: `{scope: outcomes[]}` + replan_round; variants adds `bases`/`set_scores`) |
+| `awaiting_human` | `gate: "split"|"outcomes"|"generation"|"rubric"|"variants"|"interview"|"audit"`, the cards/payload (split: sections + per-set idx; outcomes: `{scope: outcomes[]}` + replan_round; variants adds `bases`/`set_scores`; audit: findings + summary + refine round) |
 | `export` | exported paths + the band/summary counts |
 | `stopping` / `paused` / `cancelled` | reviewer stop (Feature 10): `intent`; `paused` is resumable, `cancelled` → `dismissed` |
 | `complete` / `error` | terminal status |

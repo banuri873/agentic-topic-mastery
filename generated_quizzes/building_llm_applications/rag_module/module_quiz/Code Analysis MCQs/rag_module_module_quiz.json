@@ -1,0 +1,1958 @@
+[
+  {
+    "question_key": "rag_q12_hf_embeddings_init_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The loop iterates over the dictionary items and appends only keys whose value is exactly True. The key \"provider\" has the string value \"HuggingFace\", which is not True, so it is skipped. Only \"free\" and \"privacy\" have the boolean value True, so the output is ['free', 'privacy'].",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print to the console?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Embeddings — Provider Selection",
+      "APPLY",
+      "apply_embedding_provider_selection",
+      "rag_q12_hf_embeddings_init_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "df2716b7-a9a9-408e-a1c2-6d73414bd955",
+        "wrong_answers": [
+          "['provider', 'free', 'privacy']",
+          "['HuggingFace', True, True]",
+          "['free']"
+        ],
+        "output": [
+          "['free', 'privacy']"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nproperties = {\n    \"provider\": \"HuggingFace\",\n    \"free\": True,\n    \"privacy\": True,\n}\nselected = []\nfor key, value in properties.items():\n    if value is True:\n        selected.append(key)\nprint(selected)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q12_hf_embeddings_init_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The loop checks each provider's attributes for both \"free\" and \"privacy\" being True. Only \"HuggingFace\" satisfies both conditions, so chosen is set to \"HuggingFace\" and the loop breaks. The code therefore prints HuggingFace.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints HuggingFace to the console. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Embeddings — Provider Selection",
+      "APPLY",
+      "apply_embedding_provider_selection",
+      "rag_q12_hf_embeddings_init_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "970cb065-f999-45f2-8716-70459da39b47",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "providers = {\n    \"OpenAI\": {\"free\": False, \"privacy\": False},\n    \"HuggingFace\": {\"free\": True, \"privacy\": True},\n    \"Cohere\": {\"free\": False, \"privacy\": False},\n    \"Google Vertex\": {\"free\": False, \"privacy\": False},\n}\nchosen = None\nfor name, attrs in providers.items():\n    if attrs[\"free\"] is True and attrs[\"privacy\"] is True:\n        chosen = name\n        break\nprint(chosen)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q12_hf_embeddings_init_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The reading material specifies that the correct HuggingFace model to use is \"sentence-transformers/all-mpnet-base-v2\". Using \"openai/text-embedding-3-small\" as the model_name points to an OpenAI model, which contradicts the choice of HuggingFace as the free, privacy-preserving provider. The import, parameter structure, and variable name are all valid.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to initialize a HuggingFace embedding model using the correct model name from LangChain. What is the error in the code?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Embeddings — Provider Selection",
+      "APPLY",
+      "apply_embedding_provider_selection",
+      "rag_q12_hf_embeddings_init_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "bc578963-2258-46d6-9c4e-ca0d0fb9e8c0",
+        "wrong_answers": [
+          "The import should be from langchain_community instead of langchain_huggingface",
+          "HuggingFaceEmbeddings requires an api_key parameter to authenticate",
+          "The variable name embedding_model should be named embeddings to match LangChain conventions"
+        ],
+        "output": [
+          "The model_name is set to an OpenAI model identifier instead of the HuggingFace model \"sentence-transformers/all-mpnet-base-v2\""
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"openai/text-embedding-3-small\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q12_hf_embeddings_init_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "\"voyage-2\" is the model identifier for Voyage AI, not HuggingFace. The reading material states that the correct HuggingFace model name is \"sentence-transformers/all-mpnet-base-v2\". Replacing the model_name string is the only change needed; the class, import, and structure are all correct for HuggingFace.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to initialize a free, privacy-preserving HuggingFace embedding model but contains an error. What is the minimal fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Embeddings — Provider Selection",
+      "APPLY",
+      "apply_embedding_provider_selection",
+      "rag_q12_hf_embeddings_init_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "0a0b3a95-a759-4876-97d8-b8c372130b3e",
+        "wrong_answers": [
+          "Replace HuggingFaceEmbeddings with HuggingFaceInferenceAPIEmbeddings",
+          "Replace the import source langchain_huggingface with langchain_community",
+          "Add an api_key parameter with a valid Voyage AI key"
+        ],
+        "output": [
+          "Replace \"voyage-2\" with \"sentence-transformers/all-mpnet-base-v2\""
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"voyage-2\"\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q12_hf_embeddings_init_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code imports HuggingFaceEmbeddings from langchain_huggingface and initializes it with the \"sentence-transformers/all-mpnet-base-v2\" model, which runs locally at no cost. It then calls embed_query to convert a text string into a numerical vector and prints the provider name alongside the vector's dimensionality. No cloud API, fine-tuning, or document loading is involved.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Embeddings — Provider Selection",
+      "APPLY",
+      "apply_embedding_provider_selection",
+      "rag_q12_hf_embeddings_init_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8ee09c79-ca69-4250-80c0-371955979152",
+        "wrong_answers": [
+          "It connects to the OpenAI API to generate embeddings for a query and stores the result in a ChromaDB vector store",
+          "It fine-tunes the sentence-transformers model on a sample query and saves the updated weights locally",
+          "It loads a PDF document, splits it into chunks, and creates embeddings for each chunk using a cloud-hosted provider"
+        ],
+        "output": [
+          "It initializes a free, locally-run HuggingFace embedding model and converts a sample query string into a numerical vector, then prints the provider name and the number of dimensions in that vector"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nsample_text = \"What are the key findings of this paper?\"\nvector = embedding_model.embed_query(sample_text)\nprint(f\"Provider: HuggingFace\")\nprint(f\"Vector dimensions: {len(vector)}\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q12_hf_embeddings_init_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The loop checks each provider dictionary for both \"free\" and \"privacy\" being True simultaneously. As soon as it finds the first match — HuggingFace — it assigns that provider's name to best_fit and calls break to exit the loop immediately. It does not collect multiple results, select the last item, or modify the list.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the for loop in the given code accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Embeddings — Provider Selection",
+      "APPLY",
+      "apply_embedding_provider_selection",
+      "rag_q12_hf_embeddings_init_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "3165e9f5-f0d8-4f5b-98a9-1ae0e781d059",
+        "wrong_answers": [
+          "It iterates through all provider options and collects every provider that is either free or privacy-preserving into a list",
+          "It iterates through all provider options and selects the last provider in the list regardless of its attributes",
+          "It iterates through all provider options and removes providers that are not free from the list"
+        ],
+        "output": [
+          "It iterates through all provider options and selects the first one that is both free and privacy-preserving, then stops the loop immediately"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "provider_options = [\n    {\"name\": \"OpenAI\", \"free\": False, \"privacy\": False},\n    {\"name\": \"HuggingFace\", \"free\": True, \"privacy\": True},\n    {\"name\": \"Cohere\", \"free\": False, \"privacy\": False},\n    {\"name\": \"Google Vertex\", \"free\": False, \"privacy\": False},\n]\nbest_fit = None\nfor option in provider_options:\n    if option[\"free\"] and option[\"privacy\"]:\n        best_fit = option[\"name\"]\n        break\nprint(f\"Selected provider: {best_fit}\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q12_hf_embeddings_init_ctxt",
+    "question_id": "aaa922db-c331-44fd-8fd6-96bcd9a860db",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Embeddings — Provider Selection",
+      "APPLY",
+      "apply_embedding_provider_selection",
+      "rag_q12_hf_embeddings_init_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "['HuggingFace', 'Ollama']"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "providers = [\"OpenAI\", \"Cohere\", \"HuggingFace\", \"Google Vertex\", \"Ollama\", \"Voyage AI\"]\nrag_provider_attributes = {\n    \"OpenAI\": {\"free\": False, \"privacy\": False},\n    \"Cohere\": {\"free\": False, \"privacy\": False},\n    \"HuggingFace\": {\"free\": True, \"privacy\": True},\n    \"Google Vertex\": {\"free\": False, \"privacy\": False},\n    \"Ollama\": {\"free\": True, \"privacy\": True},\n    \"Voyage AI\": {\"free\": False, \"privacy\": False},\n}\nsuitable = []\nfor p in providers:\n    attrs = rag_provider_attributes[p]\n    if attrs[\"free\"] and attrs[\"privacy\"]:\n        suitable.append(p)\nprint(suitable)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The loop checks each provider in the list against its attributes dictionary. Only \"HuggingFace\" and \"Ollama\" have both \"free\" and \"privacy\" set to True, so they are appended to the suitable list in the order they appear. The final print outputs ['HuggingFace', 'Ollama'].",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q12_hf_embeddings_init_cfib",
+    "question_id": "fb553f38-b6ab-454a-8415-6f454f16bafe",
+    "question_text": "What value should replace the blank so that the embedding model is correctly initialized with the HuggingFace model recommended in the DocuChat application?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Embeddings — Provider Selection",
+      "APPLY",
+      "apply_embedding_provider_selection",
+      "rag_q12_hf_embeddings_init_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "Embedding model initialized: sentence-transformers/all-mpnet-base-v2"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=<InlineBlank>\"sentence-transformers/all-mpnet-base-v2\"</InlineBlank>\n)\nprint(f\"Embedding model initialized: {embedding_model.model_name}\")",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The reading material explicitly states that the HuggingFace model used in the DocuChat RAG application is \"sentence-transformers/all-mpnet-base-v2\". Providing this string as the model_name argument correctly initializes the free, privacy-preserving embedding model, and the print statement then outputs its name.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q13_chromadb_config_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `embedding_function` parameter is assigned a valid `HuggingFaceEmbeddings` object, so `_embedding_function is not None` evaluates to `True`. The `collection_name` is set to `\"research_collection\"`, so that string is printed on the second line.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "explain_vector_store_configuration",
+      "rag_q13_chromadb_config_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "00bbc76c-a083-402d-adc5-75d207c7aacd",
+        "wrong_answers": [
+          "False\\nresearch_collection",
+          "True\\nchroma_langchain_db",
+          "None\\nresearch_collection"
+        ],
+        "output": [
+          "True\\nresearch_collection"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model,\n    persist_directory=\"./chroma_langchain_db\"\n)\nparams = {\n    \"has_embedding_function\": vector_store._embedding_function is not None,\n    \"collection\": vector_store._collection_name,\n}\nprint(params[\"has_embedding_function\"])\nprint(params[\"collection\"])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q13_chromadb_config_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "An `HuggingFaceEmbeddings` object is provided as the `embedding_function`, which gives the vector store the model it needs to convert text into numerical vectors. With this parameter present, the store can perform similarity search, so the statement is True.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code successfully initialises a ChromaDB vector store that is capable of converting text into vectors for similarity search. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "explain_vector_store_configuration",
+      "rag_q13_chromadb_config_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "34b3eedd-539c-4049-b21c-3faf4c19034f",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model,\n    persist_directory=\"./chroma_langchain_db\"\n)\nprint(type(vector_store).__name__)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q13_chromadb_config_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `embedding_function` parameter is missing. Without it, the vector store has no model to convert text or queries into numerical vectors, making similarity search impossible. This is the sole configuration error present in the snippet.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to configuring a ChromaDB vector store. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "explain_vector_store_configuration",
+      "rag_q13_chromadb_config_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8dff332e-a6ae-4e5d-a88b-4cd8e8d2fdba",
+        "wrong_answers": [
+          "The `collection_name` parameter is not a valid argument for `Chroma` and should be removed",
+          "The `persist_directory` path must be an absolute path, not a relative one",
+          "`add_documents` requires a keyword argument named `splits` instead of `documents`"
+        ],
+        "output": [
+          "No `embedding_function` is provided, so the store has no model to convert text into vectors for similarity search"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    persist_directory=\"./chroma_langchain_db\"\n)\ndocument_ids = vector_store.add_documents(documents=all_splits)\nprint(document_ids[:3])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q13_chromadb_config_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The only missing piece is the `embedding_function` parameter. Adding `embedding_function=embedding_model` inside the `Chroma(...)` call supplies the model that converts text into numerical vectors, enabling similarity search. No other change is needed.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has one error that prevents the vector store from performing similarity search. Which change is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "explain_vector_store_configuration",
+      "rag_q13_chromadb_config_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "458957d5-2ce4-4a33-ae3a-a62ef4884c35",
+        "wrong_answers": [
+          "Replace `persist_directory=\"./chroma_langchain_db\"` with `persist_directory=\"./db\"`",
+          "Change `collection_name=\"research_collection\"` to `collection_name=\"example_collection\"`",
+          "Replace `HuggingFaceEmbeddings` with `OpenAIEmbeddings` to enable vector conversion"
+        ],
+        "output": [
+          "Add `embedding_function=embedding_model` as a parameter inside the `Chroma(...)` call"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    persist_directory=\"./chroma_langchain_db\"\n)\ndocument_ids = vector_store.add_documents(documents=all_splits)\nprint(document_ids[:3])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q13_chromadb_config_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code sets up a `HuggingFaceEmbeddings` model to handle text-to-vector conversion, passes it as `embedding_function` to a `Chroma` vector store (which also receives a collection name and a local persistence path), adds the pre-split document chunks via `add_documents`, then retrieves and prints one sample embedding and the first three generated document IDs.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "explain_vector_store_configuration",
+      "rag_q13_chromadb_config_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "9cb09551-63bf-49b3-8a8c-61b9cb78d011",
+        "wrong_answers": [
+          "It fine-tunes a language model using the document chunks stored in `all_splits`",
+          "It splits a PDF document into chunks and saves the raw text to a local SQLite database without creating any embeddings",
+          "It queries an existing vector store for the top three most similar documents to a user question and prints the results"
+        ],
+        "output": [
+          "It initialises an embedding model, creates a persistent ChromaDB vector store configured to convert text into vectors, adds document chunks to it, and prints a sample entry along with the first three document IDs"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model,\n    persist_directory=\"./chroma_langchain_db\"\n)\ndocument_ids = vector_store.add_documents(documents=all_splits)\nsample = vector_store.get(limit=1, include=[\"embeddings\", \"documents\"])\nprint(sample)\nprint(document_ids[:3])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q13_chromadb_config_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The loop iterates over `retrieved_docs`, which are the chunks returned by `similarity_search`. For each chunk it appends the chunk's `metadata` (source information) and `page_content` (the actual text) to `docs_content`, building one combined string that is printed after the loop completes.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what does the `for` loop accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "explain_vector_store_configuration",
+      "rag_q13_chromadb_config_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e36acf2b-c7a8-4066-9044-06f010fabe45",
+        "wrong_answers": [
+          "It converts each retrieved document chunk into a numerical vector and stores it back in the vector store",
+          "It counts how many document chunks were retrieved and prints the total number",
+          "It removes duplicate chunks from the similarity search results before displaying them"
+        ],
+        "output": [
+          "It iterates over the retrieved document chunks and builds a single string that pairs each chunk's metadata with its text content"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model,\n    persist_directory=\"./chroma_langchain_db\"\n)\nretrieved_docs = vector_store.similarity_search(\"What is attention mechanism?\", k=3)\ndocs_content = \"\"\nfor doc in retrieved_docs:\n    docs_content += f\"Source: {doc.metadata}\\n\"\n    docs_content += f\"Content: {doc.page_content}\\n\\n\"\nprint(docs_content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q13_chromadb_config_ctxt",
+    "question_id": "f54c14eb-e181-4212-b13b-a695a7fc4ed2",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "explain_vector_store_configuration",
+      "rag_q13_chromadb_config_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "0"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nconfig = {\n    \"collection_name\": \"research_collection\",\n    \"embedding_function\": embedding_model,\n    \"persist_directory\": \"./chroma_langchain_db\"\n}\nmissing = [key for key in [\"collection_name\", \"embedding_function\", \"persist_directory\"] if config[key] is None]\nprint(len(missing))",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All three keys in `config` are assigned non-None values: `\"research_collection\"` is a string, `embedding_model` is a valid `HuggingFaceEmbeddings` object, and `\"./chroma_langchain_db\"` is a string. The list comprehension therefore finds no keys whose value is `None`, producing an empty list, and `len([])` is `0`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q13_chromadb_config_cfib",
+    "question_id": "c07c41eb-7598-437f-b74d-b8a20338d4fa",
+    "question_text": "What should replace the blank so that the ChromaDB vector store is configured with a model that converts text into numerical vectors, enabling similarity search?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "explain_vector_store_configuration",
+      "rag_q13_chromadb_config_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    <InlineBlank>embedding_function=embedding_model</InlineBlank>,\n    persist_directory=\"./chroma_langchain_db\"\n)\nprint(vector_store._embedding_function is not None)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Supplying `embedding_function=embedding_model` passes the `HuggingFaceEmbeddings` instance to the vector store, giving it the model needed to convert text into numerical vectors. As a result, `_embedding_function` is not `None`, so the print statement outputs `True`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q15_similarity_search_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The loop runs for range(3), appending \"chunk_0\", \"chunk_1\", and \"chunk_2\" to results. len(results) is therefore 3, so the printed output is \"Total chunks retrieved: 3\". This mirrors how k controls the exact number of chunks returned by similarity_search.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval — Similarity Search",
+      "APPLY",
+      "implementing_similarity_search",
+      "rag_q15_similarity_search_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "451a85ed-fa29-4a94-943a-6fb2e291eaaf",
+        "wrong_answers": [
+          "Total chunks retrieved: 2",
+          "Total chunks retrieved: 0",
+          "Total chunks retrieved: 1"
+        ],
+        "output": [
+          "Total chunks retrieved: 3"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "results = []\nk = 3\nfor i in range(k):\n    results.append(f\"chunk_{i}\")\nprint(f\"Total chunks retrieved: {len(results)}\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q15_similarity_search_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "mock_similarity_search returns a list of length k, and k is passed as 4. So len(retrieved) is 4, and the printed output is \"Number of results: 4\", not 2.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints \"Number of results: 2\" to the console. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval — Similarity Search",
+      "APPLY",
+      "implementing_similarity_search",
+      "rag_q15_similarity_search_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "3a57968a-60b2-4c22-aa90-457211401416",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def mock_similarity_search(query, k):\n    return [f\"doc_{i}\" for i in range(k)]\nretrieved = mock_similarity_search(\"What are transformers?\", k=4)\nprint(f\"Number of results: {len(retrieved)}\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q15_similarity_search_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The parameter k in similarity_search controls the number of top similar chunks returned. Without passing k=3, the function does not enforce retrieving exactly 3 chunks, violating the stated intent. The correct call should be vector_store.similarity_search(query, k=3).",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code is intended to retrieve the top 3 most semantically similar chunks from the vector store for a user query. What is the error in the code?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval — Similarity Search",
+      "APPLY",
+      "implementing_similarity_search",
+      "rag_q15_similarity_search_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "be99317a-4c79-4b36-8192-eab399a11a2b",
+        "wrong_answers": [
+          "The function should use vector_store.embed_query instead of similarity_search to find relevant chunks",
+          "docs_content should be a list, not a string, to hold multiple retrieved chunks",
+          "The for loop should iterate over range(retrieved_docs) instead of retrieved_docs directly"
+        ],
+        "output": [
+          "The function does not pass k=3 to similarity_search, so it will not control how many chunks are returned"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(query: str):\n    retrieved_docs = vector_store.similarity_search(query)\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc.metadata}\\n\"\n        docs_content += f\"Content: {doc.page_content}\\n\\n\"\n    return docs_content, retrieved_docs",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q15_similarity_search_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The parameter k in vector_store.similarity_search(query, k=...) directly controls how many top similar chunks are returned. Changing k=2 to k=5 is the single minimal change needed to retrieve exactly 5 chunks, as described in the reading material.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code is intended to retrieve exactly 5 semantically similar chunks from the vector store, but it does not behave as intended. Which is the minimal fix that corrects it?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval — Similarity Search",
+      "APPLY",
+      "implementing_similarity_search",
+      "rag_q15_similarity_search_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b90299e1-81da-4e12-a81f-2a7c893a6e1f",
+        "wrong_answers": [
+          "Add a second similarity_search call with k=3 and merge the results",
+          "Replace similarity_search with embed_query and pass k=5",
+          "Change the for loop to iterate only 5 times using range(5)"
+        ],
+        "output": [
+          "Change k=2 to k=5 in the similarity_search call"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(query: str):\n    retrieved_docs = vector_store.similarity_search(query, k=2)\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc.metadata}\\n\"\n        docs_content += f\"Content: {doc.page_content}\\n\\n\"\n    return docs_content, retrieved_docs",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q15_similarity_search_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The function calls similarity_search with the user query and k to retrieve the top k most semantically similar chunks. It then builds a combined string of each chunk's metadata and page content, returning both the combined text and the raw document objects for downstream use.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval — Similarity Search",
+      "APPLY",
+      "implementing_similarity_search",
+      "rag_q15_similarity_search_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "17022f5f-b5f1-4db7-8814-9b5c4a13bccf",
+        "wrong_answers": [
+          "It embeds the user query and stores it permanently in the vector store for future searches",
+          "It splits a document into k equal chunks and returns their metadata and page content",
+          "It scores every chunk in the vector store and prints the one with the highest cosine similarity to the query"
+        ],
+        "output": [
+          "It searches the vector store for the top k semantically similar chunks and returns their combined text content along with the document objects"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(query: str, k: int = 2):\n    retrieved_docs = vector_store.similarity_search(query, k=k)\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc.metadata}\\n\"\n        docs_content += f\"Content: {doc.page_content}\\n\\n\"\n    return docs_content, retrieved_docs",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q15_similarity_search_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The for loop iterates over each document in retrieved_docs, which are the top k chunks returned by similarity_search. For each document it appends the source metadata and page content to the docs_content string, building a single block of text that combines all retrieved chunk information.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the for loop in the given code accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval — Similarity Search",
+      "APPLY",
+      "implementing_similarity_search",
+      "rag_q15_similarity_search_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8ffabe5f-8e7e-43ab-8214-db84303d15d6",
+        "wrong_answers": [
+          "It re-ranks the retrieved documents by their cosine similarity score before returning them",
+          "It filters out retrieved documents whose page content is shorter than a minimum length",
+          "It converts each retrieved document into an embedding vector and stores it in docs_content"
+        ],
+        "output": [
+          "It iterates over each retrieved document and appends its metadata and page content to a single combined string"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(query: str, k: int = 2):\n    retrieved_docs = vector_store.similarity_search(query, k=k)\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc.metadata}\\n\"\n        docs_content += f\"Content: {doc.page_content}\\n\\n\"\n    return docs_content, retrieved_docs",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q15_similarity_search_ctxt",
+    "question_id": "476f9601-9052-468d-958e-3ac404188699",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval — Similarity Search",
+      "APPLY",
+      "implementing_similarity_search",
+      "rag_q15_similarity_search_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "3"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def mock_similarity_search(query, k):\n    return [f\"chunk_{i}\" for i in range(k)]\nk_value = 3\nresults = mock_similarity_search(\"What is attention?\", k=k_value)\nprint(len(results))",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "mock_similarity_search returns a list comprehension of length k. With k=3, it produces [\"chunk_0\", \"chunk_1\", \"chunk_2\"]. len(results) is therefore 3, which is what gets printed. This demonstrates that k directly controls the number of chunks returned by a similarity search.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q15_similarity_search_cfib",
+    "question_id": "0e69864d-dfe3-4ffe-9412-24cc968d89b4",
+    "question_text": "What value should replace the blank so that the similarity search retrieves exactly 4 semantically similar chunks from the vector store?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval — Similarity Search",
+      "APPLY",
+      "implementing_similarity_search",
+      "rag_q15_similarity_search_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "The function returns the content and document objects for the top 4 semantically similar chunks retrieved from the vector store."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(query: str):\n    retrieved_docs = vector_store.similarity_search(query, <InlineBlank>k=4</InlineBlank>)\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc.metadata}\\n\"\n        docs_content += f\"Content: {doc.page_content}\\n\\n\"\n    return docs_content, retrieved_docs",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The parameter k in similarity_search controls how many top similar chunks are returned. Passing k=4 instructs the vector store to find and return the 4 most semantically similar chunks to the query, which is the exact number required.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q16_retrieval_context_fn_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The function returns the original retrieved_docs object unchanged as the second return value. Since fake_docs is a Python list containing two dictionaries, type(source_docs).__name__ is \"list\" and len(source_docs) is 2, so the output is \"list\" on the first line and \"2\" on the second.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print when executed?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval and Generation",
+      "UNDERSTAND",
+      "understand_rag_trust_benefit",
+      "rag_q16_retrieval_context_fn_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "40ed7d0e-31e2-4f7f-b360-3a1fc30cbfe0",
+        "wrong_answers": [
+          "tuple\\n2",
+          "str\\n2",
+          "list\\n1"
+        ],
+        "output": [
+          "list\\n2"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(retrieved_docs):\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc['metadata']}\\n\"\n        docs_content += f\"Content: {doc['page_content']}\\n\\n\"\n    return docs_content, retrieved_docs\nfake_docs = [\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Transformers use attention.\"},\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 2}, \"page_content\": \"Encoders process input.\"},\n]\ncontext, source_docs = retrieve_context(fake_docs)\nprint(type(source_docs).__name__)\nprint(len(source_docs))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q16_retrieval_context_fn_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The first print statement evaluates len(context) > 0. Since docs_content is built by concatenating source and content strings for two documents, it is non-empty, so len(context) > 0 is True. The second print statement prints len(source_docs), which is 2 because fake_docs contains two items. The output is therefore \"True\" on the first line and \"2\" on the second — exactly two lines.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints exactly two lines, where the first line is the formatted context string and the second line is the number 2. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval and Generation",
+      "UNDERSTAND",
+      "understand_rag_trust_benefit",
+      "rag_q16_retrieval_context_fn_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "92afb8fa-0cc8-412e-8dc2-31c81e206506",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(retrieved_docs):\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc['metadata']}\\n\"\n        docs_content += f\"Content: {doc['page_content']}\\n\\n\"\n    return docs_content, retrieved_docs\nfake_docs = [\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Attention is all you need.\"},\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 3}, \"page_content\": \"Multi-head attention is used.\"},\n]\ncontext, source_docs = retrieve_context(fake_docs)\nprint(len(context) > 0)\nprint(len(source_docs))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q16_retrieval_context_fn_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The function returns only docs_content (a single string), not the original source document objects. When the caller tries to access result[1], it retrieves the second character of the string rather than a document object. Returning the raw source documents is essential so callers can display provenance information to users, which is the mechanism behind the RAG benefit of increased user trust.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to return both the formatted context string and the original source document objects so that callers can display the sources to users. What is the error in this implementation?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval and Generation",
+      "UNDERSTAND",
+      "understand_rag_trust_benefit",
+      "rag_q16_retrieval_context_fn_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e3e3cb3c-1cd1-49dd-b147-37514932ad57",
+        "wrong_answers": [
+          "The docs_content string is built incorrectly because it should use page_content before metadata in each iteration",
+          "The for loop should use enumerate to track index positions of each document",
+          "The function should convert docs_content to a list before returning it"
+        ],
+        "output": [
+          "The function only returns the formatted context string and omits the source document objects, so callers cannot access provenance data to show users where the answer came from"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(retrieved_docs):\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc['metadata']}\\n\"\n        docs_content += f\"Content: {doc['page_content']}\\n\\n\"\n    return docs_content\nfake_docs = [\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Attention is all you need.\"},\n]\nresult = retrieve_context(fake_docs)\nprint(result[1])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q16_retrieval_context_fn_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The only change needed is to return both the formatted context string and the original document objects together: return docs_content, retrieved_docs. This matches the intended unpacking on the caller side (context, source_docs = retrieve_context(fake_docs)) and gives callers access to the raw source documents so they can display provenance information to users, enabling the RAG trust benefit.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to allow callers to display source references to users, but the return statement prevents this. What is the minimal fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval and Generation",
+      "UNDERSTAND",
+      "understand_rag_trust_benefit",
+      "rag_q16_retrieval_context_fn_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8eecb341-8f40-4235-9717-7e2ea38c8b4c",
+        "wrong_answers": [
+          "Change the return statement to: return retrieved_docs, docs_content",
+          "Add a second parameter to the function signature to accept a separate list for source documents",
+          "Replace the for loop with a list comprehension that returns both content and metadata together"
+        ],
+        "output": [
+          "Change the return statement to: return docs_content, retrieved_docs"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(retrieved_docs):\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc['metadata']}\\n\"\n        docs_content += f\"Content: {doc['page_content']}\\n\\n\"\n    return docs_content\nfake_docs = [\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Attention is all you need.\"},\n]\ncontext, source_docs = retrieve_context(fake_docs)\nprint(source_docs[0][\"metadata\"])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q16_retrieval_context_fn_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The function iterates over already-retrieved documents, concatenates each document's metadata and page_content into a single formatted string (docs_content), and returns that string together with the original list of document objects. The formatted string is used as context for the LLM, while the returned document objects give callers the provenance data needed to show users where the answer came from.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval and Generation",
+      "UNDERSTAND",
+      "understand_rag_trust_benefit",
+      "rag_q16_retrieval_context_fn_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f2d2ecd7-33a9-4f34-acfd-4b3726f2689f",
+        "wrong_answers": [
+          "It searches a vector store for documents similar to a query and returns the top matching chunks ranked by similarity score",
+          "It converts each document's text into a numerical embedding and stores the embeddings alongside their metadata in a vector database",
+          "It splits a large document into smaller chunks and formats each chunk with its source metadata before passing them to an LLM"
+        ],
+        "output": [
+          "It builds a formatted string from retrieved document metadata and content, then returns both that string and the original document objects so callers have the context for the LLM and the provenance data for displaying sources to users"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(retrieved_docs):\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc['metadata']}\\n\"\n        docs_content += f\"Content: {doc['page_content']}\\n\\n\"\n    return docs_content, retrieved_docs\nfake_docs = [\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Transformers use attention.\"},\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 4}, \"page_content\": \"Encoders map input sequences.\"},\n]\ncontext, source_docs = retrieve_context(fake_docs)\nprint(type(context).__name__)\nprint(type(source_docs).__name__)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q16_retrieval_context_fn_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "For each doc in retrieved_docs, the loop appends a \"Source:\" line containing the document's metadata and a \"Content:\" line containing its page_content to docs_content. After two iterations the string contains two \"Source:\" labels, which is why the print statement outputs 2. The loop performs no filtering, ranking, or sentence-level splitting — it simply accumulates all metadata and content into one formatted string.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the for loop inside the given function accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval and Generation",
+      "UNDERSTAND",
+      "understand_rag_trust_benefit",
+      "rag_q16_retrieval_context_fn_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "2f3a6968-c5db-4a98-afd9-a328cada1fca",
+        "wrong_answers": [
+          "It filters the retrieved documents to keep only those whose metadata matches a specified source file, discarding unrelated chunks",
+          "It ranks the retrieved documents by their similarity scores and reorders them before building the context string",
+          "It splits each document's page_content into individual sentences and appends only the most relevant sentence per document to the context string"
+        ],
+        "output": [
+          "It iterates over each retrieved document and appends both its metadata and page content to a growing string, producing a single formatted block of text that combines all document sources and contents"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(retrieved_docs):\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc['metadata']}\\n\"\n        docs_content += f\"Content: {doc['page_content']}\\n\\n\"\n    return docs_content, retrieved_docs\nfake_docs = [\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Attention is all you need.\"},\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 2}, \"page_content\": \"Encoders process input tokens.\"},\n]\ncontext, source_docs = retrieve_context(fake_docs)\nprint(context.count(\"Source:\"))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q16_retrieval_context_fn_ctxt",
+    "question_id": "ec1a1579-4560-42e1-8707-bc7b2724d07e",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval and Generation",
+      "UNDERSTAND",
+      "understand_rag_trust_benefit",
+      "rag_q16_retrieval_context_fn_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "paper.pdf"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(retrieved_docs):\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc['metadata']}\\n\"\n        docs_content += f\"Content: {doc['page_content']}\\n\\n\"\n    return docs_content, retrieved_docs\nfake_docs = [\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Attention is all you need.\"},\n]\ncontext, source_docs = retrieve_context(fake_docs)\nprint(source_docs[0][\"metadata\"][\"source\"])",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The function returns the original retrieved_docs list unchanged as its second return value. source_docs therefore refers to the same list as fake_docs. Accessing source_docs[0][\"metadata\"][\"source\"] retrieves the value \"paper.pdf\" from the first document's metadata dictionary, which is what gets printed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q16_retrieval_context_fn_cfib",
+    "question_id": "f6b9721a-d2fc-433e-9fe4-e3330211ff29",
+    "question_text": "What should replace the blank so that the function returns both the formatted context string and the original source document objects, enabling callers to display provenance information to users?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Retrieval and Generation",
+      "UNDERSTAND",
+      "understand_rag_trust_benefit",
+      "rag_q16_retrieval_context_fn_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "2"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "def retrieve_context(retrieved_docs):\n    docs_content = \"\"\n    for doc in retrieved_docs:\n        docs_content += f\"Source: {doc['metadata']}\\n\"\n        docs_content += f\"Content: {doc['page_content']}\\n\\n\"\n    return docs_content, <InlineBlank>retrieved_docs</InlineBlank>\nfake_docs = [\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Attention is all you need.\"},\n    {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 2}, \"page_content\": \"Encoders process input tokens.\"},\n]\ncontext, source_docs = retrieve_context(fake_docs)\nprint(len(source_docs))",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Filling the blank with retrieved_docs makes the function return both the formatted string and the original list of document objects. The caller unpacks them into context and source_docs. Since fake_docs contains two documents, len(source_docs) is 2. Returning the raw document objects is what allows callers to access metadata and display source references to users, supporting the RAG benefit of increased user trust.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q17_llm_prompt_construction_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The messages list is constructed with the system message at index 0 and the user message at index 1. Accessing \"role\" from each prints \"system\" first, then \"user\".",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print when executed?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Generation — LLM Prompt Construction",
+      "ANALYZE",
+      "constructing_llm_prompt_with_context",
+      "rag_q17_llm_prompt_construction_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "75a6cc29-6141-4dc7-84f6-0d9b07f13c3e",
+        "wrong_answers": [
+          "user\\nsystem",
+          "system\\nsystem",
+          "assistant\\nuser"
+        ],
+        "output": [
+          "system\\nuser"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "context = \"Transformers use attention mechanisms to process sequences.\"\nsystem_message = f\"\"\"You are a helpful chatbot.\nUse only the following pieces of context to answer the question. Don't makeup any new information: {context} \"\"\"\nmessages = [\n    {\"role\": \"system\", \"content\": system_message},\n    {\"role\": \"user\", \"content\": \"What is a transformer?\"}\n]\nprint(messages[0][\"role\"])\nprint(messages[1][\"role\"])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q17_llm_prompt_construction_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "messages[0] holds the system message, so messages[0][\"role\"] evaluates to \"system\", not \"user\". The first line printed is \"system\".",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code prints \"user\" as the first line of output. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Generation — LLM Prompt Construction",
+      "ANALYZE",
+      "constructing_llm_prompt_with_context",
+      "rag_q17_llm_prompt_construction_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "49a31465-e286-4cc6-9a7e-4fd8218ea123",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "context = \"Attention mechanisms allow models to focus on relevant parts of input.\"\nsystem_message = f\"\"\"You are a helpful chatbot.\nUse only the following pieces of context to answer the question. Don't makeup any new information: {context} \"\"\"\nmessages = [\n    {\"role\": \"system\", \"content\": system_message},\n    {\"role\": \"user\", \"content\": \"What is attention?\"}\n]\nprint(messages[0][\"role\"])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q17_llm_prompt_construction_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "In the correct pattern, the message that instructs the LLM to use only the provided context must be assigned the \"system\" role. Placing it under \"user\" means the LLM treats it as a regular user turn and the system-level constraint grounding the response to the retrieved context is lost.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to constructing the LLM prompt with context. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Generation — LLM Prompt Construction",
+      "ANALYZE",
+      "constructing_llm_prompt_with_context",
+      "rag_q17_llm_prompt_construction_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "9f520d3e-bf18-4830-92c6-506cdcc2a71f",
+        "wrong_answers": [
+          "The context string is assigned to the wrong variable before being embedded in the f-string",
+          "The f-string uses curly braces around context, which causes a syntax error at runtime",
+          "The user query is missing from the system_message f-string, so the LLM cannot see the question"
+        ],
+        "output": [
+          "The system message is placed under the \"user\" role instead of the \"system\" role, so the LLM receives no system-level constraint"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "context = \"The encoder maps input sequences to continuous representations.\"\nsystem_message = f\"\"\"You are a helpful chatbot.\nUse only the following pieces of context to answer the question. Don't makeup any new information: {context} \"\"\"\nmessages = [\n    {\"role\": \"user\", \"content\": system_message},\n    {\"role\": \"user\", \"content\": \"What does the encoder do?\"}\n]",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q17_llm_prompt_construction_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The system_message (which embeds the retrieved context and the grounding instruction) must be the content of the \"system\" role entry, and the user's actual question must be the content of the \"user\" role entry. Swapping the content values between the two entries restores the correct prompt structure.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has an error in how the LLM prompt is constructed with context. Which minimal change fixes the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Generation — LLM Prompt Construction",
+      "ANALYZE",
+      "constructing_llm_prompt_with_context",
+      "rag_q17_llm_prompt_construction_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b052ffe4-4c4d-44cb-9cdd-a9271c047854",
+        "wrong_answers": [
+          "Remove the system message entry entirely and keep only the user message",
+          "Move the context variable assignment inside the messages list",
+          "Change the \"system\" role key to \"assistant\" and keep the content values as they are"
+        ],
+        "output": [
+          "Replace {\"role\": \"system\", \"content\": \"What does the decoder do?\"} with {\"role\": \"system\", \"content\": system_message} and replace {\"role\": \"user\", \"content\": system_message} with {\"role\": \"user\", \"content\": \"What does the decoder do?\"}"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "context = \"The decoder generates output sequences one token at a time.\"\nsystem_message = f\"\"\"You are a helpful chatbot.\nUse only the following pieces of context to answer the question. Don't makeup any new information: {context} \"\"\"\nmessages = [\n    {\"role\": \"system\", \"content\": \"What does the decoder do?\"},\n    {\"role\": \"user\", \"content\": system_message}\n]",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q17_llm_prompt_construction_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code builds the messages list used to invoke the LLM: the system message embeds the retrieved context with an instruction not to fabricate information, and the user message holds the query. The two print statements confirm there are 2 messages and that the first is the \"system\" role entry.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Generation — LLM Prompt Construction",
+      "ANALYZE",
+      "constructing_llm_prompt_with_context",
+      "rag_q17_llm_prompt_construction_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c5824926-72ad-4f46-9a13-4c58baed1f3b",
+        "wrong_answers": [
+          "It stores the retrieved context in a vector database and prepares it for similarity search",
+          "It splits the retrieved context into chunks and assigns each chunk to a separate message in the list",
+          "It initialises the LLM model with the retrieved context as its training data before invoking it"
+        ],
+        "output": [
+          "It constructs a two-message prompt that grounds the LLM in retrieved context via a system instruction and pairs it with the user query, then confirms the structure by printing the message count and the first role"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "context = \"Multi-head attention allows the model to jointly attend to information from different representation subspaces.\"\nsystem_message = f\"\"\"You are a helpful chatbot.\nUse only the following pieces of context to answer the question. Don't makeup any new information: {context} \"\"\"\nuser_query = \"What is multi-head attention?\"\nmessages = [\n    {\"role\": \"system\", \"content\": system_message},\n    {\"role\": \"user\", \"content\": user_query}\n]\nprint(len(messages))\nprint(messages[0][\"role\"])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q17_llm_prompt_construction_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The loop walks through each document in retrieved_docs, appending the document's metadata and page_content to docs_content. The accumulated string is then inserted into the system_message f-string so the LLM receives all retrieved context in one grounding instruction.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the for loop in the given code accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Generation — LLM Prompt Construction",
+      "ANALYZE",
+      "constructing_llm_prompt_with_context",
+      "rag_q17_llm_prompt_construction_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "ef27989d-1e6f-4084-b041-99e633141ce1",
+        "wrong_answers": [
+          "It filters retrieved documents to keep only those whose page number is greater than zero",
+          "It converts each retrieved document into a separate system message and appends all of them to the messages list",
+          "It counts the total number of tokens across all retrieved documents and stores the result in docs_content"
+        ],
+        "output": [
+          "It iterates over each retrieved document and concatenates its metadata and page content into a single context string that is then embedded in the system message"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "retrieved_docs = [\n    type(\"Doc\", (), {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 1}, \"page_content\": \"Attention is a mechanism that maps queries to values.\"})(),\n    type(\"Doc\", (), {\"metadata\": {\"source\": \"paper.pdf\", \"page\": 3}, \"page_content\": \"The encoder processes the full input sequence.\"})()\n]\ndocs_content = \"\"\nfor doc in retrieved_docs:\n    docs_content += f\"Source: {doc.metadata}\\n\"\n    docs_content += f\"Content: {doc.page_content}\\n\\n\"\nsystem_message = f\"\"\"You are a helpful chatbot.\nUse only the following pieces of context to answer the question. Don't makeup any new information: {docs_content} \"\"\"\nprint(len(system_message) > 0)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q17_llm_prompt_construction_ctxt",
+    "question_id": "e7aa88a9-ea0e-4a30-aaf0-f04be5d391ff",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Generation — LLM Prompt Construction",
+      "ANALYZE",
+      "constructing_llm_prompt_with_context",
+      "rag_q17_llm_prompt_construction_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "user\nWhat is positional encoding?"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "context = \"Positional encoding adds information about token positions to embeddings.\"\nsystem_message = f\"\"\"You are a helpful chatbot.\nUse only the following pieces of context to answer the question. Don't makeup any new information: {context} \"\"\"\nmessages = [\n    {\"role\": \"system\", \"content\": system_message},\n    {\"role\": \"user\", \"content\": \"What is positional encoding?\"}\n]\nprint(messages[1][\"role\"])\nprint(messages[1][\"content\"])",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "messages[1] is the user entry in the list. Printing messages[1][\"role\"] outputs \"user\" and printing messages[1][\"content\"] outputs the user query string \"What is positional encoding?\".",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q17_llm_prompt_construction_cfib",
+    "question_id": "68b8b3c6-f32f-4882-94fa-2f8194a4db47",
+    "question_text": "Complete the given code so that the system message is placed under the correct role, grounding the LLM in the retrieved context and preventing it from fabricating new information.",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Generation — LLM Prompt Construction",
+      "ANALYZE",
+      "constructing_llm_prompt_with_context",
+      "rag_q17_llm_prompt_construction_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "system"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "context = \"The transformer architecture relies on self-attention to model dependencies.\"\nsystem_message = f\"\"\"You are a helpful chatbot.\nUse only the following pieces of context to answer the question. Don't makeup any new information: {context} \"\"\"\nmessages = [\n    {\"role\": <InlineBlank>\"system\"</InlineBlank>, \"content\": system_message},\n    {\"role\": \"user\", \"content\": \"How does the transformer model dependencies?\"}\n]\nprint(messages[0][\"role\"])",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The system message that embeds the retrieved context and the no-fabrication instruction must be assigned the \"system\" role so the LLM treats it as a top-level constraint. Filling the blank with \"system\" makes messages[0][\"role\"] equal to \"system\", which is what the print statement outputs.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q19_vector_store_comparison_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Because no `persist_directory` argument is passed to `Chroma`, the `_persist_directory` attribute is `None`. The expression `vector_store._persist_directory is not None` therefore evaluates to `False`, which is what gets printed.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code print?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "understand_vector_store_persistence",
+      "rag_q19_vector_store_comparison_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "bea9b125-b06c-46b0-beec-9a366bfb322e",
+        "wrong_answers": [
+          "True",
+          "research_collection",
+          "None"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model\n)\nconfig = {\n    \"persisted\": vector_store._persist_directory is not None,\n    \"collection\": vector_store._collection.name\n}\nprint(config[\"persisted\"])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q19_vector_store_comparison_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `Chroma` initialisation here omits the `persist_directory` argument. Without it, ChromaDB stores the index only in memory. When the session ends, all embeddings are lost and must be recreated from scratch on the next run — nothing is written to disk.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code creates a ChromaDB vector store whose index will persist to disk and survive after the session ends. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "understand_vector_store_persistence",
+      "rag_q19_vector_store_comparison_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "faa84e9e-9f3c-40b7-a359-dd927c57cd96",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q19_vector_store_comparison_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The intent is to persist embeddings across sessions, but `persist_directory` is not provided. Without it, ChromaDB keeps the index only in memory, so all stored embeddings are lost once the session terminates. Adding `persist_directory=\"./chroma_langchain_db\"` would write the index to disk and fix the problem.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code is intended to build a persistent ChromaDB vector store so that embeddings survive across sessions. What is the error in the code?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "understand_vector_store_persistence",
+      "rag_q19_vector_store_comparison_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e61cbd1b-43c7-4b5e-bef7-e1f62c1bb098",
+        "wrong_answers": [
+          "The `collection_metadata` argument is not a valid parameter for `Chroma` and causes an error",
+          "`add_documents` must be called before `Chroma` is initialised, otherwise documents are not indexed",
+          "The `embedding_function` must be passed as a list when using HuggingFace embeddings with ChromaDB"
+        ],
+        "output": [
+          "The `persist_directory` argument is missing, so the index is stored only in memory and will be lost when the session ends"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model,\n    collection_metadata={\"hnsw:space\": \"cosine\"}\n)\ndocument_ids = vector_store.add_documents(documents=all_splits)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q19_vector_store_comparison_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The only missing piece is the `persist_directory` argument. Adding `persist_directory=\"./chroma_langchain_db\"` inside the `Chroma(...)` call instructs ChromaDB to write the index to that folder on disk, creating a `chroma.sqlite3` database file that persists across sessions. No other change is needed.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code is meant to create a ChromaDB vector store that saves its index to disk so embeddings are available in future sessions. What is the minimal fix to achieve this?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "understand_vector_store_persistence",
+      "rag_q19_vector_store_comparison_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e0aef407-c986-4b7b-af8a-193aa6dd2e37",
+        "wrong_answers": [
+          "Replace `HuggingFaceEmbeddings` with `OpenAIEmbeddings` so that embeddings are stored remotely",
+          "Call `vector_store.save()` after `add_documents` to trigger disk serialisation",
+          "Set `collection_name` to a file path so ChromaDB knows where to write the collection"
+        ],
+        "output": [
+          "Add `persist_directory=\"./chroma_langchain_db\"` as an argument inside the `Chroma(...)` call"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model\n)\ndocument_ids = vector_store.add_documents(documents=all_splits)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q19_vector_store_comparison_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code creates a `Chroma` vector store with a `persist_directory`, which means the index is saved to disk at `./chroma_langchain_db`. It then adds the document splits as embeddings via `add_documents`, retrieves one sample entry to confirm storage, and finally prints the first three generated document IDs.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "understand_vector_store_persistence",
+      "rag_q19_vector_store_comparison_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "d77f8b4f-e27e-4b8a-b1d8-24745c2ccf5c",
+        "wrong_answers": [
+          "It fine-tunes a HuggingFace language model on the document splits and saves the model weights to disk",
+          "It initialises an in-memory ChromaDB collection, adds document splits as embeddings, and prints the first three document IDs",
+          "It queries an existing ChromaDB collection for the three most similar documents to a user question and prints their IDs"
+        ],
+        "output": [
+          "It initialises a persistent ChromaDB vector store, stores embeddings of document splits to disk, and prints the first three document IDs"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model,\n    persist_directory=\"./chroma_langchain_db\"\n)\ndocument_ids = vector_store.add_documents(documents=all_splits)\nsample = vector_store.get(limit=1, include=[\"embeddings\", \"documents\"])\nprint(document_ids[:3])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q19_vector_store_comparison_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The `if persist_path:` condition evaluates whether `persist_path` holds a truthy (non-empty) string. If it does, the branch reports that the index will be persisted to disk at that path. If `persist_path` were `None` or an empty string, the `else` branch would warn that the index exists only in memory and will be lost when the session ends — directly illustrating the consequence of omitting `persist_directory`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the conditional block inside the given code determine?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "understand_vector_store_persistence",
+      "rag_q19_vector_store_comparison_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "44aea3e7-0533-4b5b-a1f2-9a183dde05a4",
+        "wrong_answers": [
+          "It checks whether the embedding model has been successfully loaded before allowing documents to be added",
+          "It verifies that the ChromaDB collection name is non-empty before initialising the vector store",
+          "It determines whether the similarity search method should use cosine or Euclidean distance based on the storage location"
+        ],
+        "output": [
+          "It checks whether `persist_path` is a truthy value to decide whether to report that the index will be saved to disk or exist only in memory"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\npersist_path = \"./chroma_langchain_db\"\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model,\n    persist_directory=persist_path\n)\nif persist_path:\n    print(\"Index will be saved to disk at: \" + persist_path)\nelse:\n    print(\"Index is in-memory only and will be lost when the session ends.\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "rag_q19_vector_store_comparison_ctxt",
+    "question_id": "3941efc9-a4ea-4744-8731-c10c3373fafa",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "understand_vector_store_persistence",
+      "rag_q19_vector_store_comparison_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "in-memory"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "persist_directory = None\nif persist_directory:\n    storage_mode = \"persistent\"\nelse:\n    storage_mode = \"in-memory\"\nprint(storage_mode)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`persist_directory` is set to `None`, which is falsy. The `if` condition therefore evaluates to `False`, so the `else` branch executes and assigns `\"in-memory\"` to `storage_mode`. That string is then printed. This mirrors the ChromaDB behaviour where omitting `persist_directory` results in a vector store that exists only in memory.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "rag_q19_vector_store_comparison_cfib",
+    "question_id": "b22febec-97f3-4176-a98c-1ea11f02580f",
+    "question_text": "What value should replace the blank so that the ChromaDB vector store saves its index to disk and the code prints \"Storage: persistent\"?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Retrieval-Augmented Generation",
+      "Vector Store Configuration",
+      "UNDERSTAND",
+      "understand_vector_store_persistence",
+      "rag_q19_vector_store_comparison_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "Storage: persistent"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain_chroma import Chroma\nfrom langchain_huggingface import HuggingFaceEmbeddings\nembedding_model = HuggingFaceEmbeddings(\n    model_name=\"sentence-transformers/all-mpnet-base-v2\"\n)\nvector_store = Chroma(\n    collection_name=\"research_collection\",\n    embedding_function=embedding_model,\n    persist_directory=<InlineBlank>\"./chroma_langchain_db\"</InlineBlank>\n)\nif vector_store._persist_directory:\n    print(\"Storage: persistent\")\nelse:\n    print(\"Storage: in-memory\")",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Passing `\"./chroma_langchain_db\"` as the `persist_directory` argument gives `vector_store._persist_directory` a truthy non-empty string value. The `if` condition therefore evaluates to `True`, and the code prints \"Storage: persistent\". Without this argument, `_persist_directory` would be `None`, the `else` branch would execute, and the index would exist only in memory.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

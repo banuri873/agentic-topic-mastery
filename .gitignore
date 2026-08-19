@@ -8,9 +8,9 @@ __pycache__/
 logs/
 *.log
 
-# Coding-question assets rescued from expiring presigned URLs (~46 MB of zips).
+# Local course-data dumps (~79 MB of large JSON exports; may contain production content).
 # Local archive only — copy elsewhere if this data needs to be durable.
-gen-ai-course-data/code-assets/
+gen-ai-course-data/
 
 # Database backups (contain production content)
 backup_*.dump

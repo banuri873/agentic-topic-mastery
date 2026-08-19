@@ -1,6 +1,6 @@
 # 01 — System Architecture (as-built)
 
-> Components, the LangGraph topology, the execution/parallelism model, SSE, and the run lifecycle — **as actually built** for the `classroom_quiz` workflow. Data shapes are in `02`; node logic in `05`; the API + React frontend in `07`. The `mcq_practice`, `module_quiz`, and `mock_interview` workflows are also built (`05`, `10`); they reuse this topology (the entry node forks on `state["workflow"]`).
+> Components, the LangGraph topology, the execution/parallelism model, SSE, and the run lifecycle — **as actually built** for the `classroom_quiz` workflow. Data shapes are in `02`; node logic in `05`; the API + React frontend in `07`. The `mcq_practice`, `module_quiz`, `mock_interview`, and `content_audit` workflows are also built (`05`, `10`); they reuse this topology (the entry node forks on `state["workflow"]` — `content_audit` forks to its own audit chain rather than the generate pipeline).
 
 ## 1. Components
 

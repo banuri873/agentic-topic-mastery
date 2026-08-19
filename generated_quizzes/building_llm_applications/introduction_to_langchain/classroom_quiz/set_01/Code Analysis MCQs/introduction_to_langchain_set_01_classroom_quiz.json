@@ -1,0 +1,980 @@
+[
+  {
+    "question_key": "lc_q6_installing_package_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the loop iterates over all three providers but the `if` condition is only satisfied when `p` equals `\"openai\"`. At that point, `\"langchain-\" + \"openai\"` evaluates to `\"langchain-openai\"`, which is the only string printed — demonstrating LangChain's `langchain-[provider-name]` package naming convention applied to the OpenAI provider.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet print when executed?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "Setting Up LangChain",
+      "Apply",
+      "Understand how to install LangChain provider packages using the correct naming convention",
+      "lc_q6_installing_package_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "f400dce4-1b4e-4837-bb3f-085a4d269a88",
+        "wrong_answers": [
+          "langchain-google-genai",
+          "langchain-anthropic",
+          "langchain-google-genai\\nlangchain-openai\\nlangchain-anthropic"
+        ],
+        "output": [
+          "langchain-openai"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "providers = [\"google-genai\", \"openai\", \"anthropic\"]\nfor p in providers:\n    if p == \"openai\":\n        print(\"langchain-\" + p)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q6_installing_package_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because LangChain's naming convention requires the prefix `langchain-` to come first, producing `langchain-anthropic`. The code reverses the order, concatenating the provider name first and appending `-langchain` at the end, which produces `anthropic-langchain` — a violation of the convention.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code correctly follows LangChain's `langchain-[provider-name]` package naming convention. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "Setting Up LangChain",
+      "Apply",
+      "Understand how to install LangChain provider packages using the correct naming convention",
+      "lc_q6_installing_package_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "3593d03b-9a83-4ed7-a585-803ad181a234",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "provider = \"anthropic\"\npackage_name = provider + \"-langchain\"\nprint(package_name)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q6_installing_package_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "LangChain's naming convention requires provider packages to be named \"langchain-[provider-name]\". The code omits the \"langchain-\" prefix, so the command becomes \"pip install -U google-genai\" instead of \"pip install -U langchain-google-genai\", which would install a different package entirely.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code attempts to build the correct pip install command for the Google Generative AI provider package using LangChain's naming convention, but it contains an error. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_langchain_provider_package_naming",
+      "lc_q6_installing_package_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "3a041128-ee0f-4212-bd56-0aca3782b9ad",
+        "wrong_answers": [
+          "The variable provider_name should be assigned \"genai-google\" to match the reversed naming convention",
+          "The -U flag is not a valid option for pip install commands",
+          "The string concatenation operator cannot be used to build pip install commands"
+        ],
+        "output": [
+          "The package name is missing the \"langchain-\" prefix, so the command installs the wrong package"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "provider_name = \"google-genai\"\ninstall_command = \"pip install -U \" + provider_name\nprint(install_command)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q6_installing_package_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "LangChain's convention is \"langchain-[provider-name]\", meaning \"langchain-\" must come first, followed by the provider name. The minimal fix is to reverse the concatenation order to \"langchain-\" + provider, which produces \"langchain-anthropic\". Changing the variable value or using an underscore would either over-modify the code or produce an incorrect package name.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to print the correctly named LangChain package for the Anthropic provider, but it violates LangChain's package naming convention. Which is the minimal fix that corrects it?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_langchain_provider_package_naming",
+      "lc_q6_installing_package_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "149d2b7f-9838-46cf-ae63-bb8f7f2f42c4",
+        "wrong_answers": [
+          "Change \"anthropic\" to \"langchain-anthropic\"",
+          "Change provider + \"-langchain\" to \"langchain_\" + provider",
+          "Change \"anthropic\" to \"Anthropic\" to match the official provider casing"
+        ],
+        "output": [
+          "Change provider + \"-langchain\" to \"langchain-\" + provider"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "provider = \"anthropic\"\npackage_name = provider + \"-langchain\"\nprint(package_name)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q6_installing_package_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The loop iterates over each provider name and prints a string that follows LangChain's \"langchain-[provider-name]\" naming convention, formatted as a pip install command. It only prints the commands — it does not execute them or interact with the environment.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_langchain_provider_package_naming",
+      "lc_q6_installing_package_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "bf15ecf0-4211-4a2e-91c9-8185c817485c",
+        "wrong_answers": [
+          "It prints the names of all LLM providers that LangChain supports",
+          "It installs all listed LangChain provider packages into the current environment",
+          "It checks whether each LangChain provider package is already installed"
+        ],
+        "output": [
+          "It prints the correctly formatted pip install command for each provider's LangChain package"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "providers = [\"google-genai\", \"openai\", \"anthropic\", \"groq\"]\nfor provider in providers:\n    print(\"!pip install -U langchain-\" + provider)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q6_installing_package_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The conditional checks whether the package name starts with \"langchain-\", which is the prefix defined by LangChain's naming convention. If it does, the code slices off the prefix to extract the provider name (\"google-genai\") and prints it. If not, it signals the name does not follow the convention.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the conditional inside the given code snippet do?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_langchain_provider_package_naming",
+      "lc_q6_installing_package_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "2ee2ff22-d94a-49e3-9b96-ee07c78543df",
+        "wrong_answers": [
+          "It checks whether the package name ends with a known provider name and prints the full package name",
+          "It confirms that the package is installed and retrieves its version number",
+          "It validates that the provider name contains only lowercase letters and hyphens"
+        ],
+        "output": [
+          "It verifies that the package name follows the \"langchain-[provider-name]\" convention and extracts the provider name from it"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "requested_package = \"langchain-google-genai\"\nif requested_package.startswith(\"langchain-\"):\n    provider = requested_package[len(\"langchain-\"):]\n    print(\"Provider identified: \" + provider)\nelse:\n    print(\"Not a LangChain provider package\")",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q6_installing_package_ctxt",
+    "question_id": "60b5f14e-bcdf-4726-adf2-f869f93f95fd",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_langchain_provider_package_naming",
+      "lc_q6_installing_package_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "langchain-groq\nlangchain-openai"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "prefix = \"langchain-\"\nproviders = [\"groq\", \"openai\"]\nfor p in providers:\n    print(prefix + p)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The loop iterates over the two provider names \"groq\" and \"openai\". In each iteration it concatenates the prefix \"langchain-\" with the provider name, following LangChain's \"langchain-[provider-name]\" convention, and prints the result. This produces \"langchain-groq\" on the first iteration and \"langchain-openai\" on the second.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_q6_installing_package_cfib",
+    "question_id": "15273b79-df8e-4535-85d0-8112fccef1be",
+    "question_text": "What should replace the blank so that the code prints the correctly named LangChain package for the Anthropic provider, following LangChain's \"langchain-[provider-name]\" naming convention?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_langchain_provider_package_naming",
+      "lc_q6_installing_package_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "langchain-anthropic"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "provider = \"anthropic\"\npackage_name = <InlineBlank>langchain-</InlineBlank> + provider\nprint(package_name)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain's naming convention requires provider packages to be prefixed with \"langchain-\" followed by the provider name. Filling the blank with \"langchain-\" causes the concatenation to produce \"langchain-anthropic\", which is the correctly named package for the Anthropic provider.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_q8_init_chat_model_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Splitting \"google_genai:gemini-2.5-flash\" on \":\" produces a list [\"google_genai\", \"gemini-2.5-flash\"]. parts[0] is \"google_genai\" (the provider identifier) and parts[1] is \"gemini-2.5-flash\" (the model name), so those two strings are printed on separate lines.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet print when executed?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_init_chat_model_parameters",
+      "lc_q8_init_chat_model_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "3c67da2d-26e3-4196-a23c-e56bacec133c",
+        "wrong_answers": [
+          "google_genai:gemini-2.5-flash\n        google_genai:gemini-2.5-flash",
+          "llm_provider_name\n        model-name",
+          "gemini-2.5-flash\n        google_genai"
+        ],
+        "output": [
+          "google_genai\n        gemini-2.5-flash"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "model_string = \"google_genai:gemini-2.5-flash\"\nparts = model_string.split(\":\")\nprint(parts[0])\nprint(parts[1])",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q8_init_chat_model_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The string \"google_genai/gemini-2.5-flash\" uses a forward slash as the separator, which does not follow the required \"llm_provider_name:model-name\" syntax. The correct format uses a colon, as in \"google_genai:gemini-2.5-flash\", so this initialization does not conform to the specified convention.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code correctly initializes a chat model by specifying both the provider as \"google_genai\" and the model as \"gemini-2.5-flash\" using the required \"llm_provider_name:model-name\" format. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_init_chat_model_parameters",
+      "lc_q8_init_chat_model_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "fa4b2c9e-43dd-4c8e-bcef-8a121718427e",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"my_api_key\"\nmodel = init_chat_model(\n    \"google_genai/gemini-2.5-flash\",\n    api_key=api_key,\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q8_init_chat_model_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The init_chat_model function expects a string in the format \"llm_provider_name:model-name\", such as \"google_genai:gemini-2.5-flash\". Passing only \"gemini-2.5-flash\" omits the provider identifier \"google_genai\", which is required to tell LangChain which provider to use alongside the model name.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains an error related to how the model is initialized. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_init_chat_model_parameters",
+      "lc_q8_init_chat_model_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "de5db023-f163-4cf6-964f-2328e78afe73",
+        "wrong_answers": [
+          "The api_key parameter is passed as a keyword argument instead of a positional argument",
+          "The init_chat_model function is imported from the wrong module",
+          "The variable name model is reserved and cannot be used to store the initialized chat model"
+        ],
+        "output": [
+          "The string passed to init_chat_model omits the LLM provider name, so the required \"llm_provider_name:model-name\" format is not followed"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"my_api_key\"\nmodel = init_chat_model(\n    \"gemini-2.5-flash\",\n    api_key=api_key,\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q8_init_chat_model_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The init_chat_model function requires the first argument to follow the \"llm_provider_name:model-name\" format. The current code passes only the provider name \"google_genai\" without a model name. The minimal fix is to replace it with \"google_genai:gemini-2.5-flash\", which correctly combines the provider identifier and the model name using a colon separator.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has an error in how the model identifier is specified. Which change is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_init_chat_model_parameters",
+      "lc_q8_init_chat_model_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "17ab1c85-59d6-496e-9f2d-8a5bb8df3556",
+        "wrong_answers": [
+          "Replace \"google_genai\" with \"gemini-2.5-flash\" so that only the model name is passed as the identifier",
+          "Add a separate model parameter set to \"gemini-2.5-flash\" while keeping \"google_genai\" as the first argument",
+          "Replace \"google_genai\" with \"google_genai/gemini-2.5-flash\" to separate the provider and model with a forward slash"
+        ],
+        "output": [
+          "Replace \"google_genai\" with \"google_genai:gemini-2.5-flash\" to include both the provider name and the model name in the required format"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"my_api_key\"\nmodel = init_chat_model(\n    \"google_genai\",\n    api_key=api_key,\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q8_init_chat_model_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The snippet retrieves the Gemini API key from Colab Secrets, uses init_chat_model with the \"google_genai:gemini-2.5-flash\" identifier to initialize the chat model, then calls model.invoke() with a single string message to send a request to the model, and finally prints the response — covering the complete flow described in the reading material.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_init_chat_model_parameters",
+      "lc_q8_init_chat_model_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "7f1cc029-206b-421c-ab20-b322dc974a9f",
+        "wrong_answers": [
+          "It installs the langchain-google-genai package and verifies the API key is valid before making any requests",
+          "It defines a reusable function that accepts any user message and returns a formatted response from a configurable LLM provider",
+          "It connects to the Google Colab environment to stream multiple messages to the Gemini model and logs each response to a file"
+        ],
+        "output": [
+          "It securely retrieves the API key, initializes the Gemini chat model via LangChain using the provider and model identifier, sends a single message to the model, and prints the response"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nfrom langchain.chat_models import init_chat_model\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q8_init_chat_model_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The condition evaluates whether the f-string \"{provider}:{model_name}\" contains a colon. Since the colon is always present when both provider and model_name are combined with \":\", the condition is True and model_string is set to \"google_genai:gemini-2.5-flash\" — the correct \"llm_provider_name:model-name\" format required by init_chat_model. The else branch would only be reached if the colon were somehow absent, falling back to just the model name.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what does the conditional block determine?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_init_chat_model_parameters",
+      "lc_q8_init_chat_model_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "265df141-f6d3-4082-abd7-0be6bc240002",
+        "wrong_answers": [
+          "It checks whether the api_key contains a colon character, and if so, splits it into provider and model components before initializing",
+          "It verifies that the provider variable is non-empty before appending the model name, defaulting to model_name alone if provider is missing",
+          "It determines whether the model supports tool calling by inspecting the colon separator, and selects the appropriate initialization path accordingly"
+        ],
+        "output": [
+          "It checks whether the combined string \"provider:model_name\" contains a colon, and if so, uses the full \"llm_provider_name:model-name\" formatted string; otherwise it falls back to using only the model name"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nprovider = \"google_genai\"\nmodel_name = \"gemini-2.5-flash\"\napi_key = \"my_api_key\"\nif \":\" in f\"{provider}:{model_name}\":\n    model_string = f\"{provider}:{model_name}\"\nelse:\n    model_string = model_name\nmodel = init_chat_model(\n    model_string,\n    api_key=api_key,\n)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q8_init_chat_model_ctxt",
+    "question_id": "ab431fcb-41fe-4170-9a89-e7377d43fa84",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_init_chat_model_parameters",
+      "lc_q8_init_chat_model_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "Provider: google_genai, Model: gemini-2.5-flash"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "model_string = \"google_genai:gemini-2.5-flash\"\nseparator = \":\"\nparts = model_string.split(separator)\nprovider = parts[0]\nmodel_name = parts[1]\nprint(f\"Provider: {provider}, Model: {model_name}\")",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Splitting \"google_genai:gemini-2.5-flash\" on \":\" yields [\"google_genai\", \"gemini-2.5-flash\"]. parts[0] is assigned to provider as \"google_genai\" and parts[1] is assigned to model_name as \"gemini-2.5-flash\". The f-string formats these into \"Provider: google_genai, Model: gemini-2.5-flash\", which is what gets printed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_q8_init_chat_model_cfib",
+    "question_id": "5edd5504-e8fe-4db2-a633-f9ca09d35af1",
+    "question_text": "Complete the given code so that init_chat_model is called with the correct argument that specifies both the LLM provider and the model name in the required format, enabling the model to be initialized and a request to be made successfully.",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_init_chat_model_parameters",
+      "lc_q8_init_chat_model_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "Initialized provider: google_genai\nInitialized model: gemini-2.5-flash"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"my_api_key\"\nmodel = init_chat_model(\n    <InlineBlank>\"google_genai:gemini-2.5-flash\"</InlineBlank>,\n    api_key=api_key,\n)\nmodel_id = \"google_genai:gemini-2.5-flash\"\nparts = model_id.split(\":\")\nprint(f\"Initialized provider: {parts[0]}\")\nprint(f\"Initialized model: {parts[1]}\")",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The init_chat_model function requires the first argument to follow the \"llm_provider_name:model-name\" format. Filling the blank with \"google_genai:gemini-2.5-flash\" correctly identifies \"google_genai\" as the provider and \"gemini-2.5-flash\" as the model. The subsequent split and print statements then confirm the two components, producing the shown output.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_q9_invoke_model_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`model.invoke()` sends the message to the model and returns the model's response object, which is stored in `response`. Calling `print(response)` then outputs the string representation of that response object.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What is printed when the given code snippet is executed, assuming `model.invoke()` returns a response object whose string representation is `\"AI Agents are autonomous systems...\"`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_invoke_method_behavior",
+      "lc_q9_invoke_model_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "bb4dee5f-c3f1-447d-b9ea-dcd3fd2966f7",
+        "wrong_answers": [
+          "Nothing is printed; `invoke()` does not return a value",
+          "The string `\"What are AI Agents?\"` is printed back to the console",
+          "The HTTP status code of the API call is printed"
+        ],
+        "output": [
+          "The model's response object, whose string representation is `\"AI Agents are autonomous systems...\"`, is printed"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"test-api-key\"\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q9_invoke_model_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "LangChain's `invoke()` method accepts either a single message (such as a plain string) or a list of messages as its argument, so passing `\"What are AI Agents?\"` directly is a valid call.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, passing a plain string directly to `model.invoke()` is a valid way to make a request to the model.",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_invoke_method_behavior",
+      "lc_q9_invoke_model_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c5bf5d5b-4b46-4032-b506-272a33ee7c4a",
+        "wrong_answers": [
+          "False"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"test-api-key\"\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q9_invoke_model_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "LangChain requires using the `invoke()` method to make a request to the model. Calling `model(...)` directly, without `invoke()`, does not follow the correct interface for sending a message and retrieving the model's response.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to how a request is made to the model. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_invoke_method_behavior",
+      "lc_q9_invoke_model_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8ae85c62-7ada-45b6-91a7-35485a13a8bf",
+        "wrong_answers": [
+          "The model is initialized with the wrong provider string format",
+          "`print(response)` should be replaced with `print(response.text)` to display the output",
+          "The `api_key` parameter is passed incorrectly to `init_chat_model`"
+        ],
+        "output": [
+          "The model is called directly as a function instead of using the `invoke()` method to make the request"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"test-api-key\"\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q9_invoke_model_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "LangChain provides the `invoke()` method to make a request to the model. The code incorrectly uses `model.send()`, which is not the correct method. The minimal fix is to replace `.send()` with `.invoke()`, keeping the argument unchanged.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code has an error in how the model request is made. Which change is the minimal fix to make the code work correctly?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_invoke_method_behavior",
+      "lc_q9_invoke_model_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "d764f42b-91d1-4ba3-a94b-4556a13a3ebc",
+        "wrong_answers": [
+          "Replace `model.send(\"What are AI Agents?\")` with `model.run([\"What are AI Agents?\"])`",
+          "Replace `model.send(\"What are AI Agents?\")` with `model.request(prompt=\"What are AI Agents?\")`",
+          "Replace `print(response)` with `print(model.output)`"
+        ],
+        "output": [
+          "Replace `model.send(\"What are AI Agents?\")` with `model.invoke(\"What are AI Agents?\")`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"test-api-key\"\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.send(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q9_invoke_model_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The snippet imports `init_chat_model` from LangChain, uses it to initialize a Gemini 2.5 Flash model with an API key, then calls `model.invoke()` with a single string message to send a request to the model, and finally prints the returned response object.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_invoke_method_behavior",
+      "lc_q9_invoke_model_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "5c3eb44e-c751-4315-9461-2fcbc8f9308f",
+        "wrong_answers": [
+          "It installs the LangChain package and configures the Gemini provider settings",
+          "It defines a reusable prompt template and registers it with the Gemini model for future requests",
+          "It authenticates with the Gemini API and retrieves the list of available models"
+        ],
+        "output": [
+          "It initializes a Gemini chat model using LangChain, sends a single message to it via `invoke()`, and prints the model's response"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"test-api-key\"\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.invoke(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q9_invoke_model_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "LangChain's `invoke()` method accepts either a single message or a list of messages as its argument. Here, `messages` is a list of two strings, and passing it to `invoke()` sends those messages to the model as the input for the request, after which the response is stored in `response`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what is the role of the argument passed to `model.invoke()`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_invoke_method_behavior",
+      "lc_q9_invoke_model_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "aac33285-d5e9-4d71-adbd-a523f93774a9",
+        "wrong_answers": [
+          "It specifies the name of the model configuration to load before making the request",
+          "It sets the maximum number of tokens the model is allowed to return in its response",
+          "It passes authentication credentials to verify the API key before the request is sent"
+        ],
+        "output": [
+          "It provides a list of messages that `invoke()` sends to the model as the input for the request"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"test-api-key\"\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nmessages = [\"What are AI Agents?\", \"Explain in simple terms.\"]\nresponse = model.invoke(messages)\nprint(response)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_q9_invoke_model_ctxt",
+    "question_id": "ac7ec60d-c7de-4d63-ade4-8d5ab5aef377",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_invoke_method_behavior",
+      "lc_q9_invoke_model_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "a single message or a list of messages\nthe model's response"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "method_name = \"invoke\"\nif method_name == \"invoke\":\n    accepts = \"a single message or a list of messages\"\n    returns = \"the model's response\"\nelse:\n    accepts = \"only a dictionary\"\n    returns = \"an HTTP status code\"\nprint(accepts)\nprint(returns)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The variable `method_name` is set to `\"invoke\"`, so the `if` branch executes, assigning `\"a single message or a list of messages\"` to `accepts` and `\"the model's response\"` to `returns`. Both are then printed on separate lines.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_q9_invoke_model_cfib",
+    "question_id": "581155c7-1362-4120-9cf1-525dde77bffc",
+    "question_text": "Complete the given code so that it correctly sends a request to the initialized model and stores the result, causing the final print statement to output the model's response.",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "Introduction to LangChain",
+      "LangChain Models",
+      "UNDERSTAND",
+      "understand_invoke_method_behavior",
+      "lc_q9_invoke_model_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "The model's response object for the query \"What are AI Agents?\" is printed to the console."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\napi_key = \"test-api-key\"\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=api_key,\n)\nresponse = model.<InlineBlank>invoke</InlineBlank>(\"What are AI Agents?\")\nprint(response)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain provides the `invoke()` method to make a request to the model with a single message or a list of messages. Filling the blank with `invoke` makes the call `model.invoke(\"What are AI Agents?\")`, which sends the message to the model and stores the returned response in `response`, which is then printed.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

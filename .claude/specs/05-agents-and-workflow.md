@@ -1,6 +1,6 @@
 # 05 — Agent Nodes & Workflow (as-built)
 
-> The `classroom_quiz` workflow end-to-end and each node's contract (state read → delta returned → prompt → SSE). Topology is in `01 §3`; data shapes in `02`; rubric in `04`; the full deep-dive (prompts, gates, learning demo) in `06`. The `mcq_practice` workflow is **built** (§2.5, Feature 8); the `module_quiz` workflow is **built** (§2.6, Feature 9).
+> The `classroom_quiz` workflow end-to-end and each node's contract (state read → delta returned → prompt → SSE). Topology is in `01 §3`; data shapes in `02`; rubric in `04`; the full deep-dive (prompts, gates, learning demo) in `06`. The `mcq_practice` workflow is **built** (§2.5, Feature 8); the `module_quiz` workflow is **built** (§2.6, Feature 9); the `mock_interview` workflow is **built** (Feature 11, see `10`); the `content_audit` workflow is **built** (Feature 12 — audits a session's content for currency against live docs; forks to its own `gather_artifacts → scan_claims → verify_sources → judge_items → draft_fixes → audit_gate ⟲ refine_judgments → finalize_audit` chain).
 
 ## 1. The one built workflow — `classroom_quiz`
 
@@ -12,7 +12,7 @@ assemble → split → ⟨Send⟩ process_set ×2  (set_a, set_b)
 ```
 One session in → **Set 1 / Set 2** processed in parallel → each approved base question + its **typed variants** → portal files per set. Three mandatory human gates. All scored by the **one rubric** (39 checkpoints; `04`). **Feature 7:** in a coding session each base is classified — code-related bases get a **code variant set** (prompt 15, in the session's language), conceptual bases get the **text variant set** (prompt 11, 9 types incl. `match`); a non-coding session is unchanged.
 
-## 2. The 23 prompts (`backend/agent/prompts/`)
+## 2. The 28 prompts (`backend/agent/prompts/`)
 
 Two models: **critic** (`get_critic_llm`, temp 0.0) for stable verdicts; **author** (`get_llm`, temp 0.4) for generation/rewrites. The author is `anthropic/claude-sonnet-4.6`; the critic is a stronger `anthropic/claude-opus-4.5` (settings.py defaults) — both via OpenRouter.
 
@@ -39,6 +39,10 @@ Two models: **critic** (`get_critic_llm`, temp 0.0) for stable verdicts; **autho
 | 19 | `module_generate` | generate_module (Feature 9) | author | `{reading_material, learning_outcomes, question_count, feedback_rules}` → assessment-level `Question[]` (apply/analyze/evaluate) |
 | 20–22 | `interview_outcomes` / `interview_harvest` / `interview_verify` | mock_interview (Feature 11) | critic | harvest + verify REAL interview questions (never generated) |
 | 23 | `replan_outcomes` | replan_outcomes (Feature F.2) | critic | `{note, count_directive, current_outcomes, content}` → `_PlanResult{outcomes[]}` (reviewer-driven re-plan) |
+| 24–25 | `audit_scan` / `audit_verify` | content_audit — scan_claims / verify_sources (Feature 12) | critic | flag checkable entities + staleness risk per item → per-entity currency verdict (`current`/`deprecated`/`uncertain`) grounded in cited docs |
+| 27–29 | `audit_judge` / `audit_lesson_distill` / `audit_rewrite` | content_audit — judge_items / refine_judgments / draft_fixes (Feature 12) | critic · author | per-item **Correct / Incorrect (+reason) / Uncertain**; distill reviewer disagreements into reusable lessons; draft (dormant) before→after fixes |
+
+*(No prompt #26 — the numbering skips it.)*
 
 ## 3. Node contracts
 
