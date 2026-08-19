@@ -1,0 +1,223 @@
+[
+  {
+    "question_id": "4aefb9df-de70-45e7-a70f-e56158446c37",
+    "question_key": "q01_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In a RAG pipeline, what is the primary consequence of skipping the document splitting step before creating embeddings?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "RAG Pipeline",
+        "Document Splitting and Chunking",
+        "UNDERSTAND",
+        "understand_splitting_purpose_in_rag",
+        "q01_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The embedding model refuses to process documents longer than one page",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The vector store cannot persist embeddings to the local directory",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Similarity search returns the entire document instead of a focused relevant chunk",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The loading step fails because unsplit documents exceed the loader's format",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Splitting breaks a document into smaller chunks so that similarity search can return only the portion most relevant to a query; without splitting, the whole document is embedded as a single unit, so retrieval returns the entire document rather than a targeted, relevant chunk.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e76ba3df-53cf-4412-ba44-4f0754ba59aa",
+    "question_key": "q03_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The session selects HuggingFace over other embedding providers for three specific reasons. Which combination of reasons correctly explains that choice?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "RAG Pipeline",
+        "Embedding Models",
+        "UNDERSTAND",
+        "understand_huggingface_selection_criteria",
+        "q03_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Low latency, multilingual support, and cloud scalability",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Free to use, high quality embeddings, and data privacy",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Paid tier available, open-source license, and fast inference",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Wide provider support, REST API access, and large context window",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "HuggingFace is chosen because it is completely free, produces high-quality embeddings, and preserves privacy by running locally — all three criteria are explicitly listed in the session as the reasons for this selection.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2f507ab4-55ce-4f1e-890f-e275542f3f46",
+    "question_key": "q05_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A vector store stores vectors together with their metadata and returns results ranked by similarity to a query.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Retrieval-Augmented Generation",
+        "Vector Store Purpose",
+        "UNDERSTAND",
+        "vector_store_purpose",
+        "q05_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A vector store is defined as a specialized storage system that stores vectors along with their metadata and allows quick searching by similarity, returning results ranked by closeness.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "48a8e525-9d40-436c-afaa-fb2df5ad75f4",
+    "question_key": "q08_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The session describes cosine similarity scores of `1.0`, `0.75`, and `-1.0` for comparing vectors. Based only on those described values, what does a score of `-1.0` indicate?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "RAG Pipeline",
+        "Similarity Search and Retrieval",
+        "UNDERSTAND",
+        "interpret_cosine_similarity_scores",
+        "q08_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The two vectors point in the same direction, indicating a 100% match",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The two vectors point somewhat the same way, indicating a partial match",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The two vectors point in opposite directions, indicating opposite meaning",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The two vectors are unrelated, indicating a score closer to zero",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The session explicitly states that a cosine similarity of `-1.0` means the vectors point in opposite directions, which corresponds to opposite meaning; a score of `1.0` means same direction and full match, while `0.75` means a partial match.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f8991531-32b2-438b-b324-336e09d15a6f",
+    "question_key": "q09_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "The `similarity_search` method finds chunks that contain an exact keyword match to the query string.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Retrieval-Augmented Generation",
+        "Similarity Search Method",
+        "UNDERSTAND",
+        "similarity_search_method",
+        "q09_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Similarity search retrieves chunks that are semantically similar to the query by comparing vectors, not by matching exact keywords.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

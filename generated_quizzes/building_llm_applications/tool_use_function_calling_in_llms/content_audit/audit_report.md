@@ -1,0 +1,127 @@
+# Content Currency Audit — building_llm_applications / tool_use_function_calling_in_llms
+
+_26 items · 20 correct · 3 incorrect · 3 uncertain._
+
+## reading_material
+- **(intro)** — ✅ correct
+- **Tool Use & Function Calling in LLMs** — ✅ correct
+- **Introduction** — ✅ correct
+- **The Problem: LLM Knowledge Limitations** — ✅ correct
+- **What is Tool/Function Calling?** — ✅ correct
+- **Let's Build: A Real-Time Weather Application** — ✅ correct
+- **Initial Code** — ⚠️ uncertain
+  - why: The model 'llama-3.3-70b-versatile' is used as the primary model, but its current status is uncertain — it may or may not still be available/supported under that exact name.
+  - entity `groq`: current — The Groq Python library is the official client for accessing the Groq REST API. It is actively maintained and available for installation via PyPI, with no indication of deprecation.
+  - entity `google.colab`: current — Google Colab is a current and actively supported cloud-based Jupyter Notebook environment provided by Google, widely used for machine learning and data analysis.
+  - entity `llama-3.3-70b-versatile`: uncertain — The documentation does not mention 'llama-3.3-70b-versatile' specifically, and there is no clear information about its status. The available documentation refers to 'Llama 3.3 70B Instruct' but not the exact entity in question.
+  - cited source: https://github.com/groq/groq-python
+  - cited source: https://en.wikipedia.org/wiki/Google_Colab
+  - cited source: https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+  - retrieved (search "groq Python library"): https://docs.langchain.com/oss/python/integrations/providers/groq, https://docs.langchain.com/oss/python/integrations/chat/groq, https://docs.langchain.com/oss/python/integrations/providers/overview, https://docs.langchain.com/oss/python/concepts/providers-and-models, https://docs.crewai.com/v1.15.10/en/concepts/llms
+  - retrieved (read): https://docs.langchain.com/oss/python/integrations/providers/groq
+  - retrieved (search "groq Python library status"): 
+  - retrieved (read): https://github.com/groq/groq-python
+  - retrieved (search "google.colab current status"): https://en.wikipedia.org/wiki/Google_Colab, https://blog.tensorflow.org/2022/09/colabs-pay-as-you-go-offers-more-access-to-powerful-nvidia-compute-for-machine-learning.html, https://discuss.pytorch.org/t/v1-6-cuda-compatibility-issue-on-google-colab/90893, https://discuss.python.org/t/google-colab-how-should-we-move-the-current-directory-to-the-directory-of-the-present-file/15286, https://discuss.pytorch.org/t/pytorch-0-4-0-on-google-colab/17329
+  - retrieved (read): https://en.wikipedia.org/wiki/Google_Colab
+  - retrieved (search "llama-3.3-70b-versatile model status"): https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct, https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF, https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-3-70b-instruct.html, https://aws.amazon.com/blogs/machine-learning/llama-3-3-70b-now-available-in-amazon-sagemaker-jumpstart, https://huggingface.co/meta-llama/Meta-Llama-3-70B
+  - retrieved (read): https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+- **Prerequisites** — ❌ incorrect
+  - why: The content instructs learners to use the OpenWeatherMap v2.5 endpoint (http://api.openweathermap.org/data/2.5/weather), which has been deprecated and shut down as of June 2024; learners should be directed to use the v3.0 API instead.
+  - entity `http://api.openweathermap.org/data/2.5/weather`: deprecated — The OpenWeatherMap API version 2.5, including the /data/2.5/weather endpoint, is no longer supported as of June 2024. Users are advised to transition to version 3.0 of the API.
+  - entity `OpenWeatherMap`: current — OpenWeatherMap is actively providing global weather data APIs, including current conditions, forecasts, and historical data. The API is available for use with both free and paid subscriptions.
+  - entity `groq`: current — The Groq Python library is the official client for accessing the Groq REST API. It is actively maintained and available for installation via PyPI, with no indication of deprecation.
+  - entity `requests`: current — The `requests` library is actively maintained, with a recent release and support for modern Python versions. It is widely used and recommended for HTTP requests in Python.
+  - cited source: https://github.com/influxdata/telegraf/issues/17546
+  - cited source: https://openweathermap.org/api
+  - cited source: https://github.com/groq/groq-python
+  - cited source: https://pypi.python.org/pypi/requests
+  - retrieved (search "OpenWeatherMap API current status 2.5/weather endpoint"): https://github.com/influxdata/telegraf/issues/17546, https://gist.github.com/cp6/162af1df65e3619993dcac9d8d650dda, https://github.com/home-assistant/core/issues/119337, https://github.com/sopel-irc/sopel-weather/issues/52, https://github.com/kshitizrohilla/weather-app-using-openweathermap-api
+  - retrieved (read): https://github.com/influxdata/telegraf/issues/17546
+  - retrieved (search "OpenWeatherMap API current status"): https://github.com/influxdata/telegraf/releases, https://github.com/jdhitsolutions/PSGalleryReport/blob/main/psgallery-authors.md, https://www.weatherapi.com/
+  - retrieved (read): https://openweathermap.org/api
+  - retrieved (search "groq Python library"): https://docs.langchain.com/oss/python/integrations/providers/groq, https://docs.langchain.com/oss/python/integrations/chat/groq, https://docs.langchain.com/oss/python/integrations/providers/overview, https://docs.langchain.com/oss/python/concepts/providers-and-models, https://docs.crewai.com/v1.15.10/en/concepts/llms
+  - retrieved (read): https://docs.langchain.com/oss/python/integrations/providers/groq
+  - retrieved (search "groq Python library status"): 
+  - retrieved (read): https://github.com/groq/groq-python
+  - retrieved (search "requests library Python current status"): https://en.wikipedia.org/wiki/Requests_(software, https://aws.amazon.com/blogs/compute/upcoming-changes-to-the-python-sdk-in-aws-lambda, https://pypi.python.org/pypi/requests, https://docs.python.org/3/library/urllib.request.html, https://bugs.python.org/issue42417
+  - retrieved (read): https://pypi.python.org/pypi/requests
+- **Platform Support for Function Calling** — ❌ incorrect
+  - why: The content lists 'gemini-3-pro-preview' as a current example model for Google's Gemini platform, but this model has been deprecated and shut down as of March 9, 2026; learners should be pointed to Gemini 3.1 Pro Preview instead.
+  - entity `gpt-5`: uncertain — The search results indicate that GPT-5 was released by OpenAI, but I encountered access issues with the official documentation pages, preventing confirmation of its current status.
+  - entity `claude-opus-4.5`: current — The "claude-opus-4.5" model is listed as "Active" in the official documentation, indicating that it is still supported and in use.
+  - entity `gemini-3-pro-preview`: deprecated — The Gemini 3 Pro Preview model has been deprecated and shut down as of March 9, 2026. Users are advised to migrate to Gemini 3.1 Pro Preview to avoid service disruption.
+  - entity `command-a-03-2025`: current — The 'command-a-03-2025' model is listed as a supported model in the Cohere CLI, indicating it is current and actively supported.
+  - entity `mistral-large-latest`: current — The entity 'mistral-large-latest' is current as it points to the latest model version 'mistral-large-2411'. Previous versions are being deprecated, indicating that 'mistral-large-latest' is up-to-date.
+  - entity `llama-3.3-70b-versatile`: uncertain — The documentation does not mention 'llama-3.3-70b-versatile' specifically, and there is no clear information about its status. The available documentation refers to 'Llama 3.3 70B Instruct' but not the exact entity in question.
+  - cited source: https://en.wikipedia.org/wiki/GPT-5
+  - cited source: https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/models.md
+  - cited source: https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-preview#gemini-3-pro-preview
+  - cited source: https://github.com/plyght/cohere-cli
+  - cited source: https://github.com/Aider-AI/aider/issues/2426
+  - cited source: https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+  - retrieved (search "OpenAI GPT-5 model release status"): https://en.wikipedia.org/wiki/GPT-5, https://openai.com/index/introducing-gpt-5, https://en.wikipedia.org/wiki/GPT-5.5, https://help.openai.com/en/articles/9624314-model-release-notes, https://community.openai.com/t/openai-roadmap-and-characters/1119160
+  - retrieved (read): https://openai.com/index/introducing-gpt-5
+  - retrieved (read): https://help.openai.com/en/articles/9624314-model-release-notes
+  - retrieved (search "claude-opus-4.5 model status"): https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/models.md, https://github.com/anomalyco/opencode/issues/6545, https://github.com/ruvnet/ruflo/issues/1129, https://github.com/anthropics/claude-code/issues/12738, https://discuss.ai.google.dev/t/claude-opus-shows-as-claude-sonnet-4-when-asked-about-model-identity-in-antigravity-ide/120150
+  - retrieved (read): https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/models.md
+  - retrieved (search "gemini-3-pro-preview site:google.com"): https://huggingface.co/CometAPI/gemini-3-pro-preview, http://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview, https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-preview#gemini-3-pro-preview, https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-preview#documentation, https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-preview?hl=en
+  - retrieved (read): https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-preview#gemini-3-pro-preview
+  - retrieved (search "command-a-03-2025 Cohere model status"): https://huggingface.co/CohereLabs/c4ai-command-a-03-2025, https://huggingface.co/unsloth/c4ai-command-a-03-2025, https://huggingface.co/bartowski/CohereForAI_c4ai-command-a-03-2025-GGUF, https://github.com/plyght/cohere-cli, https://github.com/cohere-ai/cohere-finetune
+  - retrieved (read): https://github.com/plyght/cohere-cli
+  - retrieved (search "mistral-large-latest model status"): https://github.com/Aider-AI/aider/issues/2426, https://aws.amazon.com/blogs/aws/tackle-complex-reasoning-tasks-with-mistral-large-now-available-on-amazon-bedrock, https://cloud.google.com/blog/products/ai-machine-learning/announcing-new-mistral-large-model-on-vertex-ai, https://github.com/openclaw/openclaw/issues/41293, https://aws.amazon.com/blogs/machine-learning/mistral-large-2-is-now-available-in-amazon-bedrock
+  - retrieved (read): https://github.com/Aider-AI/aider/issues/2426
+  - retrieved (search "llama-3.3-70b-versatile model status"): https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct, https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF, https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-3-70b-instruct.html, https://aws.amazon.com/blogs/machine-learning/llama-3-3-70b-now-available-in-amazon-sagemaker-jumpstart, https://huggingface.co/meta-llama/Meta-Llama-3-70B
+  - retrieved (read): https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+- **Step 1: Create the Weather Function** — ❌ incorrect
+  - why: The code uses the deprecated OpenWeatherMap v2.5 endpoint (http://api.openweathermap.org/data/2.5/weather), which is no longer supported; the code should be updated to use the v3.0 API endpoint.
+  - entity `http://api.openweathermap.org/data/2.5/weather`: deprecated — The OpenWeatherMap API version 2.5, including the /data/2.5/weather endpoint, is no longer supported as of June 2024. Users are advised to transition to version 3.0 of the API.
+  - entity `requests`: current — The `requests` library is actively maintained, with a recent release and support for modern Python versions. It is widely used and recommended for HTTP requests in Python.
+  - entity `google.colab`: current — Google Colab is a current and actively supported cloud-based Jupyter Notebook environment provided by Google, widely used for machine learning and data analysis.
+  - cited source: https://github.com/influxdata/telegraf/issues/17546
+  - cited source: https://pypi.python.org/pypi/requests
+  - cited source: https://en.wikipedia.org/wiki/Google_Colab
+  - retrieved (search "OpenWeatherMap API current status 2.5/weather endpoint"): https://github.com/influxdata/telegraf/issues/17546, https://gist.github.com/cp6/162af1df65e3619993dcac9d8d650dda, https://github.com/home-assistant/core/issues/119337, https://github.com/sopel-irc/sopel-weather/issues/52, https://github.com/kshitizrohilla/weather-app-using-openweathermap-api
+  - retrieved (read): https://github.com/influxdata/telegraf/issues/17546
+  - retrieved (search "requests library Python current status"): https://en.wikipedia.org/wiki/Requests_(software, https://aws.amazon.com/blogs/compute/upcoming-changes-to-the-python-sdk-in-aws-lambda, https://pypi.python.org/pypi/requests, https://docs.python.org/3/library/urllib.request.html, https://bugs.python.org/issue42417
+  - retrieved (read): https://pypi.python.org/pypi/requests
+  - retrieved (search "google.colab current status"): https://en.wikipedia.org/wiki/Google_Colab, https://blog.tensorflow.org/2022/09/colabs-pay-as-you-go-offers-more-access-to-powerful-nvidia-compute-for-machine-learning.html, https://discuss.pytorch.org/t/v1-6-cuda-compatibility-issue-on-google-colab/90893, https://discuss.python.org/t/google-colab-how-should-we-move-the-current-directory-to-the-directory-of-the-present-file/15286, https://discuss.pytorch.org/t/pytorch-0-4-0-on-google-colab/17329
+  - retrieved (read): https://en.wikipedia.org/wiki/Google_Colab
+- **Example usage:** — ✅ correct
+- **print(get_weather("Hyderabad"))** — ✅ correct
+- **Step 2: Define the Tool for the LLM** — ✅ correct
+- **What is a Tool?** — ✅ correct
+- **Understanding Tools: Functionality We Give the Model** — ✅ correct
+- **Examples of Tools** — ✅ correct
+- **Defining a Tool for an LLM** — ✅ correct
+- **Tool Definition Structure** — ✅ correct
+- **Tool Definition for get_weather function** — ✅ correct
+- **Sending the Tool Definition to the Model** — ⚠️ uncertain
+  - why: The model 'llama-3.3-70b-versatile' is referenced as an example, but its current availability and support status cannot be confirmed from the available facts.
+  - entity `llama-3.3-70b-versatile`: uncertain — The documentation does not mention 'llama-3.3-70b-versatile' specifically, and there is no clear information about its status. The available documentation refers to 'Llama 3.3 70B Instruct' but not the exact entity in question.
+  - cited source: https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+  - retrieved (search "llama-3.3-70b-versatile model status"): https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct, https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF, https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-3-70b-instruct.html, https://aws.amazon.com/blogs/machine-learning/llama-3-3-70b-now-available-in-amazon-sagemaker-jumpstart, https://huggingface.co/meta-llama/Meta-Llama-3-70B
+  - retrieved (read): https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+- **Understanding the LLM Response** — ✅ correct
+- **Step 3: Handle the LLM's Tool Call** — ⚠️ uncertain
+  - why: The model 'llama-3.3-70b-versatile' is used in the code example, but its current availability and support status cannot be confirmed from the available facts.
+  - entity `groq`: current — The Groq Python library is the official client for accessing the Groq REST API. It is actively maintained and available for installation via PyPI, with no indication of deprecation.
+  - entity `google.colab`: current — Google Colab is a current and actively supported cloud-based Jupyter Notebook environment provided by Google, widely used for machine learning and data analysis.
+  - entity `llama-3.3-70b-versatile`: uncertain — The documentation does not mention 'llama-3.3-70b-versatile' specifically, and there is no clear information about its status. The available documentation refers to 'Llama 3.3 70B Instruct' but not the exact entity in question.
+  - cited source: https://github.com/groq/groq-python
+  - cited source: https://en.wikipedia.org/wiki/Google_Colab
+  - cited source: https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+  - retrieved (search "groq Python library"): https://docs.langchain.com/oss/python/integrations/providers/groq, https://docs.langchain.com/oss/python/integrations/chat/groq, https://docs.langchain.com/oss/python/integrations/providers/overview, https://docs.langchain.com/oss/python/concepts/providers-and-models, https://docs.crewai.com/v1.15.10/en/concepts/llms
+  - retrieved (read): https://docs.langchain.com/oss/python/integrations/providers/groq
+  - retrieved (search "groq Python library status"): 
+  - retrieved (read): https://github.com/groq/groq-python
+  - retrieved (search "google.colab current status"): https://en.wikipedia.org/wiki/Google_Colab, https://blog.tensorflow.org/2022/09/colabs-pay-as-you-go-offers-more-access-to-powerful-nvidia-compute-for-machine-learning.html, https://discuss.pytorch.org/t/v1-6-cuda-compatibility-issue-on-google-colab/90893, https://discuss.python.org/t/google-colab-how-should-we-move-the-current-directory-to-the-directory-of-the-present-file/15286, https://discuss.pytorch.org/t/pytorch-0-4-0-on-google-colab/17329
+  - retrieved (read): https://en.wikipedia.org/wiki/Google_Colab
+  - retrieved (search "llama-3.3-70b-versatile model status"): https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct, https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF, https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-3-70b-instruct.html, https://aws.amazon.com/blogs/machine-learning/llama-3-3-70b-now-available-in-amazon-sagemaker-jumpstart, https://huggingface.co/meta-llama/Meta-Llama-3-70B
+  - retrieved (read): https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+- **Step 4: Send the Results Back to the LLM** — ✅ correct
+- **Flow Summary** — ✅ correct
+
+## slides
+- **title_1** — ✅ correct
+- **title_1** — ✅ correct
+

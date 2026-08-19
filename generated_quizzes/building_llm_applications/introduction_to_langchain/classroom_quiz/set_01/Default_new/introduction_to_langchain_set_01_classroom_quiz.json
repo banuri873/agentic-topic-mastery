@@ -1,0 +1,2945 @@
+[
+  {
+    "question_id": "ed2246ca-90e4-41d8-8c90-5fd939d4e271",
+    "question_key": "lc_q1_provider_switching",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer builds a weather application using Groq's LLM and later needs to switch to Anthropic's Claude. Which combination of technical differences would most directly force them to rewrite significant portions of the application code?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "ANALYZE",
+        "analyze_provider_switching_challenges",
+        "lc_q1_provider_switching"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Different pricing tiers and rate limits across providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Different API structures, response formats, and tool-calling conventions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Different model sizes and parameter counts between providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Different cloud regions where each provider hosts its servers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because switching providers forces rewrites due to differences in API structures, response formats, tool-calling conventions, and message formatting requirements — code written for one provider's interface does not transfer directly to another's.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3b7a9173-db8a-4d48-85ab-cbc925aabe80",
+    "question_key": "lc_q2_need_for_framework",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which combination of properties describes what an LLM framework must provide to address the limitations of building from scratch?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Solution — We Need a Framework",
+        "UNDERSTAND",
+        "need_for_llm_framework",
+        "lc_q2_need_for_framework"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Custom model training pipelines, proprietary data connectors, and closed-source licensing",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Standardized provider interfaces, pre-built components for common tasks, and automatic handling of repetitive code",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Manual conversation flow management, provider-specific response parsers, and single-model support",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Direct HTTP request formatting, per-provider authentication modules, and static tool schemas",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "A framework addresses the limitations of building from scratch by standardizing working with different LLM providers, providing pre-built components for common tasks, and handling repetitive code automatically — making applications less time-consuming, error-prone, and difficult to maintain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a3c81721-3e27-43da-9d5e-a720a45b380d",
+    "question_key": "lc_q3_what_is_langchain",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "What best describes LangChain's fundamental design approach for building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "UNDERSTAND",
+        "understand_langchain_design_approach",
+        "lc_q3_what_is_langchain"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A closed, monolithic platform that bundles a single LLM with a fixed application template",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A cloud-hosted LLM service that replaces external providers like Gemini or OpenAI",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A collection of pre-built, modular components with standardized interfaces for building LLM applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A visual workflow tool designed to build LLM pipelines without writing any code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain provides pre-built, modular components and standardized interfaces, making it the easiest way to start building agents and applications powered by LLMs quickly and efficiently.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ea42fcd4-c0d0-4de8-b98d-d4108de09f76",
+    "question_key": "lc_q4_features_advantages",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How does LangChain's modularity directly benefit developers building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "UNDERSTAND",
+        "langchain_features_advantages",
+        "lc_q4_features_advantages"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It locks developers into a single LLM provider to ensure consistent response formatting",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It allows developers to use only the components they need and extend them when necessary",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It auto-generates application UIs so developers never need to write front-end code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It replaces the need for an API key by managing provider authentication centrally",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain's modular and flexible design means developers can use only what they need and extend it when necessary, avoiding unnecessary complexity while retaining the freedom to grow the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "02f8ed12-3ff1-4a4c-9858-22572b16ff89",
+    "question_key": "lc_q5_core_components",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer needs to build an LLM application that can hold conversations, call external functions, and act autonomously. Which grouping of LangChain components would collectively address all three of these needs?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "APPLY",
+        "apply_langchain_core_components",
+        "lc_q5_core_components"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Embeddings, Retrievers, Loaders, and Parsers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Prompts, Chains, Memory, and Indexes",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Models, Messages, Tools, and Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Connectors, Schemas, Pipelines, and Routers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because Models handle LLM interaction, Messages structure conversation flow, Tools enable external function calls, and Agents provide autonomous decision-making — together covering all three stated needs as LangChain's core building blocks.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a22456e-4fc3-4ec3-a3e0-ce06ba4b6481",
+    "question_key": "lc_q6_installing_package",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain follows a naming convention where provider packages are installed as `langchain-[provider-name]`. If a developer wants to add OpenAI support to a project that already uses `langchain-google-genai`, which of the following best explains what the `langchain-google-genai` package name communicates?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Models",
+        "UNDERSTAND",
+        "understand_langchain_provider_package_naming",
+        "lc_q6_installing_package"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It installs the core LangChain library along with all available provider integrations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It identifies Google Generative AI as the specific provider being integrated with LangChain",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It specifies the version of the Gemini model that will be loaded at runtime",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It configures the API authentication method used by the Google provider",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the `langchain-[provider-name]` convention uses the provider name as a suffix — `langchain-google-genai` signals that the package integrates LangChain with the Google Generative AI provider specifically.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "98168602-4476-4a4c-820b-d3317a4ec0b8",
+    "question_key": "lc_q7_securing_api_key",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Why is Colab Secrets used to store the Gemini API key rather than writing it directly in the notebook code?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Colab Secrets compresses the key to reduce the size of the notebook file",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Writing the key directly in code would prevent `init_chat_model` from reading it at runtime",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Colab Secrets hides the API key from the code so it can be used securely without being exposed",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Storing the key in Colab Secrets automatically rotates it every session for compliance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Colab Secrets is used to hide the API key from the notebook code, allowing it to be accessed securely via `userdata.get('GEMINI_API_KEY')` without exposing the key in plain text.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2b611710-e9bb-42e9-bfeb-58b1c13c2724",
+    "question_key": "lc_q8_init_chat_model",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the code below, what does the string argument `\"google_genai:gemini-2.5-flash\"` passed to `init_chat_model` specify?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Models",
+        "UNDERSTAND",
+        "understand_init_chat_model_parameters",
+        "lc_q8_init_chat_model"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It sets the response language the model will use for all replies",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It specifies both the LLM provider and the specific model name to initialize",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "It serves as an alias that maps to the API key stored in the environment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It identifies the pip package version to load for the provider integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because the string follows the `llm_provider_name:model-name` syntax — `google_genai` identifies the provider and `gemini-2.5-flash` identifies the specific model, together telling `init_chat_model` which provider and model to initialize.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d84b07af-8709-4fe3-a572-35a82578aca5",
+    "question_key": "lc_q9_invoke_model",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "In the code below, what does `model.invoke()` accept as its argument, and what does `response` contain after the call?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Models",
+        "UNDERSTAND",
+        "understand_invoke_method_behavior",
+        "lc_q9_invoke_model"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`invoke` accepts only a list of message objects; `response` holds a plain text string",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`invoke` accepts a single message or a list of messages; `response` holds the model's returned response",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`invoke` accepts only a dictionary of parameters; `response` holds an HTTP status code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`invoke` accepts a prompt template name; `response` holds the model's configuration settings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 is correct because LangChain's `invoke()` method accepts either a single message or a list of messages as its argument, and stores the model's returned response object in `response`, which is then printed.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9fe4ef1d-a45d-4452-963d-9dec4bd5b770",
+    "question_key": "lc_q1_provider_switching_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A development team has built a weather application using Groq's LLM. Their client now requires the application to support Anthropic's Claude as an alternative model. Which of the following best explains why this change requires significant code modifications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Apply",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Each provider defines its own API structures, response formats, and tool-calling conventions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Each provider enforces a different monthly request quota that resets the application state",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Each provider requires the application to be redeployed to a different cloud region",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Each provider mandates a different open-source license for the application code",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because providers differ in API structures, response formats, tool-calling conventions, and message formatting requirements — these technical incompatibilities directly force developers to rewrite substantial portions of application code when switching providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3d4caf3d-1a69-4a04-bc65-228ae292efee",
+    "question_key": "lc_q1_provider_switching_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer switches their application from Groq to OpenAI. They discover that the same message they previously sent works with Groq but is rejected by OpenAI because the two providers have different \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Apply",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Message formatting requirements",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Monthly subscription renewal dates",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Data center physical locations",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Developer account verification steps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because different message formatting requirements is one of the explicitly listed technical differences between LLM providers, directly causing messages that work with one provider to fail with another when switching.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6bea16fc-2fef-401d-a6fe-23ae8000dc33",
+    "question_key": "lc_q1_provider_switching_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team that built an LLM application for Groq wants to switch to Gemini. They expect to reuse all their existing code because both are LLM providers. This expectation is correct.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Apply",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because different LLM providers have different API structures, response formats, tool-calling conventions, and message formatting requirements, which means significant portions of application code must be rewritten when switching providers — the team's expectation is incorrect.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b1087025-13ed-4ded-9446-5fabf36b0e3b",
+    "question_key": "lc_q1_provider_switching_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A framework that standardizes LLM provider interfaces eliminates the need to rewrite application code when switching from one provider to another.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Apply",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the root cause of code rewrites when switching providers is that each provider has different API structures, response formats, and tool-calling conventions. A framework that standardizes these interfaces removes those differences, eliminating the need to rewrite code for each provider change.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "e6f06d47-c6a4-44bc-a474-35a1843413fc",
+    "question_key": "lc_q1_provider_switching_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Different LLM providers have different API structures and response formats, which forces developers to rewrite code when switching providers.\\n\\nStatement II: The difficulty of switching between LLM providers is one reason why building LLM applications without a framework is considered hard to maintain.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Analyze",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because Statement I accurately reflects the listed technical differences between providers that cause code rewrites, and Statement II correctly identifies provider-switching difficulty as a contributing factor to why building without a framework is hard to maintain — these are independently verifiable claims addressing different aspects of the problem.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c062f761-db26-4581-a545-ce28ac3fff00",
+    "question_key": "lc_q1_provider_switching_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is evaluating why their application broke after switching from one LLM provider to another. Which of the following are genuine technical reasons that would cause such a breakage? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Apply",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The new provider uses a different API structure for requests",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The new provider returns responses in a different format",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The new provider charges a higher price per API call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The new provider handles tool calling in a different way",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because different API structures, different response formats, and different ways to handle tool calling are all technical differences between providers that would directly cause an application to break after switching. Pricing differences (OPTION_3) are a business concern, not a technical reason for application breakage.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "bc17e585-47dd-4d2b-aa90-72e4b5ebdc86",
+    "question_key": "lc_q1_provider_switching_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer argues that switching from Groq to Claude requires significant code rewrites. Which of the following technical differences between providers support this argument?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Analyze",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Providers differ in how their API endpoints and request schemas are structured",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Providers differ in how they format and return model responses to the caller",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Providers differ in how they expect tool calling to be implemented",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three listed differences — different API structures, different response formats, and different ways to handle tool calling — are independently valid technical reasons that force code rewrites when switching between LLM providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c28d9548-0a33-4a79-98fd-62ec071940bc",
+    "question_key": "lc_q1_provider_switching_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is rewriting their application after switching LLM providers. Which of the following is a technical difference between providers that directly caused the need for this rewrite?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Analyze",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The new provider requires a longer API key string than the previous one",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The new provider enforces a stricter character limit on developer account usernames",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The new provider mandates a minimum application version number in the request header",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because none of the listed options represent the actual technical differences that cause code rewrites. The real causes are differences in API structures, response formats, tool-calling conventions, and message formatting requirements — not API key length, username limits, or version headers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7c0c6aef-a36b-4aa0-b4ed-5e48d0daca1c",
+    "question_key": "lc_q1_provider_switching_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer encounters three distinct problems after switching LLM providers. Match each problem they observe in **Column A** with the underlying technical difference in **Column B** that caused it.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Challenges in LLM Development",
+        "Analyze",
+        "Understand why switching between LLM providers requires significant code rewrites",
+        "lc_q1_provider_switching_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "**Column A** → **Column B** — The request payload is rejected by the new provider → Different API structures; The model's output cannot be parsed by existing code → Different response formats; The tool execution logic stops working → Different ways to handle tool calling",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — The request payload is rejected by the new provider → Different response formats; The model's output cannot be parsed by existing code → Different ways to handle tool calling; The tool execution logic stops working → Different API structures",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — The request payload is rejected by the new provider → Different ways to handle tool calling; The model's output cannot be parsed by existing code → Different API structures; The tool execution logic stops working → Different response formats",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — The request payload is rejected by the new provider → Different response formats; The model's output cannot be parsed by existing code → Different API structures; The tool execution logic stops working → Different ways to handle tool calling",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because a rejected request payload indicates an incompatible API structure, an unparseable model output indicates a different response format, and broken tool execution logic indicates a different way of handling tool calling — each problem maps directly to its corresponding technical difference between providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c5152e68-7fd1-4841-9390-1bd65ec9735a",
+    "question_key": "lc_q2_need_for_framework_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is evaluating whether to adopt a framework for their LLM application. They want to avoid rewriting code every time they switch providers and reduce the burden of repetitive implementation tasks. Which framework property most directly addresses both of these concerns?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Apply",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Standardized interfaces across providers combined with pre-built components for common tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Restricting the application to a single verified provider to prevent compatibility issues",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Requiring developers to write custom tool schemas for each provider integration",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Providing a visual dashboard to monitor API usage across different providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because standardized interfaces directly eliminate the need to rewrite code when switching providers, and pre-built components for common tasks reduce repetitive implementation work — these two framework properties together address both concerns the team raised.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a0d73c36-80a4-4e78-ad97-a622328b074c",
+    "question_key": "lc_q2_need_for_framework_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer argues that building LLM applications without a framework is \\_\\_\\_\\_\\_\\_\\_, because every provider switch requires rewriting significant portions of code and every new feature requires implementing common tasks from scratch.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Apply",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Time-consuming and error-prone",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Faster but less reliable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Simpler but harder to document",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Efficient but difficult to test",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because building LLM applications without a framework is described as time-consuming and error-prone — provider rewrites and manual implementation of common tasks directly cause both of these problems, making the developer's argument well-founded.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c2cc65e2-794b-4768-813f-d0e01203911d",
+    "question_key": "lc_q2_need_for_framework_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team decides to build their LLM application without any framework, handling all provider differences and tool execution logic manually. Based on the described limitations of this approach, their application will likely become difficult to maintain as it grows.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Apply",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because building LLM applications without a framework is explicitly described as difficult to maintain, among other limitations. Manually handling provider differences and tool execution logic compounds this difficulty as the application grows in complexity.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "433fee1a-df0b-4638-af73-a632a14d454a",
+    "question_key": "lc_q2_need_for_framework_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A framework that handles repetitive code automatically makes building LLM applications more time-consuming because developers must learn the framework's conventions before writing any code.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Apply",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because handling repetitive code automatically is a framework property specifically intended to reduce the time and effort required to build LLM applications — it addresses the limitation that building without a framework is time-consuming, rather than adding to that burden.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "62e1fbc6-873e-4b80-8f8a-1f3756fd7253",
+    "question_key": "lc_q2_need_for_framework_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: A framework should standardize working with different LLM providers so that switching providers does not require rewriting application code.\\n\\nStatement II: A framework should be well-tested and community-maintained so that developers can rely on it for production-grade LLM applications.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Analyze",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because both statements are independently supported: Statement I reflects the requirement to standardize provider interfaces to eliminate code rewrites, and Statement II reflects the separate requirement that a framework be well-tested and community-maintained — these address different dimensions of what makes a framework suitable for LLM development.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "dee5e1fc-3e6e-413b-bb9d-4dc663a45bba",
+    "question_key": "lc_q2_need_for_framework_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is justifying the adoption of an LLM framework to their team. Which of the following are valid arguments they can make based on the limitations of building without a framework? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Apply",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Building without a framework is time-consuming due to repetitive manual tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Building without a framework is error-prone because common tasks lack pre-built solutions",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Building without a framework automatically improves application performance at scale",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Building without a framework makes the application hard to scale as complexity grows",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because building without a framework is described as time-consuming, error-prone, and hard to scale — all valid arguments for adopting a framework. OPTION_3 is incorrect because building without a framework does not improve performance; it introduces the listed limitations instead.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c29e0b92-3d85-40d0-b48a-1ed49e4e3557",
+    "question_key": "lc_q2_need_for_framework_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is designing requirements for an LLM framework. Which of the following should be included as requirements?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Analyze",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It should standardize working with different LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It should enable easy switching between models and tools",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It should handle repetitive code automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because standardizing provider interfaces, enabling easy model and tool switching, and handling repetitive code automatically are each independently valid and explicitly stated requirements for an LLM framework — all three must be included in the team's requirements.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6f7add42-2c3e-41b3-8959-a66462fc197b",
+    "question_key": "lc_q2_need_for_framework_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A colleague proposes the following as a requirement for an LLM framework: \"The framework should lock the application to a single LLM provider to ensure consistent behavior.\" Which of the given options correctly identifies the problem with this proposal?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Analyze",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The proposal conflicts with the requirement to standardize across multiple providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The proposal conflicts with the requirement to handle repetitive code automatically",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The proposal conflicts with the requirement to be well-tested and community-maintained",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because a framework is explicitly required to standardize working with different LLM providers and enable easy switching between models — locking to a single provider directly contradicts this requirement. The proposal does not conflict with handling repetitive code or community maintenance, making OPTION_1 the precise and accurate identification of the problem.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7b8c6160-cc31-4133-b33d-abb0fcbc05f3",
+    "question_key": "lc_q2_need_for_framework_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each development problem in **Column A** with the framework property in **Column B** that most directly resolves it.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Need for a Framework",
+        "Analyze",
+        "Understand what properties an LLM framework must have to address development challenges",
+        "lc_q2_need_for_framework_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "**Column A** → **Column B** — Rewriting code for every provider switch → Standardized interfaces across LLM providers; Manually implementing conversation flow and tool execution → Pre-built components for common tasks; Applications that are hard to scale and maintain → Well-tested, community-maintained framework",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Rewriting code for every provider switch → Pre-built components for common tasks; Manually implementing conversation flow and tool execution → Well-tested, community-maintained framework; Applications that are hard to scale and maintain → Standardized interfaces across LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Rewriting code for every provider switch → Well-tested, community-maintained framework; Manually implementing conversation flow and tool execution → Standardized interfaces across LLM providers; Applications that are hard to scale and maintain → Pre-built components for common tasks",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Rewriting code for every provider switch → Pre-built components for common tasks; Manually implementing conversation flow and tool execution → Standardized interfaces across LLM providers; Applications that are hard to scale and maintain → Well-tested, community-maintained framework",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because standardized interfaces directly solve provider-switching rewrites, pre-built components directly address the burden of manually implementing common tasks like conversation flow and tool execution, and a well-tested community-maintained framework provides the reliability and ecosystem support needed to scale and maintain applications over time.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9dbaeb7e-76ec-4fd7-bd9d-cf68ebf5ab16",
+    "question_key": "lc_q3_what_is_langchain_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following best describes what LangChain provides to developers building LLM applications?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "UNDERSTAND",
+        "understand_langchain_design_approach",
+        "lc_q3_what_is_langchain_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Standardized interfaces and modular components for LLM applications",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A proprietary LLM trained and hosted by the LangChain team",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A fixed pipeline that connects exactly one LLM to one data source",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A no-code drag-and-drop editor for assembling LLM workflows",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "LangChain provides pre-built, modular components and standardized interfaces, enabling developers to build LLM applications quickly and efficiently across multiple providers.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "facb3d24-0b63-4fcf-bf11-170004fd7ccd",
+    "question_key": "lc_q3_what_is_langchain_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer wants to add a new capability to their LangChain application without rebuilding it from scratch. LangChain's design supports this because it is described as \\_\\_\\_\\_\\_\\_\\_, allowing developers to use only what they need and grow the application incrementally.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "Apply",
+        "Understand what LangChain is and why it is used for building LLM applications",
+        "lc_q3_what_is_langchain_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Modular and flexible",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Monolithic and opinionated",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Stateless and ephemeral",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Closed and provider-specific",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LangChain is described as modular and flexible, meaning developers can use only the components they need and extend the application when necessary — this design directly supports adding new capabilities without rebuilding from scratch.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5757f55d-f263-4e9d-b085-a7209cb34d52",
+    "question_key": "lc_q3_what_is_langchain_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer using LangChain can switch from Gemini to OpenAI without rewriting their entire application because LangChain provides standardized interfaces across LLM providers.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "Apply",
+        "Understand what LangChain is and why it is used for building LLM applications",
+        "lc_q3_what_is_langchain_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because LangChain's standardized interfaces give access to 100+ provider integrations, making it easy to experiment with and switch between models — this is precisely the capability that allows a developer to change providers without rewriting the entire application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eab51331-c05f-47a4-bbd2-bb1bd575ba40",
+    "question_key": "lc_q3_what_is_langchain_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain's modular design means developers must use all of its core components together — they cannot selectively adopt only the components relevant to their application.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "Apply",
+        "Understand what LangChain is and why it is used for building LLM applications",
+        "lc_q3_what_is_langchain_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because LangChain is explicitly described as modular and flexible with the principle \"use what you need, extend when necessary\" — developers can selectively adopt only the components relevant to their application rather than being required to use all components together.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "b017d6ac-728c-4ed0-8d09-68c11c5ce035",
+    "question_key": "lc_q3_what_is_langchain_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LangChain's standardized model interfaces allow developers to access and switch between over 100 LLM provider integrations without rewriting their application.\\n\\nStatement II: LangChain's agentic capabilities and external data integration via RAG are listed as advantages that go beyond simply connecting to an LLM.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "Analyze",
+        "Understand what LangChain is and why it is used for building LLM applications",
+        "lc_q3_what_is_langchain_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because Statement I accurately reflects that LangChain's standard model interfaces provide access to 100+ provider integrations for easy switching, and Statement II correctly identifies agentic capabilities and external data integration (RAG) as distinct advantages — these are independently verifiable claims about different aspects of LangChain's value.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6741bbf4-ce61-4bff-bb60-e7fc73d899f4",
+    "question_key": "lc_q3_what_is_langchain_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are stated advantages of using LangChain? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "Remember",
+        "Understand what LangChain is and why it is used for building LLM applications",
+        "lc_q3_what_is_langchain_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Standardized interfaces and modularity across LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agentic capabilities and automation support",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Built-in support for external data integration via RAG",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automatic hardware provisioning for model inference",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_3 are correct because LangChain's listed advantages include Standardized Interfaces and Modularity, Agentic Capabilities and Automation, and External Data Integration (RAG). Automatic hardware provisioning for model inference is not mentioned as an advantage and is not a feature of LangChain.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f5ecea92-4b3f-4c6e-b28a-79e16f5098de",
+    "question_key": "lc_q3_what_is_langchain_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is comparing LangChain against building from scratch. Which of the following properties of LangChain directly address the limitations of building without a framework?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "Analyze",
+        "Understand what LangChain is and why it is used for building LLM applications",
+        "lc_q3_what_is_langchain_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It provides standardized interfaces that eliminate provider-specific code rewrites",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It offers pre-built modular components that reduce repetitive implementation work",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It is extensively documented with active community support for maintenance",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three properties independently address specific limitations of building without a framework — standardized interfaces resolve provider-switching rewrites, pre-built components reduce time-consuming manual implementation, and comprehensive documentation with community support addresses the difficulty of maintaining applications at scale.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8d984c4e-2b37-4bc4-89ba-8c5ca6368287",
+    "question_key": "lc_q3_what_is_langchain_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer claims that LangChain's primary advantage is that it hosts its own LLMs, removing the need for external providers like Gemini or OpenAI. Which option correctly identifies the flaw in this claim?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "Analyze",
+        "Understand what LangChain is and why it is used for building LLM applications",
+        "lc_q3_what_is_langchain_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain is a framework with standardized interfaces to external providers, not an LLM host",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain hosts its own LLMs but also supports external providers as an optional add-on",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain replaces external providers only for open-source models, not commercial ones",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LangChain is described as a framework that provides modular components and standardized interfaces to 100+ external LLM providers — it does not host its own LLMs or replace providers like Gemini or OpenAI. The developer's claim fundamentally mischaracterizes what LangChain is.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "3e97a556-3e3a-4abc-860e-61df84450633",
+    "question_key": "lc_q3_what_is_langchain_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LangChain core component in **Column A** with its role as described in the material in **Column B**.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "What is LangChain",
+        "Understand",
+        "Understand what LangChain is and why it is used for building LLM applications",
+        "lc_q3_what_is_langchain_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "**Column A** → **Column B** — Models → Provide standardized interfaces to 100+ LLM provider integrations; Messages → Help structure interactions with LLMs in a clean and consistent way; Tools → Components that extend LLM application functionality",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Models → Help structure interactions with LLMs in a clean and consistent way; Messages → Provide standardized interfaces to 100+ LLM provider integrations; Tools → Components that extend LLM application functionality",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Models → Components that extend LLM application functionality; Messages → Provide standardized interfaces to 100+ LLM provider integrations; Tools → Help structure interactions with LLMs in a clean and consistent way",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Models → Provide standardized interfaces to 100+ LLM provider integrations; Messages → Components that extend LLM application functionality; Tools → Help structure interactions with LLMs in a clean and consistent way",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the material explicitly states that Models give access to 100+ provider integrations through standardized interfaces, that Models and Messages help structure interactions with LLMs in a clean and consistent way (with Messages being the component focused on structuring those interactions), and that Tools are components used to extend LLM functionality.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "f8aedca9-365c-4a2f-a656-aee25ed48ea8",
+    "question_key": "lc_q4_features_advantages_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer's LLM application currently uses only LangChain's Models component. Six months later, they need to add conversation memory and tool integration. Which aspect of LangChain's design makes this incremental expansion straightforward?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Apply",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Its modular and flexible design lets developers use what they need and extend when necessary",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Its monolithic architecture bundles all features together so nothing needs to be added later",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Its provider-locked design optimizes performance for a single vendor's model ecosystem",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Its stateless design resets all configuration on each invocation to ensure consistency",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LangChain is described as modular and flexible with the principle \"use what you need, extend when necessary\" — this design directly enables a developer to start with only the Models component and later add conversation memory and tool integration without rebuilding the application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c21b4cdd-de5c-4ed9-942f-1027270322df",
+    "question_key": "lc_q4_features_advantages_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A team is building an LLM application that will grow over time. LangChain is well-suited for this because its modular design allows them to start with a minimal setup and \\_\\_\\_\\_\\_\\_\\_ the application as new requirements emerge.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Apply",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Extend",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Rebuild",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Freeze",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Migrate",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LangChain's modular and flexible design is described with the principle \"use what you need, extend when necessary\" — extending the application as new requirements emerge is the intended approach, avoiding the need to rebuild, freeze, or migrate to a different framework.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "9882f25c-a161-4a72-bc33-f54fc95760ce",
+    "question_key": "lc_q4_features_advantages_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer building a document question-answering system would find LangChain's External Data Integration (RAG) advantage directly relevant to their use case.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Apply",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because External Data Integration (RAG) is listed as a LangChain advantage, and RAG (Retrieval-Augmented Generation) is specifically designed to connect LLMs with external data sources — a document question-answering system is a direct application of this capability.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "c895b0a8-9c33-4d00-a3bf-e9c640b4c20a",
+    "question_key": "lc_q4_features_advantages_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer who needs to build an autonomous LLM application that can make decisions and take actions would find that LangChain does not support this use case.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Apply",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because Agentic Capabilities and Automation is explicitly listed as one of LangChain's advantages — LangChain directly supports building autonomous LLM applications that can make decisions and take actions, making the developer's concern unfounded.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7f1ed840-8dcc-4461-9f2e-bba0dda3f9d8",
+    "question_key": "lc_q4_features_advantages_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LangChain's modular design allows a developer to adopt only the components they need initially and add more components as the application's requirements grow.\\n\\nStatement II: LangChain's active community and comprehensive documentation reduce the long-term maintenance burden of LLM applications built with the framework.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Analyze",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because Statement I correctly applies LangChain's modular and flexible design principle (\"use what you need, extend when necessary\") to a growth scenario, and Statement II correctly connects LangChain's comprehensive documentation and active community support to reduced maintenance burden — these are independently verifiable claims addressing different aspects of LangChain's value.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "7422326f-6a52-4c02-a151-9520b0eb5f63",
+    "question_key": "lc_q4_features_advantages_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is evaluating LangChain for a project that requires connecting to external documents, building autonomous workflows, and switching between multiple LLM providers. Which of the following LangChain advantages directly address these requirements? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Apply",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Standardized Interfaces and Modularity",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "External Data Integration (RAG)",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Automatic front-end UI generation for web apps",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agentic Capabilities and Automation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because Standardized Interfaces and Modularity addresses multi-provider switching, External Data Integration (RAG) addresses connecting to external documents, and Agentic Capabilities and Automation addresses building autonomous workflows. Automatic front-end UI generation is not a listed LangChain advantage.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8a11ecea-7a29-4fdc-a65b-6b9d58b2fd86",
+    "question_key": "lc_q4_features_advantages_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer argues that LangChain addresses all the major limitations of building LLM applications from scratch. Which of the following framework properties support this argument?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Analyze",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It standardizes working with different LLM providers, eliminating provider-switching rewrites",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It provides pre-built components for common tasks, reducing repetitive manual implementation",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It handles repetitive code automatically, making development faster and less error-prone",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because all three properties independently support the developer's argument — standardized provider interfaces address the provider-switching problem, pre-built components address the repetitive implementation burden, and automatic handling of repetitive code addresses the time-consuming and error-prone nature of building from scratch.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "becbed7e-25cd-4bc7-bc50-5cd96f9ce460",
+    "question_key": "lc_q4_features_advantages_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A colleague lists the following as a LangChain advantage: \"LangChain locks developers into a single verified LLM provider to guarantee consistent behavior across deployments.\" Which option correctly identifies why this is not a LangChain advantage?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Analyze",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "LangChain's advantage is standardized interfaces that enable switching across 100+ providers, not locking to one",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain's advantage is that it hosts its own LLMs, making external providers unnecessary",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "LangChain's advantage is that it generates provider-specific code automatically for each deployment",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because LangChain's stated advantage is Standardized Interfaces and Modularity, which enables access to and switching between 100+ LLM providers — the exact opposite of locking developers to a single provider. This directly and precisely identifies why the colleague's claim is wrong.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fb5e85f4-1ba1-4de5-b79a-b6f97a45bd79",
+    "question_key": "lc_q4_features_advantages_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each developer scenario in **Column A** with the LangChain advantage in **Column B** that most directly addresses it.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Features and Advantages",
+        "Apply",
+        "Understand LangChain's features and advantages for building LLM applications",
+        "lc_q4_features_advantages_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "**Column A** → **Column B** — A developer needs to switch from Gemini to Claude without rewriting the application → Standardized Interfaces and Modularity; A developer needs to build an app that answers questions from a company knowledge base → External Data Integration (RAG); A developer needs to build a workflow where the LLM autonomously decides which actions to take → Agentic Capabilities and Automation",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — A developer needs to switch from Gemini to Claude without rewriting the application → External Data Integration (RAG); A developer needs to build an app that answers questions from a company knowledge base → Agentic Capabilities and Automation; A developer needs to build a workflow where the LLM autonomously decides which actions to take → Standardized Interfaces and Modularity",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — A developer needs to switch from Gemini to Claude without rewriting the application → Agentic Capabilities and Automation; A developer needs to build an app that answers questions from a company knowledge base → Standardized Interfaces and Modularity; A developer needs to build a workflow where the LLM autonomously decides which actions to take → External Data Integration (RAG)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — A developer needs to switch from Gemini to Claude without rewriting the application → Standardized Interfaces and Modularity; A developer needs to build an app that answers questions from a company knowledge base → Agentic Capabilities and Automation; A developer needs to build a workflow where the LLM autonomously decides which actions to take → External Data Integration (RAG)",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Standardized Interfaces and Modularity directly enables provider switching without rewrites, External Data Integration (RAG) directly supports connecting an LLM to a knowledge base for question answering, and Agentic Capabilities and Automation directly addresses building workflows where the LLM autonomously decides which actions to take.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "92868db7-2bab-4011-8dcf-0e68ac0fdf9b",
+    "question_key": "lc_q5_core_components_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is building an LLM application that needs to connect to an external weather API and a calendar service. Which LangChain core component is most relevant to integrating these external services into the application?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Apply",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Agents",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because Tools is the LangChain core component designed for integrating external services and functions into an LLM application — connecting to a weather API and a calendar service are exactly the kinds of external integrations that Tools enables.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "1afc646e-983f-4fb9-9b0e-608180cd676c",
+    "question_key": "lc_q5_core_components_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is reviewing LangChain's architecture. They know three of the four core components: Models, Tools, and Agents. The fourth core component, which helps structure interactions with LLMs in a clean and consistent way, is \\_\\_\\_\\_\\_\\_\\_.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Apply",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Chains",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Retrievers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Embeddings",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Messages is the fourth LangChain core component alongside Models, Tools, and Agents, and it is specifically described as helping structure interactions with LLMs in a clean and consistent way.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "eb85958b-d9d1-498c-9736-94fe714e80f9",
+    "question_key": "lc_q5_core_components_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "LangChain's core components — Models, Messages, Tools, and Agents — together cover the key concerns of accessing LLMs, structuring interactions, integrating external services, and enabling autonomous behavior.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Analyze",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 (True) is correct because the four core components are explicitly listed as Models, Messages, Tools, and Agents, and together they address the key concerns of LLM application development — Models for accessing providers, Messages for structuring interactions, Tools for external integrations, and Agents for autonomous capabilities.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "fa0ead7b-2d13-4bc7-bd5d-e1afa88517e0",
+    "question_key": "lc_q5_core_components_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer replaces LangChain's Messages component with a custom conversation handler, arguing that Messages is not a core component and can be freely substituted without affecting LangChain's architecture.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Apply",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because Messages is explicitly listed as one of LangChain's four core components alongside Models, Tools, and Agents — the developer's claim that it is not a core component is incorrect, and arbitrarily substituting it would affect the standardized interaction structure LangChain provides.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "5b63a623-8d45-4727-b151-e1dcb2ad187b",
+    "question_key": "lc_q5_core_components_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: LangChain's Models component provides standardized interfaces that give developers access to over 100 LLM provider integrations.\\n\\nStatement II: LangChain's Messages component helps structure interactions with LLMs in a clean and consistent way.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Analyze",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II are correct",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II is correct",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_3 is correct because Statement I accurately reflects that LangChain's standard model interfaces provide access to 100+ provider integrations, and Statement II accurately reflects that Models and Messages help structure interactions with LLMs in a clean and consistent way — these are independently verifiable claims about two distinct core components.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "6abfd88e-5895-4201-8c4e-8d1bffcb82c6",
+    "question_key": "lc_q5_core_components_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is designing an LLM application that needs to access a language model, structure the conversation, and integrate an external search service. Which LangChain core components are directly relevant to these three requirements? (Select all that apply)",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Apply",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Messages",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Retrievers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1, OPTION_2, and OPTION_4 are correct because Models addresses accessing a language model, Messages addresses structuring the conversation, and Tools addresses integrating an external search service. Retrievers is not listed among LangChain's four core components (Models, Messages, Tools, Agents).",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a1f2ac9e-9694-4b34-8f31-bebf1c8b2d17",
+    "question_key": "lc_q5_core_components_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer is auditing their LangChain application to ensure they are using the framework's core components correctly. Which of the following are core components they should expect to find?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Understand",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Models — provide standardized interfaces to LLM providers",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Tools — enable integration of external services and functions",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Agents — enable autonomous decision-making in the application",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_4 is correct because Models, Tools, and Agents are all explicitly listed as LangChain core components, and each option independently and completely describes a core component with its associated role — all three are valid components the developer should expect to find in a LangChain application.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "ebcb5e48-d0da-44b0-8f30-6b8f7f3b22f6",
+    "question_key": "lc_q5_core_components_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "A developer claims that LangChain's core components include Models, Messages, Tools, and Agents. A colleague challenges this, suggesting one of these is not actually a core component. Which option correctly identifies the colleague's challenge as unfounded?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Understand",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The colleague is wrong — all four are explicitly listed as LangChain's core components",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The colleague is right — Agents is not a core component but an advanced add-on",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The colleague is right — Messages is not a core component but a utility helper",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Models, Messages, Tools, and Agents are all explicitly listed as LangChain's core components — the colleague's challenge is unfounded, and the developer's claim is accurate.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "110814b0-4e80-4200-aaf6-c6f6e53907da",
+    "question_key": "lc_q5_core_components_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each LangChain core component in **Column A** with the developer need in **Column B** that it most directly addresses.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "LangChain Core Components",
+        "Apply",
+        "Identify and understand LangChain's core components and their roles",
+        "lc_q5_core_components_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "**Column A** → **Column B** — Models → A developer needs to access and switch between different LLM providers; Messages → A developer needs to structure conversation interactions with an LLM consistently; Tools → A developer needs to integrate an external API into the LLM workflow; Agents → A developer needs the LLM application to autonomously decide which actions to perform",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Models → A developer needs to structure conversation interactions with an LLM consistently; Messages → A developer needs to access and switch between different LLM providers; Tools → A developer needs the LLM application to autonomously decide which actions to perform; Agents → A developer needs to integrate an external API into the LLM workflow",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Models → A developer needs to integrate an external API into the LLM workflow; Messages → A developer needs the LLM application to autonomously decide which actions to perform; Tools → A developer needs to access and switch between different LLM providers; Agents → A developer needs to structure conversation interactions with an LLM consistently",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "**Column A** → **Column B** — Models → A developer needs to access and switch between different LLM providers; Messages → A developer needs to integrate an external API into the LLM workflow; Tools → A developer needs to structure conversation interactions with an LLM consistently; Agents → A developer needs the LLM application to autonomously decide which actions to perform",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because Models provide standardized interfaces to LLM providers for access and switching, Messages help structure interactions with LLMs in a clean and consistent way, Tools enable integration of external services and APIs, and Agents provide the autonomous decision-making capability — each component maps directly to the developer need it addresses.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "76f4e2a8-6173-43a6-9784-48747e1bca1e",
+    "question_key": "lc_q7_securing_api_key_v2",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "How is the Gemini API key retrieved from Colab Secrets in the notebook code?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_v2"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`userdata.get('GEMINI_API_KEY')` from `google.colab`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`os.environ.get('GEMINI_API_KEY')` from the `os` module",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`secrets.load('GEMINI_API_KEY')` from `langchain.secrets`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`api_key = init_chat_model('GEMINI_API_KEY')` directly",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The API key is retrieved using `userdata.get('GEMINI_API_KEY')` imported from `google.colab`, which reads the key stored in Colab Secrets without exposing it in plain text.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d8636c19-70e2-4605-a6d6-ff46c4cf6139",
+    "question_key": "lc_q7_securing_api_key_fill",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "To retrieve the Gemini API key stored in Colab Secrets, the code calls `userdata.get('GEMINI_API_KEY')` after importing `userdata` from `\\_\\_\\_\\_\\_\\_\\_`.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_fill"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "`google.colab`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "`langchain.chat_models`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`langchain_google_genai`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "`google.auth`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`userdata` is imported from `google.colab`, as shown in the code `from google.colab import userdata`, which is the module that provides access to Colab Secrets.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "204c89f2-bd0f-4b8f-b04d-5590e8682027",
+    "question_key": "lc_q7_securing_api_key_tf_true",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Colab Secrets allows the Gemini API key to be accessed in code without writing the key value in plain text inside the notebook.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_tf_true"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is true. Colab Secrets hides the API key from the notebook code; it is accessed securely via `userdata.get('GEMINI_API_KEY')` without ever exposing the key value in plain text.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "8e5a4dd2-2f88-4a43-9554-36cb92dea5d5",
+    "question_key": "lc_q7_securing_api_key_tf_false",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Writing the Gemini API key directly in the notebook code is the recommended approach because `init_chat_model` requires the key to be visible in the source file.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_tf_false"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "True",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "False",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "This statement is false. The recommended approach is to store the key in Colab Secrets and retrieve it via `userdata.get('GEMINI_API_KEY')`, keeping it hidden from the notebook code. `init_chat_model` accepts the key through the `api_key` parameter, not from plain text in the source.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "825759ef-b706-4a0a-b670-601d6543a25b",
+    "question_key": "lc_q7_securing_api_key_sb_two",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Statement I: Colab Secrets is used to hide the API key from the notebook code so it is not exposed in plain text.\\n\\nStatement II: The API key stored in Colab Secrets is passed to `init_chat_model` via the `api_key` parameter.",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_sb_two"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "Only Statement I",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Only Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "Both Statement I and Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "Neither Statement I nor Statement II",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Both statements are correct. Statement I is correct because Colab Secrets hides the key from plain-text code. Statement II is correct because the retrieved key is assigned to `api_key` and passed to `init_chat_model` as the `api_key` parameter, as shown in the code example.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "a99fca25-71ef-43fe-bf36-9ac5eb00fc5c",
+    "question_key": "lc_q7_securing_api_key_multi",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MORE_THAN_ONE_MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following are true about how the Gemini API key is handled in the LangChain setup shown in the material?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_multi"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The key is stored in Colab Secrets to avoid exposing it in the notebook",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The key is retrieved using `userdata.get('GEMINI_API_KEY')`",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The key is passed to `init_chat_model` via the `api_key` parameter",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "The key is embedded as a plain string directly inside `init_chat_model`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Options 1, 2, and 3 are all correct. The key is stored in Colab Secrets for security, retrieved with `userdata.get('GEMINI_API_KEY')`, and then passed to `init_chat_model` as the `api_key` argument. Option 4 is incorrect — embedding the key as a plain string in the code is exactly what Colab Secrets is meant to avoid.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "2c3df75b-80ac-4168-adbe-ed22fdf19cd7",
+    "question_key": "lc_q7_securing_api_key_all",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describe the role of Colab Secrets in the Gemini API key setup?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_all"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "It hides the API key so it is not written in plain text in the notebook",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It allows the key to be accessed securely via `userdata.get()`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "It keeps the key separate from the notebook code for safe usage",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "All of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "All of the given options are correct. Colab Secrets hides the key from plain-text code, enables secure retrieval via `userdata.get('GEMINI_API_KEY')`, and keeps the key separate from the notebook source — all of which are the stated purposes of using Colab Secrets.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "294e41e1-cac3-475f-9c11-ed67551b82fc",
+    "question_key": "lc_q7_securing_api_key_none",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Which of the following correctly describes how the Gemini API key is managed in the LangChain setup?",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_none"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "The key is written as a plain string directly inside the `init_chat_model` call",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The key is stored in a local `.env` file and loaded with `python-dotenv`",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "The key is hard-coded at the top of the notebook as a global variable",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "None of the given options",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "None of the given options is correct. The material shows the key is stored in Colab Secrets and retrieved via `userdata.get('GEMINI_API_KEY')` — not written inline, not loaded from a `.env` file, and not hard-coded as a global variable.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_id": "d33923c9-bda6-4ac4-90a3-c3e4af6db15a",
+    "question_key": "lc_q7_securing_api_key_match",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "MULTIPLE_CHOICE",
+    "question": {
+      "content": "Match each item in List I with its correct description in List II.\\n\\n**List I**\\nA. `from google.colab import userdata`\\nB. `userdata.get('GEMINI_API_KEY')`\\nC. `api_key=api_key`\\n\\n**List II**\\n1. Passes the retrieved key to the chat model initializer\\n2. Imports the module that provides access to Colab Secrets\\n3. Reads the stored API key value from Colab Secrets",
+      "content_type": "MARKDOWN",
+      "tag_names": [
+        "Introduction to LangChain",
+        "Securing the API Key",
+        "UNDERSTAND",
+        "securing_api_key",
+        "lc_q7_securing_api_key_match"
+      ],
+      "multimedia": []
+    },
+    "options": [
+      {
+        "content": "A-2, B-3, C-1",
+        "content_type": "MARKDOWN",
+        "is_correct": true,
+        "multimedia": []
+      },
+      {
+        "content": "A-1, B-2, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-3, B-1, C-2",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      },
+      {
+        "content": "A-2, B-1, C-3",
+        "content_type": "MARKDOWN",
+        "is_correct": false,
+        "multimedia": []
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The correct mapping is A-2, B-3, C-1. `from google.colab import userdata` imports the module that provides access to Colab Secrets (2). `userdata.get('GEMINI_API_KEY')` reads the stored key value from Colab Secrets (3). `api_key=api_key` passes the retrieved key to `init_chat_model` (1).",
+      "content_type": "MARKDOWN"
+    }
+  }
+]

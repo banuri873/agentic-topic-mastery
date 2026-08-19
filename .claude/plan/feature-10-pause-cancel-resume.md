@@ -1,6 +1,6 @@
 # Feature 10 — Pause / Cancel / Resume a running run
 
-**Status:** planned (current increment). Spec touch-points: `01 §2/§4/§5/§6`, `02 §1/§5`, `07 §A.1/§A.3/§B.2/§B.3/§B.4`, `09 R20`.
+**Status:** built (Feature 10). Spec touch-points: `01 §2/§4/§5/§6`, `02 §1/§5`, `07 §A.1/§A.3/§B.2/§B.3/§B.4`, `09 R20`.
 
 ## Why
 Once a run starts there is no way to stop it. The driver (`backend/agent/run.py::_drive`)

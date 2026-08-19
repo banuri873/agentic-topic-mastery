@@ -1,6 +1,6 @@
 # 00 — Overview & Build Status
 
-> **Read this first — it's the whole picture.** What the app does, the **as-built end-to-end flow and how each stage is checked**, then **what shipped vs. what is future**. The other docs (`01`–`09`) are the detailed contracts. This document reflects the system **as actually built** (four workflows: `classroom_quiz`, `mcq_practice`, `module_quiz`, and `mock_interview` — all shipped; see `05` and `10`).
+> **Read this first — it's the whole picture.** What the app does, the **as-built end-to-end flow and how each stage is checked**, then **what shipped vs. what is future**. The other docs (`01`–`09`) are the detailed contracts. This document reflects the system **as actually built** (five workflows: `classroom_quiz`, `mcq_practice`, `module_quiz`, `mock_interview`, and `content_audit` — all shipped; see `05` and `10`).
 
 ---
 

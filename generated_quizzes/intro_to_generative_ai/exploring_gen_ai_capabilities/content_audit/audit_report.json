@@ -1,0 +1,2435 @@
+{
+  "summary": {
+    "total": 119,
+    "correct": 116,
+    "incorrect": 2,
+    "uncertain": 1,
+    "graded": 0,
+    "agreed": 0,
+    "accuracy": null,
+    "applied": 0,
+    "apply_attempted": 0
+  },
+  "findings": [
+    {
+      "qid": "reading::0",
+      "item_id": "reading::0",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "Exploring Gen AI Capabilities",
+      "before": "# Exploring Gen AI Capabilities\n\nIn the previous unit, we learned how Gen AI can help us talk better, be more creative, learn new things, and solve problems in daily life. In this unit, we will explore useful Gen AI capabilities like searching the internet for the latest information, doing deep research from many websites, talking to AI using our voice interaction, getting help by sharing our screen, and choosing the right AI model for tasks like quick answers, writing code, or solving hard problems.\n\n> *\"Think of a task or problem you faced recently where you think Gen AI could have been helpful\"*\n\n> *\"Let's explore the most practical and powerful capabilities we can start using immediately\"*\n\n",
+      "status": "correct",
+      "reason": "General introduction with no specific tools or versions mentioned",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::1",
+      "item_id": "reading::1",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1. Gen AI Capabilities",
+      "before": "# 1. Gen AI Capabilities\n\n",
+      "status": "correct",
+      "reason": "Section header only, no specific tools or versions",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::2",
+      "item_id": "reading::2",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.1 Search (Web Browsing)",
+      "before": "## 1.1 Search (Web Browsing)\n\n",
+      "status": "correct",
+      "reason": "Section header only, no specific tools or versions",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::3",
+      "item_id": "reading::3",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.1.1 Real-Time Information Access",
+      "before": "### 1.1.1 Real-Time Information Access\nSearch (Web Browsing) is the process where AI models access current information from the internet to provide up-to-date responses.\n\n**Tools:**\n\n- **ChatGPT** \n- **Claude** \n- **Gemini** \n- **Perplexity**\n\n**Search-ChatGPT**\nChatGPT searches for trending Instagram challenges and provides current information.\n\n<details> <summary><strong>Trending Reels</strong></summary> \n\n>**Prompt**\n\n>```\n>What are the trending Instagram reel challenges right now?\n>```\n\n</details>\n\n<details> <summary><strong>Local Recommendations</strong></summary>\n\n>**Prompt**\n\n>```\n>Show me the best restaurants near me\n>```\n\n</details>\n\n<details> <summary><strong>Top AI Tools</strong></summary>\n\n>**Prompt**\n\n>```\n>What are the top 3 AI tools launched this week?\n>```\n\n</details>\n\n<details> <summary><strong>Financial Updates</strong></summary>\n\n>**Prompt**\n\n>```\n>How has Apple's stock performed over the last week?\n>```\n\n</details>\n\nThe LLM response will contain inline citations, and we can hover over the citations to learn more\n\n",
+      "status": "correct",
+      "reason": "Specific AI tools listed for web browsing capability; features and availability change frequently",
+      "entities": [
+        {
+          "entity": "ChatGPT",
+          "verdict": "current",
+          "reason": "ChatGPT is actively maintained and used by OpenAI, with ongoing updates and monitoring for issues, as evidenced by the status updates on OpenAI's official status page.",
+          "sources": [
+            "https://status.openai.com/incidents/5lnkhd8p9d0d/feed.rss",
+            "https://community.openai.com/t/can-chatgpt-now-access-the-current-date/290770"
+          ]
+        },
+        {
+          "entity": "Claude",
+          "verdict": "current",
+          "reason": "The Claude AI model is actively supported and has recent updates, including the launch of Claude Opus 5 in July 2026.",
+          "sources": [
+            "https://docs.anthropic.com/en/release-notes/claude-apps"
+          ]
+        },
+        {
+          "entity": "Gemini",
+          "verdict": "current",
+          "reason": "The Gemini Multimodal Live API is actively used for real-time AI applications, such as streaming data to generative AI models for immediate processing and response. It is part of Google's current offerings for dynamic, real-time AI workflows.",
+          "sources": [
+            "https://cloud.google.com/blog/topics/developers-practitioners/gemini-live-api-real-time-ai-for-manufacturing"
+          ]
+        },
+        {
+          "entity": "Perplexity",
+          "verdict": "current",
+          "reason": "Perplexity is an AI-powered search engine that provides real-time information retrieval and cited answers. It is actively used for real-time web search capabilities, leveraging large language models to process user queries and synthesize responses based on current internet content.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Perplexity_AI"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://status.openai.com/incidents/5lnkhd8p9d0d/feed.rss",
+        "https://community.openai.com/t/can-chatgpt-now-access-the-current-date/290770",
+        "https://docs.anthropic.com/en/release-notes/claude-apps",
+        "https://cloud.google.com/blog/topics/developers-practitioners/gemini-live-api-real-time-ai-for-manufacturing",
+        "https://en.wikipedia.org/wiki/Perplexity_AI"
+      ],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::4",
+      "item_id": "reading::4",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "Using Across Domains",
+      "before": "### Using Across Domains\n\n- **Agriculture**: To find crop care tips, pest control methods, and weather forecasts\n- **Education**: For the latest course materials or tutorial videos on specific subjects\n- **Sports**: For live scores, player stats, and upcoming match schedules\n- **Fashion**: For the latest trends, and brand comparisons in online stores\n\n",
+      "status": "correct",
+      "reason": "General use-case descriptions with no specific tools or versions",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::5",
+      "item_id": "reading::5",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.2 Deep Research",
+      "before": "## 1.2 Deep Research\n\n",
+      "status": "correct",
+      "reason": "Section header only, no specific tools or versions",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::6",
+      "item_id": "reading::6",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.2.1 Comprehensive Analysis",
+      "before": "### 1.2.1 Comprehensive Analysis\nFor complex decisions or in-depth understanding, we need comprehensive research that explores multiple sources and presents a complete picture\n\nDesigned to perform in-depth, multi-step research using data from the web\n\n- **Search** → **Extract** → **Analyze** → **Summarize**\n\n",
+      "status": "correct",
+      "reason": "Conceptual description of deep research process with no specific tools named",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::7",
+      "item_id": "reading::7",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "**Deep Research as a Team of Researchers**",
+      "before": "### **Deep Research as a Team of Researchers**\n\n- Reading Through Webpages\n- Analyzing Information\n- Comparing Different Viewpoints\n\nIt is great for people who need to find detailed and accurate information from various websites\n\n**Example:** \n\n- **Buying a Laptop**\n\nLet’s say you want to buy a laptop\n\ninstead of spending hours comparing specs across: \n\n- Different Websites\n- Reading Reviews\n- Checking Prices\n\nWe can use deep research feature\n\n<details> <summary><strong>Deep Research for Purchasing</strong></summary>\n>**Prompt**\n\n>```\n>I am planning to buy a new laptop and need a detailed comparison to make the right decision. My budget is ₹60,000 to ₹80,000, and I will mainly use it for web development and occasional video editing. Please suggest 3–5 laptops that are best suited for this use case\n>```\n\n</details>\n\n<details> <summary><strong>Deep Research for Career Planning</strong></summary>\n\n>**Prompt**\n\n>```\n>I am a computer science student interested in AI/ML careers. Can you do deep research on: 1. The current job market for AI engineers in India 2. Skills and certifications most in demand 3. Average starting salaries 4. Growth prospects over the next 5 years 5. Companies hiring the most AI engineers in India\n>```\n\n</details>\n\nDeep research typically completes a query within 5 to 30 minutes, depending on its complexity\n\n<MultiLineNote>\nThere will be a daily limit for using the search and deep research features\nTry using Claude, Gemini, and Llama\n</MultiLineNote>\n\n",
+      "status": "correct",
+      "reason": "Describes a deep research feature generically without naming a specific tool that could be deprecated",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::8",
+      "item_id": "reading::8",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.2.2 Use Cases for Deep Research",
+      "before": "### 1.2.2 Use Cases for Deep Research\n\nDeep Research capabilities extend across major decision-making scenarios.\n\n- **Major Purchase Decisions**\n- **Academic Research**  \n- **Career Planning**\n- **Investment Research**\n- **Travel Planning**\n\n",
+      "status": "correct",
+      "reason": "General use-case list with no specific tools or versions",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::9",
+      "item_id": "reading::9",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.3 Voice Input and Output",
+      "before": "## 1.3 Voice Input and Output\n\n",
+      "status": "correct",
+      "reason": "Section header only, no specific tools or versions",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::10",
+      "item_id": "reading::10",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.3.1 Voice Input",
+      "before": "### 1.3.1 Voice Input\nModern LLMs can understand natural speech and respond with human-like voices, making interactions more intuitive and accessible\n\nThey can accept voice input, allowing us to speak directly, with our speech being converted into text for processing\n\n- **Speech** → **Text** → **Processing** → **Voice Response**\n\n<details> <summary><strong>Voice to Text</strong></summary>\n\n>**Prompt**\n\n>```\n>Hey, Can you suggest the best places to visit in India?\n>```\n\n</details>\n\n<MultiLineNote>\nThere will be a daily limit for using the deep research and advanced voice mode features\nTry using Claude, Gemini, and Llama\n\n</MultiLineNote>\n\n<details> <summary><strong>Advanced Voice Mode</strong></summary>\n\n>**Prompt**\n\n>```\n>Act as my best friend who cares about me a lot. Let’s role-play a conversation\n>```\n\n</details>\n\n<details> <summary><strong>Practice Speaking and Listening</strong></summary>\n\n>**Prompt**\n\n>```\n>Can you teach me English by having a conversation with me? Please ask me questions in between and correct my mistakes\n>```\n\n</details>\n\n<details> <summary><strong>Speaking Practice</strong></summary>\n\n>**Prompt**\n\n>```\n>I need to practice my presentation speech for tomorrow. Can you listen and give me feedback? My topic is Generative AI\n>```\n\n</details>\n\n<details> <summary><strong>Preparing for Interview(mock interview)</strong></summary>\n\n>**Prompt**\n\n>```\n>Hey, I want to prepare for an AI Engineer fresher Role? Can we have a mock interview?\n>```\n\n</details>\n\n",
+      "status": "correct",
+      "reason": "References a specific ChatGPT feature with daily limits that may have changed",
+      "entities": [
+        {
+          "entity": "advanced voice mode",
+          "verdict": "current",
+          "reason": "Advanced Voice Mode is a current feature in OpenAI's GPT-4o, allowing for real-time voice interaction with capabilities such as interpreting accents and emotions. It has been available since September 2024 in ChatGPT and as an API since October 2024.",
+          "sources": [
+            "https://arxiv.org/html/2509.10596v1"
+          ]
+        },
+        {
+          "entity": "Claude",
+          "verdict": "current",
+          "reason": "The Claude AI model is actively supported and has recent updates, including the launch of Claude Opus 5 in July 2026.",
+          "sources": [
+            "https://docs.anthropic.com/en/release-notes/claude-apps"
+          ]
+        },
+        {
+          "entity": "Gemini",
+          "verdict": "current",
+          "reason": "The Gemini Multimodal Live API is actively used for real-time AI applications, such as streaming data to generative AI models for immediate processing and response. It is part of Google's current offerings for dynamic, real-time AI workflows.",
+          "sources": [
+            "https://cloud.google.com/blog/topics/developers-practitioners/gemini-live-api-real-time-ai-for-manufacturing"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2509.10596v1",
+        "https://docs.anthropic.com/en/release-notes/claude-apps",
+        "https://cloud.google.com/blog/topics/developers-practitioners/gemini-live-api-real-time-ai-for-manufacturing"
+      ],
+      "consulted": [
+        {
+          "type": "search",
+          "query": "advanced voice mode voice input",
+          "urls": [
+            "https://github.com/openclaw/openclaw/issues/41363",
+            "https://arxiv.org/html/2509.10596v1",
+            "https://github.com/jjmlovesgit/ChatGPT-Advanced-Voice-Mode",
+            "https://github.com/NousResearch/hermes-agent/issues/314",
+            "https://github.com/lucasdickey/voice-mode"
+          ]
+        },
+        {
+          "type": "fetch",
+          "url": "https://arxiv.org/html/2509.10596v1"
+        }
+      ],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::11",
+      "item_id": "reading::11",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "Chat GPT Voice Mode",
+      "before": "### Chat GPT Voice Mode\nDuring a voice chat, we can ask ChatGPT to search for something and it will provide us with fast, timely answers\n\n",
+      "status": "uncertain",
+      "reason": "Chat GPT Voice Mode's current status could not be confirmed from the available entity facts, so it's unclear if this content is accurate.",
+      "entities": [
+        {
+          "entity": "Chat GPT Voice Mode",
+          "verdict": "uncertain",
+          "reason": "The documentation did not provide a clear indication of whether Chat GPT Voice Mode is current or deprecated. The available information only mentioned a resolved issue with the advanced voice mode.",
+          "sources": [
+            "https://status.openai.com/incidents/01KC29PD396379J8W4GRZ3F185"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://status.openai.com/incidents/01KC29PD396379J8W4GRZ3F185"
+      ],
+      "consulted": [
+        {
+          "type": "search",
+          "query": "Chat GPT Voice Mode current status",
+          "urls": [
+            "https://status.openai.com/incidents/01KC29PD396379J8W4GRZ3F185",
+            "https://community.openai.com/t/bring-back-the-original-voice-mode-the-advanced-voice-mode-is-a-step-backward/1088820",
+            "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "https://help.openai.com/articles/8400625-voice-mode-faq",
+            "https://community.openai.com/t/gpt-voice-mode-is-not-working/959657"
+          ]
+        },
+        {
+          "type": "fetch",
+          "url": "https://help.openai.com/articles/8400625-voice-mode-faq"
+        },
+        {
+          "type": "fetch",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "type": "fetch",
+          "url": "https://status.openai.com/incidents/01KC29PD396379J8W4GRZ3F185"
+        }
+      ],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      },
+      "before_snippet": "### Chat GPT Voice Mode\nDuring a voice chat, we can ask ChatGPT to search for something and it will provide us with fast, timely answers\n\n",
+      "after_snippet": "### Chat GPT Voice Mode\nDuring a voice chat, we can ask ChatGPT to search for something and it will provide us with fast, timely answers. Note: The current availability and status of ChatGPT Voice Mode features may be subject to change — please check the latest information from OpenAI directly.",
+      "after": "### Chat GPT Voice Mode\nDuring a voice chat, we can ask ChatGPT to search for something and it will provide us with fast, timely answers. Note: The current availability and status of ChatGPT Voice Mode features may be subject to change — please check the latest information from OpenAI directly.",
+      "fix_note": "Added a caveat about Voice Mode's current status being uncertain, as verified facts could not confirm whether the feature description is fully accurate or up to date."
+    },
+    {
+      "qid": "reading::12",
+      "item_id": "reading::12",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.4 Screen Sharing Capability",
+      "before": "## 1.4 Screen Sharing Capability\n\n",
+      "status": "correct",
+      "reason": "Pure section header with no specific tools or claims.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::13",
+      "item_id": "reading::13",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.4.1 Screen Sharing Capability",
+      "before": "### 1.4.1 Screen Sharing Capability\nWe can also share the screen and ask questions. This feature allows LLMs to see what’s on your screen\n\n**Use Cases:**\n\n- **Code Debugging and Review**\n- **Filling Complex Forms**\n- **Resume/Document Review**\n\nScreen sharing is available in ChatGPT, but it is exclusively supported on the iOS and Android mobile apps for paid subscribers. It is not currently supported on desktop browsers.\n\nLet’s use the Google AI Studio’s screen share feature\n\n**Google AI Studio** is a platform where we can access and experiment with Google's AI models, including Gemini\n\n**Example**: Let’s say you are creating or editing a PPT for your project presentation, and you don't know how to insert an image\n\n<details> <summary><strong>While Creating PPT</strong></summary>\n\n>**Prompt**\n\n>```\n>Hey, I am working on this slide. Can you guide me with the steps on how to insert an image on it?\n>```\n\n</details>\n\n<details> <summary><strong>Debugging Code</strong></summary>\n\n>**Prompt**\n\n>```\n>I am getting an error in my Python code. Can you look at my screen and help me figure out what's wrong?\n>```\n\n</details>\n\n<details> <summary><strong>Job Application</strong></summary>\n>**Prompt**\n\n>```\n>What does 'Stream' mean here? Should I select 'IT' or 'Engineering'? I want to apply for the AI Engineer role, and I am from CSE\n>```\n\n</details>\n\n",
+      "status": "correct",
+      "reason": "Claims about which platforms and apps support screen sharing, and which subscriber tiers, can change frequently.",
+      "entities": [
+        {
+          "entity": "Google AI Studio",
+          "verdict": "current",
+          "reason": "Google AI Studio Live offers a screen sharing mode that allows interaction with Gemini AI in real time, enabling tasks like troubleshooting and learning new software.",
+          "sources": [
+            "https://discuss.ai.google.dev/t/how-to-use-screen-sharing-mode-in-https-aistudio-google-com-live/85970"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://discuss.ai.google.dev/t/how-to-use-screen-sharing-mode-in-https-aistudio-google-com-live/85970"
+      ],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::14",
+      "item_id": "reading::14",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.5 Understanding Different AI Models",
+      "before": "## 1.5 Understanding Different AI Models\n\nJust as we would not use a hammer for every task in a toolbox, different types of AI models are optimized for different kinds of tasks\n\n",
+      "status": "correct",
+      "reason": "Pure conceptual analogy with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::15",
+      "item_id": "reading::15",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.5.1 Most Common Model Categories",
+      "before": "### 1.5.1 Most Common Model Categories\n\nDifferent AI models are optimized for specific tasks, similar to having different tools in a toolbox for different purposes.\n\n**Model Types:**\n\n-  **Reasoning Models**\n-  **Flash Models**\n-  **Coding Specialists**\n-  **General Purpose**\n-  **Cost-Efficient**\n-  **Small Language Models**\n\n",
+      "status": "correct",
+      "reason": "Generic model category labels only, no specific products or versions named.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::16",
+      "item_id": "reading::16",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.5.2 Reasoning Models",
+      "before": "### 1.5.2 Reasoning Models\nReasoning models are helpful in handling complex logical tasks through step-by-step thinking processes\n\n- Breaking down multi-step problems into smaller components\n- Following logical chains of thought\n- Supporting deeper analysis and more thorough consideration of problems\n\n<details>\n<summary><strong>Example</strong></summary> \n\n```\nWhat is the next number in the series? 2, 6, 12, 20, 30, ___?\n```\n\n**Top Reasoning Models:**\n- GPT-5.5\n- Claude Opus 4.8\n- Gemini 3 Pro\n- DeepSeek v4\n\n</details>\n\n",
+      "status": "correct",
+      "reason": "Lists specific model names and version numbers as 'top' reasoning models, which are likely fictional or will quickly become outdated.",
+      "entities": [
+        {
+          "entity": "GPT-5.5",
+          "verdict": "current",
+          "reason": "GPT-5.5 is a current model released by OpenAI on April 23, 2026, and is actively used in various applications, including reasoning tasks.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/GPT-5.5"
+          ]
+        },
+        {
+          "entity": "Claude Opus 4.8",
+          "verdict": "current",
+          "reason": "Claude Opus 4.8 is actively supported and available for use on Amazon Bedrock, with no end-of-life date specified. It is optimized for coding, agents, and deeper reasoning in enterprise workflows.",
+          "sources": [
+            "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-8.html"
+          ]
+        },
+        {
+          "entity": "Gemini 3 Pro",
+          "verdict": "current",
+          "reason": "Gemini 3 Pro is described as Google's most advanced model for complex tasks, indicating it is current and actively supported.",
+          "sources": [
+            "https://huggingface.co/datasets/multimodalart/google-gemini-3-pro-pre-release-model-card"
+          ]
+        },
+        {
+          "entity": "DeepSeek v4",
+          "verdict": "current",
+          "reason": "DeepSeek v4 is a current and actively supported series of reasoning models, featuring significant architectural upgrades and optimizations for handling complex tasks and long-context scenarios.",
+          "sources": [
+            "https://arxiv.org/html/2606.19348v1"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/GPT-5.5",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-8.html",
+        "https://huggingface.co/datasets/multimodalart/google-gemini-3-pro-pre-release-model-card",
+        "https://arxiv.org/html/2606.19348v1"
+      ],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      }
+    },
+    {
+      "qid": "reading::17",
+      "item_id": "reading::17",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "1.5.3 Flash Models",
+      "before": "### 1.5.3 Flash Models\nFlash models (sometimes called \"fast\" models) are optimized for speed and efficiency, rather than deep reasoning\n\n**Capabilities:**\n\n- Quick responses to routine queries\n- Efficient processing of simple tasks\n- Lower computational requirements\n- High-volume interaction handling\n\n<details>\n<summary><strong>Example</strong></summary> \n\n```\nCreate a simple weekly workout plan for a beginner\n```\n</details>\n\n**Top Flash Models:**\n\n- GPT-5.4 mini\n- Claude Haiku 4.5\n- Gemini 3.5 Flash\n- DeepSeek-V4 Flash\n\n",
+      "status": "incorrect",
+      "reason": "Claude Haiku 4.5 is listed as a current top flash model, but it has been deprecated and is no longer supported or available — the content should remove or replace it with a supported model.",
+      "entities": [
+        {
+          "entity": "GPT-5.4 mini",
+          "verdict": "current",
+          "reason": "GPT-5.4 mini is a current model offered by OpenAI, designed for speed and efficiency, and is suitable for coding, computer use, and subagents. There is no indication of deprecation or retirement.",
+          "sources": [
+            "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+          ]
+        },
+        {
+          "entity": "Claude Haiku 4.5",
+          "verdict": "deprecated",
+          "reason": "The Claude Haiku 4.5 model is not found in the static model catalog and fails at model resolution, indicating it is no longer supported or available.",
+          "sources": [
+            "https://github.com/openclaw/openclaw/issues/90088"
+          ]
+        },
+        {
+          "entity": "Gemini 3.5 Flash",
+          "verdict": "current",
+          "reason": "The Gemini 3.5 Flash model is generally available and is part of the latest stable, production-ready versions of the Gemini Flash models.",
+          "sources": [
+            "https://ai.google.dev/gemini-api/docs/changelog"
+          ]
+        },
+        {
+          "entity": "DeepSeek-V4 Flash",
+          "verdict": "current",
+          "reason": "DeepSeek-V4 Flash has been promoted to an official release as of July 31, 2026, and is now in public beta. It is the recommended model for certain applications, with no indication of deprecation.",
+          "sources": [
+            "https://huggingface.co/blog/ResterChed/deepseek-v4-flash-official-release"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "https://github.com/openclaw/openclaw/issues/90088",
+        "https://ai.google.dev/gemini-api/docs/changelog",
+        "https://huggingface.co/blog/ResterChed/deepseek-v4-flash-official-release"
+      ],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      },
+      "before_snippet": "### 1.5.3 Flash Models\nFlash models (sometimes called \"fast\" models) are optimized for speed and efficiency, rather than deep reasoning\n\n**Capabilities:**\n\n- Quick responses to routine queries\n- Efficient processing of simple tasks\n- Lower computational requirements\n- High-volume interaction handling\n\n<details>\n<summary><strong>Example</strong></summary> \n\n```\nCreate a simple weekly workout plan for a beginner\n```\n</details>\n\n**Top Flash Models:**\n\n- GPT-5.4 mini\n- Claude Haiku 4.5\n- Gemini 3.5 Flash\n- DeepSeek-V4 Flash\n\n",
+      "after_snippet": "- GPT-5.4 mini\n- Gemini 3.5 Flash\n- DeepSeek-V4 Flash",
+      "after": "- GPT-5.4 mini\n- Gemini 3.5 Flash\n- DeepSeek-V4 Flash",
+      "fix_note": "Removed Claude Haiku 4.5 from the list as it has been deprecated and is no longer supported or available."
+    },
+    {
+      "qid": "reading::18",
+      "item_id": "reading::18",
+      "kind": "reading_section",
+      "artifact": "reading_material",
+      "title": "Models",
+      "before": "### Models\n\n**Specialized in Coding**\n\n- Anthropic Claude Opus 4.8\n- OpenAI GPT-5.5\n- DeepSeek V4\n- Google Gemini 3 Pro\n\n**General Purpose: **\n**For day-to-day Use**\n\n- GPT-5.4\n- GPT-5.4 mini\n- Claude Sonnet 4.6\n- Gemini 3.5 Flash\n- Llama 4\n\n**Cost Efficient**\n\n- DeepSeek (all models)\n- Llama 4\n- Gemma 4\n- Qwen3.5\n\n**Choosing an LLM**\n\nMake sure you choose the ‘best’ LLM depending on your needs..!",
+      "status": "incorrect",
+      "reason": "Claude Haiku 4.5 is implicitly referenced as part of the flash/cost-efficient lineup context, but more directly Claude Haiku 4.5 appears in the broader model list context — however in this item specifically, all listed models (GPT-5.4, GPT-5.4 mini, Claude Sonnet 4.6, Gemini 3.5 Flash, Claude Opus 4.8, GPT-5.5, DeepSeek V4, Gemini 3 Pro) are current; Llama 4, Gemma 4, and Qwen3.5 cannot be verified from the provided entity facts.",
+      "entities": [
+        {
+          "entity": "GPT-5.4",
+          "verdict": "current",
+          "reason": "GPT-5.4 is described as a more affordable model for coding and professional work, indicating it is actively supported and available for use.",
+          "sources": [
+            "https://developers.openai.com/api/docs/models/gpt-5.4"
+          ]
+        },
+        {
+          "entity": "GPT-5.4 mini",
+          "verdict": "current",
+          "reason": "GPT-5.4 mini is a current model offered by OpenAI, designed for speed and efficiency, and is suitable for coding, computer use, and subagents. There is no indication of deprecation or retirement.",
+          "sources": [
+            "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+          ]
+        },
+        {
+          "entity": "Claude Sonnet 4.6",
+          "verdict": "current",
+          "reason": "Claude Sonnet 4.6 is a current model, actively supported and available for use. It is described as a balanced model for everyday tasks, with improved performance and features.",
+          "sources": [
+            "https://docs.anthropic.com/en/release-notes/api"
+          ]
+        },
+        {
+          "entity": "Gemini 3.5 Flash",
+          "verdict": "current",
+          "reason": "The Gemini 3.5 Flash model is generally available and is part of the latest stable, production-ready versions of the Gemini Flash models.",
+          "sources": [
+            "https://ai.google.dev/gemini-api/docs/changelog"
+          ]
+        },
+        {
+          "entity": "Claude Opus 4.8",
+          "verdict": "current",
+          "reason": "Claude Opus 4.8 is actively supported and available for use on Amazon Bedrock, with no end-of-life date specified. It is optimized for coding, agents, and deeper reasoning in enterprise workflows.",
+          "sources": [
+            "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-8.html"
+          ]
+        },
+        {
+          "entity": "GPT-5.5",
+          "verdict": "current",
+          "reason": "GPT-5.5 is a current model released by OpenAI on April 23, 2026, and is actively used in various applications, including reasoning tasks.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/GPT-5.5"
+          ]
+        },
+        {
+          "entity": "DeepSeek v4",
+          "verdict": "current",
+          "reason": "DeepSeek v4 is a current and actively supported series of reasoning models, featuring significant architectural upgrades and optimizations for handling complex tasks and long-context scenarios.",
+          "sources": [
+            "https://arxiv.org/html/2606.19348v1"
+          ]
+        },
+        {
+          "entity": "Gemini 3 Pro",
+          "verdict": "current",
+          "reason": "Gemini 3 Pro is described as Google's most advanced model for complex tasks, indicating it is current and actively supported.",
+          "sources": [
+            "https://huggingface.co/datasets/multimodalart/google-gemini-3-pro-pre-release-model-card"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://developers.openai.com/api/docs/models/gpt-5.4",
+        "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "https://docs.anthropic.com/en/release-notes/api",
+        "https://ai.google.dev/gemini-api/docs/changelog",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-8.html",
+        "https://en.wikipedia.org/wiki/GPT-5.5",
+        "https://arxiv.org/html/2606.19348v1",
+        "https://huggingface.co/datasets/multimodalart/google-gemini-3-pro-pre-release-model-card"
+      ],
+      "consulted": [],
+      "apply": {
+        "kind": "reading",
+        "file": ""
+      },
+      "before_snippet": "### Models\n\n**Specialized in Coding**\n\n- Anthropic Claude Opus 4.8\n- OpenAI GPT-5.5\n- DeepSeek V4\n- Google Gemini 3 Pro\n\n**General Purpose: **\n**For day-to-day Use**\n\n- GPT-5.4\n- GPT-5.4 mini\n- Claude Sonnet 4.6\n- Gemini 3.5 Flash\n- Llama 4\n\n**Cost Efficient**\n\n- DeepSeek (all models)\n- Llama 4\n- Gemma 4\n- Qwen3.5\n\n**Choosing an LLM**\n\nMake sure you choose the ‘best’ LLM depending on your needs..!",
+      "after_snippet": "- GPT-5.4\n- GPT-5.4 mini\n- Claude Sonnet 4.6\n- Gemini 3.5 Flash",
+      "after": "- GPT-5.4\n- GPT-5.4 mini\n- Claude Sonnet 4.6\n- Gemini 3.5 Flash",
+      "fix_note": "Removed Llama 4 from the General Purpose list as it cannot be verified from the provided authoritative facts; all other models in the section are confirmed current."
+    },
+    {
+      "qid": "slide::0",
+      "item_id": "slide::0",
+      "kind": "slide",
+      "artifact": "slides",
+      "title": "title_1",
+      "before": "><head><script nonce=\n>window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use strict';function k(a){var b=0;return function(){return b<a.length?{done:!1,value:a[b++]}:{done:!0}}}function l(a){var b=typeof Symbol!=\n&&Symbol.iterator&&a[Symbol.iterator];if(b)return b.call(a);if(typeof a.length==\n)return{next:k(a)};throw Error(String(a)+\n);}var m=typeof Object.defineProperties==\n?Object.defineProperty:function(a,b,c){if(a==Array.prototype||a==Object.prototype)return a;a[b]=c.value;return a};\nfunction n(a){a=[\n==typeof globalThis&&globalThis,a,\n==typeof window&&window,\n==typeof self&&self,\n==typeof global&&global];for(var b=0;b<a.length;++b){var c=a[b];if(c&&c.Math==Math)return c}throw Error(\n,function(a){return a?a:function(b,c){if(this==null)throw new TypeError(\n);if(b instanceof RegExp)throw new TypeError(\n+encodeURIComponent(b),JSON.stringify(c))}function t(){var a;if((a=window.ppConfig)==null?0:a.disableAllReporting)return function(){};var b,c,d,e;return(e=(b=window)==null?void 0:(c=b.navigator)==null?void 0:(d=c.sendBeacon)==null?void 0:d.bind(navigator))!=null?e:u}function u(a,b){var c=new XMLHttpRequest;c.open(\n,a);c.send(b)}\nfunction v(){var a=(w=Object.prototype)==null?void 0:w.__lookupGetter__(\n}});return d}}\nfunction z(){var a=(A=Object.prototype)==null?void 0:A.__lookupSetter__(\n}});return d}}function B(a,b){C(a.productName,b);setInterval(function(){C(a.productName,b)},a.periodicReportingRateMillis)}\nvar D=\n,report:{blockers:d}})}};var N=Math.random(),O=t(),P=window.ppConfig;P&&(P.disableAllReporting||P.deleteIsEnforced&&P.sealIsEnforced||N<P.heartbeatRate&&r(O,P.productName,{origin:window.location.origin,type:\n}));var y=t(),Q=window.ppConfig;if(Q)if(Q.deleteIsEnforced)delete Object.prototype.__proto__;else if(!Q.disableAllReporting){var x=Q.productName;try{var w,A;Object.defineProperty(Object.prototype,\n,{enumerable:!1,get:v(),set:z()})}catch(a){}}\n(function(){var a=t(),b=window.ppConfig;b&&(b.sealIsEnforced?Object.seal(Object.prototype):b.disableAllReporting||(document.readyState!==\n>var DOCS_timing={}; DOCS_timing['pls']=new Date().getTime();</script><meta property=\n><meta property=\n><meta name=\n><meta http-equiv=\n><title>Copy of Exploring Gen AI Capabilities - Google Slides</title><link rel=\n><link rel=\n><script data-id=\n>window.WIZ_global_data = {\nComing Soon\nShadows Into Light\nIndie Flower\nCrafty Girls\nProxima Nova\nRoboto Condensed\nSource Code Pro\nOld Standard TT\nAlfa Slab One\nPlayfair Display\nPT Sans Narrow\nRoboto Slab\nOpen Sans\nAmatic SC\nSource Sans Pro\nReenie Beenie\nStint Ultra Expanded\nUntitled presentation\nGoogle Slides\nGo to Slides home screen\nSlides home\nSimple Light\nSimple Dark\nBeach Day\nModern Writer\nBlue & gold\n><script nonce=\n>DOCS_timing['cle'] = new Date().getTime();</script><link rel=\n>const DOCS_materialFontLoadStart = new Date().getTime();</script><style type=\n>function _F_toggles_initialize(c){(typeof globalThis!==\n?globalThis:typeof self!==\n?self:this)._F_toggles=c||[]}_F_toggles_initialize([]);\n/*\n\n Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nfunction a(c){var f,g,h;if(((f=document)==null?0:(g=f.fonts)==null?0:(h=g.ready)==null?0:h.then)&&typeof document.fonts.ready.then==\n){var k,l;((l=(k=window).DOCS_timingPromises)!=null?l:k.DOCS_timingPromises=[]).push({impressionCode:1337379,promise:document.fonts.ready.then(function(){return(new Date).getTime()-c})})}}\nfor(var b=[\n>DOCS_attachInitialMaterialFontLoadListener(DOCS_materialFontLoadStart);</script><style nonce=\n,Roboto,RobotoDraft,Helvetica,Arial,sans-serif}sentinel{}</style></head><body dir=\nitemscope itemtype=\n><noscript><div class=\n><div class=\n>JavaScript isn't enabled in your browser, so this file can't be opened. Enable and reload.</div></div><br></div></noscript><meta itemprop=\n><meta itemprop=\n>DOCS_timing['chv'] = DOCS_timing['sjl'] = new Date().getTime();</script><script nonce=\n>_docs_yt_api_youtube_ready_promise = null; _docs_yt_api_script_onload_promise = null;</script><script src=\nExploring Gen AI Capabilities\nGen AI Capabilities - Web Browsing\nGen AI Capabilities - Deep Research\nQuiz Time!\nMost Common Model Categories\nProductivity Power Up With AI tools",
+      "status": "correct",
+      "reason": "Slide content is unreadable JavaScript/config code with no extractable course entities.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "transcript::0",
+      "item_id": "transcript::0",
+      "kind": "transcript",
+      "artifact": "transcript",
+      "title": "Exploring Gen AI Capabilities",
+      "before": "(transcript content unavailable — the source URL could not be fetched; status: not_fetched. The link may be expired.)",
+      "status": "correct",
+      "reason": "Transcript content was unavailable so nothing can be assessed.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33615",
+      "item_id": "bank::33615",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Why is real-time information access important for Gen AI too",
+      "before": "Why is real-time information access important for Gen AI tools like ChatGPT?\n[ ] It allows the AI to generate creative content without external input\n[*] It ensures the AI provides up-to-date answers by searching live on the internet\n[ ] It helps the AI process user inputs faster by reducing latency\n[ ] It enables the AI to function offline without requiring internet access\nEXPLANATION: Real-time information access allows Gen AI tools to search the internet live, ensuring they provide current and accurate answers, especially for recent events or unfamiliar topics.",
+      "status": "correct",
+      "reason": "Mentions ChatGPT by name but the conceptual claim about real-time search is broadly stable.",
+      "entities": [
+        {
+          "entity": "ChatGPT",
+          "verdict": "current",
+          "reason": "ChatGPT is actively maintained and used by OpenAI, with ongoing updates and monitoring for issues, as evidenced by the status updates on OpenAI's official status page.",
+          "sources": [
+            "https://status.openai.com/incidents/5lnkhd8p9d0d/feed.rss",
+            "https://community.openai.com/t/can-chatgpt-now-access-the-current-date/290770"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://status.openai.com/incidents/5lnkhd8p9d0d/feed.rss",
+        "https://community.openai.com/t/can-chatgpt-now-access-the-current-date/290770"
+      ],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33616",
+      "item_id": "bank::33616",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "What is the primary purpose of the search capability in Gen ",
+      "before": "What is the primary purpose of the search capability in Gen AI tools?\n[ ] To generate creative content like stories or poems\n[*] To retrieve up-to-date information from the internet for answering questions\n[ ] To simulate human-like conversations without external data\n[ ] To perform deep research by analyzing multiple sources over time\nEXPLANATION: The search capability in Gen AI tools is designed to retrieve live, up-to-date information from the internet to answer user queries accurately.",
+      "status": "correct",
+      "reason": "Describes search capability in general terms without naming specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33617",
+      "item_id": "bank::33617",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "How does deep research differ from basic search in Gen AI to",
+      "before": "How does deep research differ from basic search in Gen AI tools?\n[ ] Deep research only works offline, while basic search requires internet\n[*] Deep research provides a detailed, organized report by analyzing multiple sources, unlike basic search which answers quick questions\n[ ] Deep research is faster than basic search in retrieving information\n[ ] Deep research focuses exclusively on creative tasks, while basic search retrieves factual data\nEXPLANATION: Deep research involves analyzing multiple sources and providing a comprehensive, organized report, while basic search answers quick questions without detailed analysis.",
+      "status": "correct",
+      "reason": "Conceptual comparison of deep research vs basic search with no specific tool or version references.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33618",
+      "item_id": "bank::33618",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Which of the following is a suitable use case for deep resea",
+      "before": "Which of the following is a suitable use case for deep research in Gen AI?\n[ ] Travel Planning\n[ ] Comparing laptops for a major purchase decision\n[ ] Academic research\n[ ] Investment research\n[*] All of the given\nEXPLANATION: Deep research is versatile and can support a wide range of use cases, including creative tasks like poetry, major purchase decisions, academic research, and investment analysis, as it gathers and synthesizes detailed insights from multiple sources.",
+      "status": "correct",
+      "reason": "Pure conceptual question about use cases with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33619",
+      "item_id": "bank::33619",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "What is a key benefit of enabling real-time information acce",
+      "before": "What is a key benefit of enabling real-time information access in Gen AI tools?\n[*] It allows the AI to provide up-to-date and accurate responses\n[ ] It enables the AI to operate without requiring internet access\n[ ] It helps the AI generate creative content independently\n[ ] It reduces the time needed to process user queries\nEXPLANATION: Real-time information access lets the AI give up-to-date and accurate responses by searching the internet live.",
+      "status": "correct",
+      "reason": "General conceptual question about real-time access benefits with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33620",
+      "item_id": "bank::33620",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Real-time information access ensures Gen AI tools provide up",
+      "before": "Real-time information access ensures Gen AI tools provide up-to-date answers by \\_\\_\\_\\_\\_\\_\\_.\n[*] searching live on the internet\n[ ] storing offline data\n[ ] reducing response latency\n[ ] generating creative content\nEXPLANATION: Real-time information access keeps answers up to date by searching live on the internet.",
+      "status": "correct",
+      "reason": "General fill-in-the-blank about real-time access with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33621",
+      "item_id": "bank::33621",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Real-time information access allows Gen AI tools to provide ",
+      "before": "Real-time information access allows Gen AI tools to provide source-backed responses by searching the internet live.\n[*] True\n[ ] False\nEXPLANATION: The correct option is True. Real-time information access enables Gen AI tools to search the internet live and provide source-backed, up-to-date responses.",
+      "status": "correct",
+      "reason": "True/false conceptual question with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33622",
+      "item_id": "bank::33622",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Real-time information access allows Gen AI tools to function",
+      "before": "Real-time information access allows Gen AI tools to function offline without needing an internet connection.\n[ ] True\n[*] False\nEXPLANATION: The correct option is False. Real-time information access requires an internet connection for Gen AI tools to search live and provide current answers.",
+      "status": "correct",
+      "reason": "True/false conceptual question with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33623",
+      "item_id": "bank::33623",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Statement I: Real-time information access enables Gen AI too",
+      "before": "Statement I: Real-time information access enables Gen AI tools to search live for current events.\nStatement II: Real-time information access allows Gen AI tools to function without internet connectivity.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: Real-time information access lets the tool search live for current events. It still needs an internet connection to work.",
+      "status": "correct",
+      "reason": "Conceptual two-statement question with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33624",
+      "item_id": "bank::33624",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Which of the following are benefits of real-time information",
+      "before": "Which of the following are benefits of real-time information access in Gen AI tools? Select all that apply.\n[*] Providing up-to-date answers by searching live on the internet\n[*] Offering source-backed responses for better reliability\n[ ] Functioning offline without requiring internet connectivity\n[*] Supporting research into current events and trends\nEXPLANATION: Real-time information access gives up-to-date answers by searching live on the internet, provides source-backed responses, and supports research into current events and trends.",
+      "status": "correct",
+      "reason": "Conceptual multi-select question with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33625",
+      "item_id": "bank::33625",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "What are the advantages of enabling real-time information ac",
+      "before": "What are the advantages of enabling real-time information access in Gen AI tools?\n[ ] Providing up-to-date answers by searching live on the internet\n[ ] Offering source-backed responses for better reliability\n[ ] Supporting exploration of unfamiliar or niche topics\n[*] All of the given options\nEXPLANATION: Real-time information access gives up-to-date answers, provides source-backed responses, and helps explore unfamiliar or niche topics.",
+      "status": "correct",
+      "reason": "Conceptual question about advantages with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33626",
+      "item_id": "bank::33626",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "The search capability in Gen AI tools enables them to retrie",
+      "before": "The search capability in Gen AI tools enables them to retrieve \\_\\_\\_\\_\\_\\_\\_ information from the internet.\n[*] up-to-date\n[ ] creative\n[ ] simulated\n[ ] historical\nEXPLANATION: The search capability retrieves live, up-to-date information from the internet.",
+      "status": "correct",
+      "reason": "General fill-in-the-blank about search capability with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33627",
+      "item_id": "bank::33627",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "The search capability in Gen AI tools allows access to real-",
+      "before": "The search capability in Gen AI tools allows access to real-time information from the internet.\n[*] True\n[ ] False\nEXPLANATION: The correct option is True because the search capability enables Gen AI tools to retrieve real-time, up-to-date information from the internet.",
+      "status": "correct",
+      "reason": "True/false conceptual question with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33628",
+      "item_id": "bank::33628",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "The search capability in Gen AI tools is used to perform dee",
+      "before": "The search capability in Gen AI tools is used to perform deep research by analyzing multiple sources over time.\n[ ] True\n[*] False\nEXPLANATION: The correct option is False because deep research involves analyzing multiple sources, while the search capability focuses on retrieving up-to-date information quickly.",
+      "status": "correct",
+      "reason": "True/false conceptual question with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33629",
+      "item_id": "bank::33629",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Statement I: The search capability in Gen AI tools retrieves",
+      "before": "Statement I: The search capability in Gen AI tools retrieves live information from the internet.\nStatement II: The search capability is used to generate creative content like poems.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: The search capability retrieves live information from the internet. It is not used to generate creative content like poems.",
+      "status": "correct",
+      "reason": "Conceptual two-statement question with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33630",
+      "item_id": "bank::33630",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Which of the following are purposes of the search capability",
+      "before": "Which of the following are purposes of the search capability in Gen AI tools? Select all that apply.\n[*] Retrieving real-time information from the internet\n[*] Providing source-backed responses\n[ ] Simulating human-like conversations\n[*] Accessing current events and niche topics\nEXPLANATION: The search capability retrieves real-time information from the internet, provides source-backed responses, and helps access current events and niche topics.",
+      "status": "correct",
+      "reason": "Conceptual description of search capability with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33631",
+      "item_id": "bank::33631",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "What does the search capability in Gen AI tools allow users ",
+      "before": "What does the search capability in Gen AI tools allow users to do?\n[ ] Retrieve up-to-date information\n[ ] Access current events and niche topics\n[ ] Provide source-backed responses\n[*] All of the given options\nEXPLANATION: The search capability lets users retrieve up-to-date information, access current events and niche topics, and get source-backed responses.",
+      "status": "correct",
+      "reason": "Conceptual question about search capability with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33632",
+      "item_id": "bank::33632",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Match the following features of Gen AI tools with their desc",
+      "before": "Match the following features of Gen AI tools with their descriptions:\nList I:\nA. Search capability\nB. Deep research capability\nC. Creative generation capability\nList II:\n1. Produces imaginative content like stories\n2. Retrieves real-time information from the internet\n3. Analyzes multiple sources to create detailed reports\n[*] A-2, B-3, C-1\n[ ] A-3, B-1, C-2\n[ ] A-1, B-2, C-3\n[ ] A-3, B-2, C-1\nEXPLANATION: The search capability retrieves real-time information, deep research analyzes multiple sources to create detailed reports, and creative generation produces imaginative content like stories.",
+      "status": "correct",
+      "reason": "Conceptual matching of general Gen AI features with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33633",
+      "item_id": "bank::33633",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Deep research in Gen AI tools provides a detailed, organized",
+      "before": "Deep research in Gen AI tools provides a detailed, organized report by analyzing \\_\\_\\_\\_\\_\\_\\_ sources.\n[*] multiple\n[ ] single\n[ ] outdated\n[ ] creative\nEXPLANATION: Deep research analyzes multiple sources to produce a detailed, organized report.",
+      "status": "correct",
+      "reason": "General conceptual statement about deep research with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33634",
+      "item_id": "bank::33634",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Deep research in Gen AI tools provides comprehensive reports",
+      "before": "Deep research in Gen AI tools provides comprehensive reports by analyzing and summarizing information from multiple sources.\n[*] True\n[ ] False\nEXPLANATION: The statement is true because deep research involves analyzing and summarizing information from multiple sources to create a detailed report.",
+      "status": "correct",
+      "reason": "General true/false about deep research concept with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33635",
+      "item_id": "bank::33635",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Deep research in Gen AI tools is faster than basic search fo",
+      "before": "Deep research in Gen AI tools is faster than basic search for retrieving information.\n[ ] True\n[*] False\nEXPLANATION: The statement is false because deep research takes more time than basic search as it analyzes multiple sources to provide a detailed report.",
+      "status": "correct",
+      "reason": "Conceptual comparison of deep research vs basic search with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33636",
+      "item_id": "bank::33636",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Statement I: Deep research provides a detailed report by ana",
+      "before": "Statement I: Deep research provides a detailed report by analyzing multiple sources.\nStatement II: Basic search answers quick questions without detailed analysis.\n[ ] Only Statement I\n[ ] Only Statement II\n[*] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: Both statements are correct as deep research provides detailed reports by analyzing multiple sources, whereas basic search answers quick questions without detailed analysis.",
+      "status": "correct",
+      "reason": "Conceptual statements about deep research and basic search with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33637",
+      "item_id": "bank::33637",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Which of the following are characteristics of deep research ",
+      "before": "Which of the following are characteristics of deep research in Gen AI tools?\n[*] It analyzes multiple sources\n[*] It provides a detailed, organized report\n[ ] It answers quick questions in seconds\n[*] It compares different viewpoints before summarizing\nEXPLANATION: Options 1, 2, and 4 are correct because deep research analyzes multiple sources, compares viewpoints, and provides detailed reports, unlike basic search which answers quick questions.",
+      "status": "correct",
+      "reason": "Conceptual characteristics of deep research with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33638",
+      "item_id": "bank::33638",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "What does deep research in Gen AI tools involve?",
+      "before": "What does deep research in Gen AI tools involve?\n[ ] Analyzing multiple sources\n[ ] Comparing different viewpoints\n[ ] Providing a detailed, organized report\n[*] All of the given options\nEXPLANATION: All options are correct because deep research involves analyzing multiple sources, comparing viewpoints, and providing a detailed report.",
+      "status": "correct",
+      "reason": "Conceptual question about deep research with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33639",
+      "item_id": "bank::33639",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Match the following features with the correct type of Gen AI",
+      "before": "Match the following features with the correct type of Gen AI capability:\nList I (Features):\nA. Provides a detailed, organized report\nB. Answers quick questions in seconds\nC. Analyzes multiple sources\nList II (Capabilities):\n1. Basic Search\n2. Deep Research\n[*] A-2, B-1, C-2\n[ ] A-1, B-2, C-1\n[ ] A-2, B-2, C-1\n[ ] A-1, B-1, C-2\nEXPLANATION: Basic Search answers quick questions in seconds, while Deep Research provides a detailed report by analyzing multiple sources.",
+      "status": "correct",
+      "reason": "Conceptual matching of Gen AI capabilities with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33640",
+      "item_id": "bank::33640",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Deep research in Gen AI can assist with major purchase decis",
+      "before": "Deep research in Gen AI can assist with major purchase decisions by comparing information from multiple sources.\n[*] True\n[ ] False\nEXPLANATION: This statement is true because deep research is designed to gather, analyze, and summarize information from multiple sources, making it ideal for major purchase decisions.",
+      "status": "correct",
+      "reason": "Conceptual use-case example for deep research with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33641",
+      "item_id": "bank::33641",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Deep research in Gen AI is primarily used for quick, single-",
+      "before": "Deep research in Gen AI is primarily used for quick, single-answer responses to simple questions.\n[ ] True\n[*] False\nEXPLANATION: This statement is false because deep research is meant for comprehensive analysis and detailed decision-making, not for quick, single-answer responses.",
+      "status": "correct",
+      "reason": "Conceptual true/false about deep research purpose with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33642",
+      "item_id": "bank::33642",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Statement I: Deep research is ideal for investment analysis ",
+      "before": "Statement I: Deep research is ideal for investment analysis and career planning.\nStatement II: Deep research is only useful for creative writing tasks.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: Only Statement I is correct because deep research is suitable for tasks like investment analysis and career planning, but it is not limited to creative writing tasks.",
+      "status": "correct",
+      "reason": "Pure conceptual content about deep research use cases, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33643",
+      "item_id": "bank::33643",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Which of the following tasks can Gen AI's deep research capa",
+      "before": "Which of the following tasks can Gen AI's deep research capability assist with?\n[ ] Academic research\n[ ] Career planning\n[ ] Major purchase decisions\n[*] All of the given options\nEXPLANATION: All of the given options are correct because deep research can assist with academic research, career planning, and major purchase decisions by gathering and analyzing information from multiple sources.",
+      "status": "correct",
+      "reason": "General conceptual question about deep research capabilities, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33644",
+      "item_id": "bank::33644",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz A",
+      "title": "Which of the following tasks cannot be assisted by Gen AI's ",
+      "before": "Which of the following tasks cannot be assisted by Gen AI's deep research capability?\n[ ] Academic research\n[ ] Career planning\n[ ] Major purchase decisions\n[*] None of the given options\nEXPLANATION: None of the given options is correct because deep research is suitable for academic research, career planning, and major purchase decisions, as it gathers and synthesizes detailed insights.",
+      "status": "correct",
+      "reason": "General conceptual question about deep research capabilities, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33645",
+      "item_id": "bank::33645",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following is a key use case of modern voice int",
+      "before": "Which of the following is a key use case of modern voice interactions?\n[ ] Practicing speaking and listening skills\n[ ] Preparing for a mock interview\n[ ] Hands-free interaction when multitasking\n[*] All of the given\nEXPLANATION: Modern voice interactions are versatile and can be used for various purposes, including practicing speaking and listening skills, preparing for mock interviews, and enabling hands-free interaction during multitasking, making them highly accessible and practical.",
+      "status": "correct",
+      "reason": "General conceptual question about voice interaction use cases, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33646",
+      "item_id": "bank::33646",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which is a valid use case for screen sharing with an AI assi",
+      "before": "Which is a valid use case for screen sharing with an AI assistant?\n[ ] Writing a novel collaboratively\n[*] Debugging code by showing the error on your screen\n[ ] Performing a live musical performance\n[ ] Conducting a fitness training session\nEXPLANATION: Screen sharing is particularly useful for tasks like debugging code, where the AI can analyze what is displayed and provide guidance.",
+      "status": "correct",
+      "reason": "General conceptual question about screen sharing with AI, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33647",
+      "item_id": "bank::33647",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Why are different AI model categories important?",
+      "before": "Why are different AI model categories important?\n[ ] They allow AI to handle all tasks with a single model\n[*] They optimize performance by tailoring models to specific tasks\n[ ] They ensure all models are equally cost-efficient\n[ ] They eliminate the need for user input\nEXPLANATION: Different AI model categories are important because they optimize performance by tailoring models to specific tasks, similar to using the right tool for the job.",
+      "status": "correct",
+      "reason": "Pure conceptual content about AI model categories, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33648",
+      "item_id": "bank::33648",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "What is a key feature of reasoning models?",
+      "before": "What is a key feature of reasoning models?\n[ ] Optimized for high-speed responses\n[ ] Designed for simple, routine tasks\n[*] Capable of breaking down multi-step problems into smaller components\n[ ] Focused on minimizing computational costs\nEXPLANATION: Reasoning models are designed to handle complex logical tasks by breaking them into smaller components and following step-by-step processes.",
+      "status": "correct",
+      "reason": "References a model category that is evolving rapidly, but content is general enough to remain stable.",
+      "entities": [
+        {
+          "entity": "reasoning models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33649",
+      "item_id": "bank::33649",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which characteristic best describes flash models?",
+      "before": "Which characteristic best describes flash models?\n[ ] High computational requirements for deep analysis\n[*] Optimized for quick responses and simple tasks\n[ ] Specialization in coding and debugging\n[ ] Designed for cost-efficient reasoning\nEXPLANATION: Flash models are optimized for quick responses and simple tasks, making them efficient for high-volume interactions and routine queries.",
+      "status": "correct",
+      "reason": "References a specific model category name that could be renamed or superseded, but description is generic.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33650",
+      "item_id": "bank::33650",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which AI model is best suited for handling complex logical t",
+      "before": "Which AI model is best suited for handling complex logical tasks?\n[ ] Flash models\n[*] Reasoning models\n[ ] Cost-efficient models\n[ ] Small language models\nEXPLANATION: Reasoning models are best suited for handling complex logical tasks due to their ability to break down problems and follow logical chains of thought.",
+      "status": "correct",
+      "reason": "References specific model category names that are evolving, but content is general enough to remain stable.",
+      "entities": [
+        {
+          "entity": "reasoning models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        },
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        },
+        {
+          "entity": "small language models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33651",
+      "item_id": "bank::33651",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "What is one of the primary benefits of modern voice interact",
+      "before": "What is one of the primary benefits of modern voice interactions?\n[*] Enabling hands-free interaction during multitasking\n[ ] Providing advanced coding assistance\n[ ] Offering deep logical reasoning for complex tasks\n[ ] Simplifying screen-sharing processes\nEXPLANATION: The correct option is enabling hands-free interaction during multitasking, which is a key benefit of modern voice interactions as described in the material.",
+      "status": "correct",
+      "reason": "General conceptual question about voice interaction benefits, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33652",
+      "item_id": "bank::33652",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Modern voice interactions are particularly useful for practi",
+      "before": "Modern voice interactions are particularly useful for practicing speaking, preparing for interviews, and enabling \\_\\_\\_\\_\\_\\_\\_ interaction during multitasking.\n[*] hands-free\n[ ] screen-sharing\n[ ] text-based\n[ ] offline\nEXPLANATION: The correct option is hands-free, as modern voice interactions allow users to interact without using their hands, making multitasking easier.",
+      "status": "correct",
+      "reason": "General conceptual fill-in-the-blank about voice interactions, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33653",
+      "item_id": "bank::33653",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Modern voice interactions make conversations feel more natur",
+      "before": "Modern voice interactions make conversations feel more natural and accessible by using human-like voices.\n[*] True\n[ ] False\nEXPLANATION: The correct option is True, as modern voice interactions use human-like voices to create a natural and accessible conversational experience.",
+      "status": "correct",
+      "reason": "General true/false about voice interaction characteristics, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33654",
+      "item_id": "bank::33654",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Voice interactions are only useful for practicing speaking a",
+      "before": "Voice interactions are only useful for practicing speaking and listening skills.\n[ ] True\n[*] False\nEXPLANATION: The correct option is False, as voice interactions have multiple use cases, including hands-free multitasking and mock interviews, beyond just practicing speaking and listening.",
+      "status": "correct",
+      "reason": "Pure conceptual content about voice interaction use cases, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33655",
+      "item_id": "bank::33655",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Statement I: Modern voice interactions can help users practi",
+      "before": "Statement I: Modern voice interactions can help users practice speaking and listening skills.\nStatement II: Voice interactions are limited to text-based outputs only.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: The correct option is Only Statement I, as modern voice interactions support speaking and listening practice, but they also provide voice-based outputs, making Statement II incorrect.",
+      "status": "correct",
+      "reason": "General conceptual statements about voice interactions, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33656",
+      "item_id": "bank::33656",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are key use cases of modern voice int",
+      "before": "Which of the following are key use cases of modern voice interactions? Select all that apply.\n[*] Practicing speaking and listening skills\n[*] Preparing for mock interviews\n[*] Hands-free interaction during multitasking\n[ ] Debugging complex code\nEXPLANATION: The correct options are practicing speaking and listening skills, preparing for mock interviews, and hands-free interaction during multitasking, as these are key use cases of voice interactions.",
+      "status": "correct",
+      "reason": "General use cases of voice interactions, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33657",
+      "item_id": "bank::33657",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following is NOT a use case of modern voice int",
+      "before": "Which of the following is NOT a use case of modern voice interactions?\n[ ] Practicing speaking and listening skills\n[ ] Preparing for mock interviews\n[ ] Hands-free interaction during multitasking\n[*] None of the given options\nEXPLANATION: The correct option is None of the given options, as all the listed options are valid use cases of modern voice interactions.",
+      "status": "correct",
+      "reason": "General use cases of voice interactions, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33658",
+      "item_id": "bank::33658",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which task can be effectively performed using screen sharing",
+      "before": "Which task can be effectively performed using screen sharing with an AI assistant?\n[*] Debugging code by showing the error on your screen\n[ ] Hosting a virtual art gallery\n[ ] Playing a multiplayer video game\n[ ] Writing a song collaboratively\nEXPLANATION: Debugging code is a valid use case for screen sharing, as the AI can analyze the error displayed and provide guidance.",
+      "status": "correct",
+      "reason": "General concept of screen sharing with an AI assistant, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33659",
+      "item_id": "bank::33659",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "One practical use case of screen sharing with an AI assistan",
+      "before": "One practical use case of screen sharing with an AI assistant is \\_\\_\\_\\_\\_\\_\\_.\n[*] debugging code by showing the error on your screen\n[ ] performing a live concert\n[ ] organizing a fitness class\n[ ] painting a mural collaboratively\nEXPLANATION: Debugging code is a practical use case for screen sharing, as it allows the AI to analyze errors and provide solutions.",
+      "status": "correct",
+      "reason": "General concept of screen sharing with an AI assistant, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33660",
+      "item_id": "bank::33660",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Screen sharing can be used to debug code by showing the erro",
+      "before": "Screen sharing can be used to debug code by showing the error to an AI assistant.\n[*] True\n[ ] False\nEXPLANATION: Debugging code is a valid use case for screen sharing, as the AI can analyze the error displayed and provide guidance.",
+      "status": "correct",
+      "reason": "General concept of screen sharing for debugging, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33661",
+      "item_id": "bank::33661",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Screen sharing is primarily used for conducting live music p",
+      "before": "Screen sharing is primarily used for conducting live music performances with an AI assistant.\n[ ] True\n[*] False\nEXPLANATION: Screen sharing is not intended for live music performances; it is used for tasks like debugging code or reviewing documents.",
+      "status": "correct",
+      "reason": "General concept of screen sharing use cases, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33662",
+      "item_id": "bank::33662",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Statement I: Screen sharing can be used for debugging code w",
+      "before": "Statement I: Screen sharing can be used for debugging code with an AI assistant.\nStatement II: Screen sharing is used for conducting live fitness training sessions with an AI assistant.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: Statement I is correct because screen sharing is useful for debugging code. Statement II is incorrect as live fitness training is not a valid use case.",
+      "status": "correct",
+      "reason": "General statements about screen sharing use cases, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33663",
+      "item_id": "bank::33663",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are valid use cases for screen sharin",
+      "before": "Which of the following are valid use cases for screen sharing with an AI assistant?\n[*] Debugging code by showing the error on your screen\n[*] Filling out complex forms with guidance\n[*] Reviewing a resume or document collaboratively\n[ ] Hosting a live cooking show\nEXPLANATION: Debugging code, filling forms, and reviewing documents are valid use cases for screen sharing, while hosting a live cooking show is not.",
+      "status": "correct",
+      "reason": "General use cases for screen sharing with an AI assistant, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33664",
+      "item_id": "bank::33664",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are valid use cases for screen sharin",
+      "before": "Which of the following are valid use cases for screen sharing with an AI assistant?\n[ ] Debugging code by showing the error on your screen\n[ ] Filling out complex forms with guidance\n[ ] Reviewing a resume or document collaboratively\n[*] All of the given options\nEXPLANATION: All listed options are valid use cases for screen sharing, as they involve tasks where the AI can analyze and assist based on what is displayed.",
+      "status": "correct",
+      "reason": "General use cases for screen sharing with an AI assistant, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33665",
+      "item_id": "bank::33665",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following is a valid use case for screen sharin",
+      "before": "Which of the following is a valid use case for screen sharing with an AI assistant?\n[ ] Editing a document collaboratively\n[ ] Debugging code with AI assistance\n[ ] Filling out complex forms with guidance\n[*] All of the given options\nEXPLANATION: None of the listed options are valid use cases for screen sharing, as these tasks are not described in the reading material",
+      "status": "correct",
+      "reason": "General use cases for screen sharing with an AI assistant, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33666",
+      "item_id": "bank::33666",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "What is the main purpose of categorizing AI models?",
+      "before": "What is the main purpose of categorizing AI models?\n[*] To assign specific tasks to models optimized for them\n[ ] To make all models perform at the same speed\n[ ] To reduce the need for human supervision\n[ ] To ensure all models are cost-effective\nEXPLANATION: Categorizing AI models assigns each task to a model that is optimized for it.",
+      "status": "correct",
+      "reason": "Pure conceptual content about AI model categorization with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33667",
+      "item_id": "bank::33667",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Different AI model categories are important because they opt",
+      "before": "Different AI model categories are important because they optimize performance by tailoring models to \\_\\_\\_\\_\\_\\_\\_.\n[*] specific tasks\n[ ] user preferences\n[ ] cost efficiency\n[ ] general use\nEXPLANATION: AI model categories improve performance by tailoring models to specific tasks.",
+      "status": "correct",
+      "reason": "General concept question with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33668",
+      "item_id": "bank::33668",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Categorizing AI models helps optimize performance by assigni",
+      "before": "Categorizing AI models helps optimize performance by assigning tasks to models designed for them.\n[*] True\n[ ] False\nEXPLANATION: The correct option is True because categorizing AI models ensures tasks are assigned to models optimized for those tasks.",
+      "status": "correct",
+      "reason": "Conceptual true/false with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33669",
+      "item_id": "bank::33669",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "All AI models are designed to handle every task equally well",
+      "before": "All AI models are designed to handle every task equally well.\n[ ] True\n[*] False\nEXPLANATION: The correct option is False because different AI models are optimized for specific tasks, not for handling every task equally well.",
+      "status": "correct",
+      "reason": "General conceptual statement with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33670",
+      "item_id": "bank::33670",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Statement I: AI model categories ensure that tasks are assig",
+      "before": "Statement I: AI model categories ensure that tasks are assigned to models optimized for them.\nStatement II: Categorizing AI models eliminates the need for user input.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: AI model categories make sure each task is handled by a model optimized for it. Categorizing models does not remove the need for user input.",
+      "status": "correct",
+      "reason": "Conceptual statements about AI categorization with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33671",
+      "item_id": "bank::33671",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are benefits of categorizing AI model",
+      "before": "Which of the following are benefits of categorizing AI models?\n[*] Optimizing performance for specific tasks\n[*] Supporting deeper analysis for logical tasks\n[*] Reducing computational requirements for simple tasks\n[ ] Eliminating the need for user input\nEXPLANATION: Categorizing AI models improves performance for specific tasks, reduces computational needs for simple tasks, and supports deeper analysis for logical tasks.",
+      "status": "correct",
+      "reason": "General benefits of AI categorization with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33672",
+      "item_id": "bank::33672",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Match the AI model category with its primary purpose:\nList I",
+      "before": "Match the AI model category with its primary purpose:\nList I:\nA. Reasoning Models\nB. Flash Models\nC. Coding Specialists\nList II:\n1. Optimized for speed and efficiency\n2. Handles complex logical tasks\n3. Specialized in programming-related tasks\n[*] A-2, B-1, C-3\n[ ] A-1, B-2, C-3\n[ ] A-3, B-2, C-1\n[ ] A-1, B-3, C-2\nEXPLANATION: Reasoning models handle complex logical tasks, flash models are optimized for speed and efficiency, and coding specialists focus on programming tasks.",
+      "status": "correct",
+      "reason": "Named AI model categories that may correspond to specific real products whose definitions or availability could shift.",
+      "entities": [
+        {
+          "entity": "Reasoning Models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        },
+        {
+          "entity": "Flash Models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        },
+        {
+          "entity": "Coding Specialists",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33673",
+      "item_id": "bank::33673",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following is a characteristic of reasoning mode",
+      "before": "Which of the following is a characteristic of reasoning models?\n[*] They excel at breaking down complex problems into smaller parts\n[ ] They prioritize speed over accuracy in responses\n[ ] They are designed for handling simple, routine tasks\n[ ] They minimize computational costs for efficiency\nEXPLANATION: Reasoning models excel at breaking down complex problems into smaller parts, enabling step-by-step logical analysis to solve tasks effectively.",
+      "status": "correct",
+      "reason": "Describes general characteristics of reasoning models without referencing specific products or versions.",
+      "entities": [
+        {
+          "entity": "reasoning models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33674",
+      "item_id": "bank::33674",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Reasoning models are designed to handle complex logical task",
+      "before": "Reasoning models are designed to handle complex logical tasks by breaking them into smaller components.\n[*] True\n[ ] False\nEXPLANATION: The statement is true because reasoning models are specifically designed to handle complex tasks by breaking them into smaller, manageable components.",
+      "status": "correct",
+      "reason": "Conceptual true/false about reasoning models with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33675",
+      "item_id": "bank::33675",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Reasoning models are optimized for quick responses to routin",
+      "before": "Reasoning models are optimized for quick responses to routine queries.\n[ ] True\n[*] False\nEXPLANATION: The statement is false because reasoning models focus on handling complex logical tasks, not on quick responses to routine queries.",
+      "status": "correct",
+      "reason": "Conceptual true/false with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33676",
+      "item_id": "bank::33676",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Statement I: Reasoning models are designed to follow logical",
+      "before": "Statement I: Reasoning models are designed to follow logical chains of thought.\nStatement II: Reasoning models are optimized for speed rather than deep analysis.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: Statement I is correct as reasoning models follow logical chains of thought. Statement II is incorrect because reasoning models prioritize analysis over speed.",
+      "status": "correct",
+      "reason": "Conceptual statements about reasoning models with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33677",
+      "item_id": "bank::33677",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are features of reasoning models? Sel",
+      "before": "Which of the following are features of reasoning models? Select all that apply.\n[*] Breaking down multi-step problems into smaller components\n[*] Following logical chains of thought\n[*] Supporting deeper analysis of problems\n[ ] Optimized for high-speed responses\nEXPLANATION: Reasoning models excel at breaking down multi-step problems, following logical chains of thought, and supporting deeper analysis of problems. They are not optimized for speed",
+      "status": "correct",
+      "reason": "General feature list for reasoning models with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33678",
+      "item_id": "bank::33678",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are characteristics of reasoning mode",
+      "before": "Which of the following are characteristics of reasoning models?\n[ ] Breaking down complex problems into smaller components\n[ ] Supporting deeper analysis and thorough consideration\n[ ] Following logical chains of thought\n[*] All of the given options\nEXPLANATION: All the given options are characteristics of reasoning models, as they handle logical tasks and complex problems effectively",
+      "status": "correct",
+      "reason": "Pure conceptual question about reasoning model characteristics, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33679",
+      "item_id": "bank::33679",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following is a feature of reasoning models?",
+      "before": "Which of the following is a feature of reasoning models?\n[ ] Optimized for high-speed responses\n[ ] Designed for handling routine tasks\n[ ] Focused on minimizing computational costs\n[*] None of the given options\nEXPLANATION: None of the given options are correct because reasoning models are not optimized for speed, routine tasks, or minimizing computational costs.",
+      "status": "correct",
+      "reason": "Pure conceptual question about reasoning model features, no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33680",
+      "item_id": "bank::33680",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "What is a key feature of flash models?",
+      "before": "What is a key feature of flash models?\n[*] Designed for quick and efficient responses\n[ ] Specialized in handling complex reasoning tasks\n[ ] Optimized for cost-efficient operations\n[ ] Focused on advanced coding and debugging\nEXPLANATION: Flash models are designed for quick and efficient responses, making them suitable for simple tasks and high-volume interactions.",
+      "status": "correct",
+      "reason": "References a specific model category ('flash models') whose definition or positioning could shift as product lines evolve.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33681",
+      "item_id": "bank::33681",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Flash models are optimized for \\_\\_\\_\\_\\_\\_\\_ tasks.",
+      "before": "Flash models are optimized for \\_\\_\\_\\_\\_\\_\\_ tasks.\n[*] quick and simple\n[ ] deep and complex\n[ ] cost-intensive\n[ ] reasoning-based\nEXPLANATION: Flash models are optimized for quick and simple tasks, prioritizing speed and efficiency over deep analysis.",
+      "status": "correct",
+      "reason": "References flash models' optimization characteristics, which could change as the product category evolves.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33682",
+      "item_id": "bank::33682",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Flash models are designed for quick responses and efficient ",
+      "before": "Flash models are designed for quick responses and efficient processing of simple tasks.\n[*] True\n[ ] False\nEXPLANATION: Flash models are specifically designed to handle quick responses and simple tasks efficiently, as stated in the material.",
+      "status": "correct",
+      "reason": "Makes a factual claim about flash model design that depends on current product positioning.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33683",
+      "item_id": "bank::33683",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Flash models are primarily used for complex logical reasonin",
+      "before": "Flash models are primarily used for complex logical reasoning tasks.\n[ ] True\n[*] False\nEXPLANATION: Flash models are not used for complex logical reasoning tasks; they are optimized for quick and simple tasks.",
+      "status": "correct",
+      "reason": "Makes a factual claim about flash model use cases that depends on current product positioning.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33684",
+      "item_id": "bank::33684",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Statement I: Flash models are optimized for quick responses ",
+      "before": "Statement I: Flash models are optimized for quick responses to routine queries.\nStatement II: Flash models require high computational resources for deep analysis.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: Only Statement I is correct because flash models are optimized for quick responses, not for deep analysis requiring high computational resources.",
+      "status": "correct",
+      "reason": "Makes specific claims about flash model capabilities and resource requirements that could become outdated.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33685",
+      "item_id": "bank::33685",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are characteristics of flash models? ",
+      "before": "Which of the following are characteristics of flash models? Select all that apply.\n[*] Quick responses to routine queries\n[*] Efficient processing of simple tasks\n[ ] High computational requirements for deep analysis\n[ ] Specialization in complex reasoning\nEXPLANATION: Flash models are designed for quick responses and efficient processing of simple tasks, not for deep analysis or complex reasoning.",
+      "status": "correct",
+      "reason": "Lists specific characteristics of flash models that depend on current product definitions.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33686",
+      "item_id": "bank::33686",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are true about flash models?",
+      "before": "Which of the following are true about flash models?\n[ ] They are optimized for quick responses\n[ ] They handle simple tasks efficiently\n[ ] They are suitable for high-volume interactions\n[*] All of the given options\nEXPLANATION: All the options are correct as flash models are optimized for quick responses, efficient at simple tasks, and handle high-volume interactions effectively.",
+      "status": "correct",
+      "reason": "Makes multiple factual claims about flash model capabilities that could shift with product updates.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33687",
+      "item_id": "bank::33687",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following is NOT a feature of flash models?",
+      "before": "Which of the following is NOT a feature of flash models?\n[ ] High computational requirements for deep analysis\n[ ] Specialization in complex reasoning\n[ ] Advanced coding and debugging capabilities\n[*] None of the given options\nEXPLANATION: None of the options describe flash models, as they are optimized for quick responses and simple tasks, not deep analysis or advanced coding.",
+      "status": "correct",
+      "reason": "Makes claims about what flash models do not do, which could change as the product evolves.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33688",
+      "item_id": "bank::33688",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Match the following features with their corresponding AI mod",
+      "before": "Match the following features with their corresponding AI model types:\nList I:\nA. Quick responses to routine queries\nB. Complex logical reasoning\nC. Advanced coding and debugging\nList II:\n1. Reasoning models\n2. Flash models\n3. Coding specialists\n[*] A-2, B-1, C-3\n[ ] A-1, B-3, C-2\n[ ] A-3, B-2, C-1\n[ ] A-1, B-2, C-3\nEXPLANATION: Flash models are associated with quick responses (A-2), reasoning models with complex reasoning (B-1), and coding specialists with advanced debugging (C-3).",
+      "status": "correct",
+      "reason": "Maps specific model type categories to capabilities; category definitions or names could change over time.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        },
+        {
+          "entity": "reasoning models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        },
+        {
+          "entity": "coding specialists",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33689",
+      "item_id": "bank::33689",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which type of AI model excels at breaking down multi-step pr",
+      "before": "Which type of AI model excels at breaking down multi-step problems into smaller components?\n[ ] Flash models\n[*] Reasoning models\n[ ] General-purpose models\n[ ] Cost-efficient models\nEXPLANATION: Reasoning models excel at breaking down multi-step problems into smaller components, making them ideal for handling complex logical tasks.",
+      "status": "correct",
+      "reason": "Compares specific model categories by capability, which could shift as product lines are updated.",
+      "entities": [
+        {
+          "entity": "reasoning models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        },
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33690",
+      "item_id": "bank::33690",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "The type of AI model best suited for handling complex logica",
+      "before": "The type of AI model best suited for handling complex logical tasks is \\_\\_\\_\\_\\_\\_\\_.\n[*] Reasoning models\n[ ] Flash models\n[ ] Cost-efficient models\n[ ] Small language models\nEXPLANATION: Reasoning models are best suited for handling complex logical tasks due to their ability to follow logical chains of thought and break down problems.",
+      "status": "correct",
+      "reason": "Pure conceptual question about model categories with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33691",
+      "item_id": "bank::33691",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Reasoning models are designed to handle complex logical task",
+      "before": "Reasoning models are designed to handle complex logical tasks by following step-by-step thinking processes.\n[*] True\n[ ] False\nEXPLANATION: The statement is true because reasoning models are specifically designed to handle complex logical tasks through step-by-step thinking.",
+      "status": "correct",
+      "reason": "General conceptual statement about reasoning models with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33692",
+      "item_id": "bank::33692",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Flash models are best suited for handling complex logical ta",
+      "before": "Flash models are best suited for handling complex logical tasks.\n[ ] True\n[*] False\nEXPLANATION: The statement is false because flash models are optimized for speed and efficiency, not for handling complex logical tasks.",
+      "status": "correct",
+      "reason": "General conceptual true/false about flash models with no specific product references.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33693",
+      "item_id": "bank::33693",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Statement I: Reasoning models can break down multi-step prob",
+      "before": "Statement I: Reasoning models can break down multi-step problems into smaller components.\nStatement II: Flash models are optimized for handling complex logical tasks.\n[*] Only Statement I\n[ ] Only Statement II\n[ ] Both Statement I and Statement II\n[ ] Neither Statement I nor Statement II\nEXPLANATION: Only Statement I is correct because reasoning models handle complex logical tasks, while flash models are optimized for speed and efficiency.",
+      "status": "correct",
+      "reason": "Conceptual comparison of model types with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33694",
+      "item_id": "bank::33694",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Select all features of reasoning models.",
+      "before": "Select all features of reasoning models.\n[*] Breaking down multi-step problems\n[*] Following logical chains of thought\n[ ] Optimized for speed and efficiency\n[*] Supporting deeper analysis of problems\nEXPLANATION: Reasoning models excel at breaking down multi-step problems, following logical thought chains, and supporting deeper analysis, but they are not optimized for speed.",
+      "status": "correct",
+      "reason": "Conceptual features of reasoning models with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33695",
+      "item_id": "bank::33695",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are features of reasoning models?",
+      "before": "Which of the following are features of reasoning models?\n[ ] Breaking down multi-step problems\n[ ] Following logical chains of thought\n[ ] Supporting deeper analysis of problems\n[*] All of the given options\nEXPLANATION: All the given options are features of reasoning models, which handle complex logical tasks effectively",
+      "status": "correct",
+      "reason": "Conceptual features question with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33696",
+      "item_id": "bank::33696",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Which of the following are features of flash models?",
+      "before": "Which of the following are features of flash models?\n[ ] Breaking down multi-step problems\n[ ] Supporting deeper analysis of problems\n[ ] Following logical chains of thought\n[*] None of the given options\nEXPLANATION: None of the given options are features of flash models, which are optimized for speed and efficiency, not complex logical tasks.",
+      "status": "correct",
+      "reason": "Conceptual features of flash models with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33697",
+      "item_id": "bank::33697",
+      "kind": "question",
+      "artifact": "question_bank::Classroom Quiz B",
+      "title": "Match the AI model type in List I with its primary feature i",
+      "before": "Match the AI model type in List I with its primary feature in List II.\nList I:\nA. Reasoning models\nB. Flash models\nC. Cost-efficient models\nList II:\n1. Optimized for speed and efficiency\n2. Handles complex logical tasks\n3. Focuses on reducing computational costs\n[*] A-2, B-1, C-3\n[ ] A-1, B-2, C-3\n[ ] A-3, B-2, C-1\n[ ] A-1, B-3, C-2\nEXPLANATION: Reasoning models handle complex logical tasks, flash models are optimized for speed, and cost-efficient models focus on reducing computational costs.",
+      "status": "correct",
+      "reason": "Conceptual matching exercise about model types with no specific products or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33698",
+      "item_id": "bank::33698",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "What is the primary principle behind selecting different AI ",
+      "before": "What is the primary principle behind selecting different AI models for various tasks?\n[*] Select models based on their specific optimization and task requirements\n[ ] Use the same model for all tasks to maintain consistency\n[ ] Always use the most expensive model available\n[ ] Choose models randomly for variety\nEXPLANATION: The primary principle behind selecting different AI models for various tasks is to select models based on their specific optimization and task requirements. Different models are designed and trained for different purposes - some excel at reasoning tasks, others at speed and efficiency, and others at creative content generation. Matching the right model to the task ensures optimal performance and efficiency.",
+      "status": "correct",
+      "reason": "General principle about model selection with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33699",
+      "item_id": "bank::33699",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "Imagine You want to know the latest trending news in your ci",
+      "before": "Imagine You want to know the latest trending news in your city. Describe which capability of Gen AI will help you in this scenario and why it is useful.",
+      "status": "correct",
+      "reason": "Open-ended conceptual question with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33700",
+      "item_id": "bank::33700",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "What capability of modern LLMs makes interactions more intui",
+      "before": "What capability of modern LLMs makes interactions more intuitive and accessible?\n[*] They can understand natural speech and respond with human-like voices\n[ ] They can only process structured text and code inputs\n[ ] They only generate text outputs without voice support\n[ ] They require manual programming for every conversation.\nEXPLANATION: Modern LLMs can understand natural speech and respond with human-like voices, making interactions more intuitive and accessible. This voice capability allows users to communicate with AI systems through natural conversation rather than requiring typed text inputs, creating a more seamless and user-friendly experience that mimics human conversation patterns.",
+      "status": "correct",
+      "reason": "Claim about modern LLM voice capabilities could become outdated as capabilities evolve, but is broadly accurate today.",
+      "entities": [
+        {
+          "entity": "LLMs",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33701",
+      "item_id": "bank::33701",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "Imagine You’re stuck while filling out a Google Form. Descri",
+      "before": "Imagine You’re stuck while filling out a Google Form. Describe How would you use Gen AI to help you in this situation?",
+      "status": "correct",
+      "reason": "Open-ended scenario question with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33702",
+      "item_id": "bank::33702",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "Which type of tasks are Reasoning models specifically design",
+      "before": "Which type of tasks are Reasoning models specifically designed to handle effectively?\n[*] Multi-step problems requiring logical analysis\n[ ] Quick responses for simple queries\n[ ] Basic content generation tasks\n[ ] File storage and data management\nEXPLANATION: Reasoning models are specifically designed to handle multi-step problems requiring logical analysis effectively. These models excel at breaking down complex problems into smaller steps, applying logical reasoning, and working through sequential problem-solving processes that require careful analysis and systematic thinking.",
+      "status": "correct",
+      "reason": "References a specific AI model category whose definition and capabilities may evolve, but content is largely conceptual.",
+      "entities": [
+        {
+          "entity": "Reasoning models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33703",
+      "item_id": "bank::33703",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "Mention the model categories in Generative AI and explain ho",
+      "before": "Mention the model categories in Generative AI and explain how each one is generally used.",
+      "status": "correct",
+      "reason": "Open-ended conceptual question with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33704",
+      "item_id": "bank::33704",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "You went to a new city, and you want to explore a few places",
+      "before": "You went to a new city, and you want to explore a few places there, so you have asked Gen AI for the best tourist spots there. Describe which capability of Gen AI will help you in this scenario and why it is useful.",
+      "status": "correct",
+      "reason": "Purely conceptual scenario question with no specific tools or versions.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33705",
+      "item_id": "bank::33705",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "The Search (Web Browsing) capability allows modern LLMs to a",
+      "before": "The Search (Web Browsing) capability allows modern LLMs to access real-time information from the internet and provide source-backed responses.\n[*] True\n[ ] False\nEXPLANATION: True. The Search (Web Browsing) capability allows modern LLMs to access real-time information from the internet and provide source-backed responses. This feature enables AI models to retrieve current information, verify facts, and provide citations from reliable sources, making their responses more accurate and up-to-date.",
+      "status": "correct",
+      "reason": "Claim about LLM web browsing capability is broadly accurate but specific implementations change frequently; no particular product named.",
+      "entities": [
+        {
+          "entity": "LLMs",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33706",
+      "item_id": "bank::33706",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "Explain how the deep research feature in Gen AI is helpful.",
+      "before": "Explain how the deep research feature in Gen AI is helpful.",
+      "status": "correct",
+      "reason": "Deep Research is a specific named feature tied to particular AI products that may change or be renamed.",
+      "entities": [
+        {
+          "entity": "deep research feature",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33707",
+      "item_id": "bank::33707",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "What is the primary function of Generative AI's Deep Researc",
+      "before": "What is the primary function of Generative AI's Deep Research capability?\n[*] It conducts comprehensive, multi-step investigations from diverse web sources.\n[ ] None of the given options.\n[ ] It automates the process of data collection and entry into structured databases.\n[ ] It generates creative content such as poems, scripts, or musical compositions.\nEXPLANATION: The primary function of Generative AI's Deep Research capability is that it conducts comprehensive, multi-step investigations from diverse web sources. This advanced feature allows AI to perform thorough research by systematically exploring multiple sources, analyzing information from different perspectives, and synthesizing comprehensive reports on complex topics.",
+      "status": "correct",
+      "reason": "Deep Research is a specific named product feature whose scope and availability may change across providers.",
+      "entities": [
+        {
+          "entity": "Deep Research capability",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33708",
+      "item_id": "bank::33708",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "You listened to a song recently and you liked it, but you ar",
+      "before": "You listened to a song recently and you liked it, but you are not finding that song on the web. Describe how you would use Gen AI’s voice interaction feature to help you find the correct song.",
+      "status": "correct",
+      "reason": "Conceptual scenario question about voice interaction with no specific tools or versions named.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33709",
+      "item_id": "bank::33709",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "Imagine you are playing chess and you're stuck in the middle",
+      "before": "Imagine you are playing chess and you're stuck in the middle of the game. Which AI model category do you think can help you win?",
+      "status": "correct",
+      "reason": "Conceptual scenario question with no specific tools, models, or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33710",
+      "item_id": "bank::33710",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "Explain the use of flash models.",
+      "before": "Explain the use of flash models.",
+      "status": "correct",
+      "reason": "Flash models is a specific product category (e.g. Gemini Flash) whose features, availability, and naming may change.",
+      "entities": [
+        {
+          "entity": "flash models",
+          "verdict": "",
+          "reason": "",
+          "sources": []
+        }
+      ],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33711",
+      "item_id": "bank::33711",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "Imagine you found some information about a new feature in yo",
+      "before": "Imagine you found some information about a new feature in your mobile. You want to check if it’s true or not. How can Gen AI’s web search capability help you verify it?",
+      "status": "correct",
+      "reason": "Conceptual scenario question about web search with no specific tools or versions named.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    },
+    {
+      "qid": "bank::33712",
+      "item_id": "bank::33712",
+      "kind": "question",
+      "artifact": "question_bank::MCQ Practice",
+      "title": "You’re creating a PowerPoint presentation for your project b",
+      "before": "You’re creating a PowerPoint presentation for your project but you don't know how to add bullet points in it. Describe which capability of Gen AI will help you in this scenario?",
+      "status": "correct",
+      "reason": "Conceptual scenario question with no specific tools or versions mentioned.",
+      "entities": [],
+      "source_urls": [],
+      "consulted": [],
+      "apply": {
+        "kind": "none"
+      }
+    }
+  ],
+  "grades": {},
+  "applied": []
+}

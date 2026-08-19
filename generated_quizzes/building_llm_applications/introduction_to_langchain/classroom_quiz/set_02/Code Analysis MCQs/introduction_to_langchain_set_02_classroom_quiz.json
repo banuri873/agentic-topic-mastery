@@ -1,0 +1,980 @@
+[
+  {
+    "question_key": "lc_import_msg_001_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`messages[0]` holds `system_msg`, which was created as a `SystemMessage` instance. `isinstance(messages[0], SystemMessage)` checks whether that object is an instance of `SystemMessage`, which it is, so the expression evaluates to `True` and `print()` outputs `True`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "A developer runs the given code. What does it print?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Application",
+      "Construct and structure LangChain message objects correctly for use with a chat model",
+      "lc_import_msg_001_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "ea407b70-2b08-43cd-89e4-f00005efb12d",
+        "wrong_answers": [
+          "False",
+          "SystemMessage",
+          "None"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(isinstance(messages[0], SystemMessage))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_import_msg_001_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because the behavioral role of the model is determined by the message type, not by its position in the list. `SystemMessage` defines the model's behavioral role regardless of where it appears in the list — swapping the order changes the sequence but does not change which message type carries the behavioral instruction.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to send a behavioral instruction and a user query to a model. The `SystemMessage` is placed before the `HumanMessage` in the messages list. Swapping their order — placing `HumanMessage` first — would change which message type defines the model's behavioral role. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Application",
+      "Construct and structure LangChain message objects correctly for use with a chat model",
+      "lc_import_msg_001_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "1d1adda0-ec95-47f0-8e72-92a380def5f8",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_import_msg_001_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The correct method to send a structured list of messages to the model is `model.invoke(messages)`. Using `model.compile(messages)` is not a valid invocation method demonstrated in the reading material and will not successfully send the messages to the model.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains one error related to invoking the model with structured messages. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Messages",
+      "Creating and Using Messages",
+      "APPLY",
+      "apply_message_invocation_pattern",
+      "lc_import_msg_001_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "4c429e0a-5801-4b75-a57e-310ec957522a",
+        "wrong_answers": [
+          "The model is initialized with the wrong provider prefix; it should be `groq:gpt-4.1`",
+          "The messages list should contain only a single `HumanMessage`, not both message types",
+          "The `SystemMessage` and `HumanMessage` objects must be passed as separate arguments rather than in a list"
+        ],
+        "output": [
+          "`model.compile(messages)` is used instead of `model.invoke(messages)` to send the messages to the model"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"openai:gpt-4.1\",\n    api_key=\"test-key\",\n)\nresponse = model.compile(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_import_msg_001_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material consistently uses `model.invoke(messages)` as the method to send a structured list of messages to the model and retrieve its response. `model.fit`, `model.predict`, and `model.send` are not the demonstrated invocation method, and passing a dictionary instead of a list does not match the required input structure.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to send a structured list of messages to the model but contains one error. Which change is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Application",
+      "Construct and structure LangChain message objects correctly for use with a chat model",
+      "lc_import_msg_001_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "c8a15878-dc9b-4bde-88fb-f4ddffcdc113",
+        "wrong_answers": [
+          "Replace `model.fit(messages)` with `model.predict(messages)`",
+          "Replace `messages` with `{\"system\": system_msg, \"human\": human_msg}` inside the call",
+          "Replace `model.fit(messages)` with `model.send(messages)`"
+        ],
+        "output": [
+          "Replace `model.fit(messages)` with `model.invoke(messages)`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"groq:llama-3.3-70b-versatile\",\n    api_key=\"test-key\",\n)\nresponse = model.fit(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_import_msg_001_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The snippet creates a `SystemMessage` and a `HumanMessage`, stores them in a list, initializes the Gemini model using `init_chat_model`, invokes the model with the message list using `model.invoke(messages)`, and prints the response content — exactly the pattern shown in the reading material for making a request to a Gemini model via LangChain.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code snippet accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Messages",
+      "Creating and Using Messages",
+      "APPLY",
+      "apply_message_invocation_pattern",
+      "lc_import_msg_001_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "e80070ee-218a-440f-9b74-98adb8d3ecb3",
+        "wrong_answers": [
+          "It trains a Gemini model on a system prompt and a user question, then saves the trained model for later use",
+          "It creates two message objects and streams token-by-token output from a Gemini model to the console",
+          "It validates the format of the system and human messages before compiling them into a request payload for the Gemini model"
+        ],
+        "output": [
+          "It defines a system role and a user query, packages them into a structured list, sends the list to a Gemini model via LangChain, and prints the model's response content"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"google_genai:gemini-2.5-flash\",\n    api_key=\"test-key\",\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_import_msg_001_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "Constructing `messages = [system_msg, human_msg]` groups the `SystemMessage` and `HumanMessage` into an ordered list. This list is then passed directly to `model.invoke(messages)` as the structured input, preserving the role and content of each message so the model can process them in the correct order.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what is the role of constructing the `messages` list before calling `model.invoke`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain Messages",
+      "Creating and Using Messages",
+      "APPLY",
+      "apply_message_invocation_pattern",
+      "lc_import_msg_001_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "983a76a1-1e05-4182-8b59-548992b4343c",
+        "wrong_answers": [
+          "It merges the content of both messages into a single string before the model receives it",
+          "It filters out any invalid message types before the model processes the input",
+          "It converts the message objects into a dictionary format required by the `init_chat_model` initializer"
+        ],
+        "output": [
+          "It groups the SystemMessage and HumanMessage into an ordered sequence so they can be passed together as structured input to `model.invoke`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"groq:llama-3.3-70b-versatile\",\n    api_key=\"test-key\",\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_import_msg_001_ctxt",
+    "question_id": "48ac71f8-a482-4279-ab10-e68f270bf097",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Application",
+      "Construct and structure LangChain message objects correctly for use with a chat model",
+      "lc_import_msg_001_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nprint(isinstance(human_msg, HumanMessage))",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`human_msg` is created by calling `HumanMessage(\"What are AI Agents?\")`, so it is an instance of the `HumanMessage` class. `isinstance(human_msg, HumanMessage)` evaluates to `True`, which `print()` outputs to the console.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_import_msg_001_cfib",
+    "question_id": "148c1544-4f44-4f64-8b58-c7415e286847",
+    "question_text": "Complete the given code so that the `SystemMessage` correctly sets the model's behavioral role and the `HumanMessage` correctly carries the user's query, ready to be passed to `model.invoke()`.",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Application",
+      "Construct and structure LangChain message objects correctly for use with a chat model",
+      "lc_import_msg_001_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "The model's response content is printed to the console"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nsystem_msg = <InlineBlank>SystemMessage(\"You are a helpful assistant.\")</InlineBlank>\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"openai:gpt-4.1\",\n    api_key=\"test-key\",\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Filling the blank with `SystemMessage(\"You are a helpful assistant.\")` creates a `SystemMessage` object that defines the model's behavioral role. This object is then stored in `system_msg` and placed first in the `messages` list alongside the `HumanMessage`, giving `model.invoke()` the complete structured conversation context it needs to generate a response.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_msg_list_001_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`messages[1]` holds `human_msg`, which was created as a `HumanMessage` instance. `isinstance(messages[1], HumanMessage)` checks whether that object is an instance of `HumanMessage`, which it is, so the expression evaluates to `True` and `print()` outputs `True`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "A developer runs the given code. What does it print?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Application",
+      "Construct a correctly ordered list of LangChain message objects for use with model.invoke()",
+      "lc_msg_list_001_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "549a16f2-f5a4-4269-8935-0cde4d794aab",
+        "wrong_answers": [
+          "False",
+          "HumanMessage",
+          "None"
+        ],
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(isinstance(messages[1], HumanMessage))",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_msg_list_001_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_2 (False) is correct because the reading material consistently places the `SystemMessage` before the `HumanMessage` in the messages list — `messages = [system_msg, human_msg]`. The given code reverses this order by placing `human_msg` first, which does not match the demonstrated pattern.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code places a `HumanMessage` before a `SystemMessage` in the messages list. This means the model will receive the user's query before it receives its behavioral instruction. Does this ordering match the pattern shown in the reading material? True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Application",
+      "Construct a correctly ordered list of LangChain message objects for use with model.invoke()",
+      "lc_msg_list_001_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "93cf7a75-cad5-4840-9c28-e18245a960b3",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [human_msg, system_msg]",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_msg_list_001_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because `model.invoke()` expects a single list of message objects as its argument. The code already constructs the correct `messages` list but then bypasses it by passing `system_msg` and `human_msg` as two separate positional arguments. The fix is to pass the pre-built list: `model.invoke(messages)`.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code contains an error related to structuring the conversation input for `model.invoke()`. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Analysis",
+      "Construct a correctly ordered list of LangChain message objects for use with model.invoke()",
+      "lc_msg_list_001_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "9bf1f0b1-fcde-4f27-8103-e9901aca0cc8",
+        "wrong_answers": [
+          "`SystemMessage` must always appear after `HumanMessage` when passed to `model.invoke()`",
+          "`response.content` is not a valid attribute and should be replaced with `response.text`",
+          "The `messages` list must be converted to a dictionary before being passed to `model.invoke()`"
+        ],
+        "output": [
+          "`model.invoke()` is passed two separate message objects instead of the single `messages` list"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nresponse = model.invoke(system_msg, human_msg)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_msg_list_001_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the reading material consistently shows messages structured as a Python list — `messages = [system_msg, human_msg]` — before being passed to `model.invoke()`. The code uses a dictionary instead of a list, which does not match the required input structure. Replacing the dictionary with a list is the single minimal fix needed.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to send a structured conversation to the model but contains one error. Which change is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Application",
+      "Construct a correctly ordered list of LangChain message objects for use with model.invoke()",
+      "lc_msg_list_001_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "eba021f2-5172-4ea5-a372-f5e93a9b19f5",
+        "wrong_answers": [
+          "Swap the order so that `human_msg` is the first value in the dictionary",
+          "Pass each message object to `model.invoke()` as a separate keyword argument",
+          "Merge both message contents into a single `HumanMessage` string before invoking"
+        ],
+        "output": [
+          "Replace `{\"system\": system_msg, \"human\": human_msg}` with `[system_msg, human_msg]`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = {\"system\": system_msg, \"human\": human_msg}\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_msg_list_001_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because the code creates a `SystemMessage` carrying the model's behavioral instruction and a `HumanMessage` carrying the user's query, then stores both in an ordered Python list. This list is the structured conversation input that will be passed to `model.invoke()` — no model call, string concatenation, or validation occurs in this snippet.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Understanding",
+      "Construct a correctly ordered list of LangChain message objects for use with model.invoke()",
+      "lc_msg_list_001_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "86c739ea-643b-486f-a090-467049ad7ed5",
+        "wrong_answers": [
+          "It sends the system instruction and user query directly to the model and stores the response in `messages`",
+          "It merges the text of both messages into a single concatenated string stored in `messages`",
+          "It validates that both message objects are correctly formatted before the model is initialized"
+        ],
+        "output": [
+          "It constructs a structured conversation input by combining a behavioral instruction and a user query into an ordered list ready for `model.invoke()`"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_msg_list_001_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "OPTION_1 is correct because this line collects the already-created `SystemMessage` and `HumanMessage` objects into a Python list in the order they should be processed. Passing this list to `model.invoke()` gives the model both the behavioral instruction and the user query together as an ordered conversation context — no string conversion, response storage, or priority logic occurs here.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what is the role of the line `messages = [system_msg, human_msg]`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "Analysis",
+      "Construct a correctly ordered list of LangChain message objects for use with model.invoke()",
+      "lc_msg_list_001_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "8b594dee-1e1c-41da-b1b0-acb035f49872",
+        "wrong_answers": [
+          "It converts both message objects into plain strings so `model.invoke()` can concatenate them",
+          "It stores prior model responses so `invoke()` can resume a previous conversation",
+          "It sets the processing priority, with the first element handled after the second"
+        ],
+        "output": [
+          "It packages the behavioral instruction and user query into an ordered list that `model.invoke()` receives as the full conversation context"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_msg_list_001_ctxt",
+    "question_id": "b1267a2d-850f-4cf4-b579-653be5ccfc68",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "UNDERSTAND",
+      "Construct a correctly ordered list of LangChain message objects for use with model.invoke()",
+      "lc_msg_list_001_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "True"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(isinstance(messages[0], SystemMessage) and isinstance(messages[1], HumanMessage))",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "`messages[0]` is `system_msg`, a `SystemMessage` instance, so `isinstance(messages[0], SystemMessage)` is `True",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_msg_list_001_cfib",
+    "question_id": "5b840d92-1059-4b34-8bc4-b1b730585488",
+    "question_text": "Complete the given code so that the conversation input is correctly structured as an ordered list containing both the system instruction and the user query, ready to be passed to `model.invoke()`.",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "LangChain Messages",
+      "Structuring Conversation Input",
+      "UNDERSTAND",
+      "understand_conversation_input_structure",
+      "lc_msg_list_001_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "<class 'list'>\n2"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = <InlineBlank>[system_msg, human_msg]</InlineBlank>\nprint(type(messages))\nprint(len(messages))",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Assigning `[system_msg, human_msg]` creates a Python list containing both message objects in order. `type(messages)` then returns `<class 'list'>` and `len(messages)` returns `2`, confirming the correct structure expected by `model.invoke()`.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_code_analysis_001_co",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "`model.invoke(messages)` returns the model's response object. Calling `print(response.content)` prints the string stored in the `.content` attribute of that response, which is `\"AI Agents are autonomous systems.\"` under the stated assumption.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "Assuming the model returns an AI message whose `.content` attribute is the string `\"AI Agents are autonomous systems.\"`, what does the given code print?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "APPLY",
+      "apply_provider_switching_in_langchain",
+      "lc_code_analysis_001_co"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "146e3908-a871-4bca-b08f-34e5494cae72",
+        "wrong_answers": [
+          "[SystemMessage, HumanMessage]",
+          "groq:llama-3.3-70b-versatile",
+          "response.content"
+        ],
+        "output": [
+          "AI Agents are autonomous systems."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\napi_key = \"mock-groq-key\"\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"groq:llama-3.3-70b-versatile\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_code_analysis_001_cotf",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The model identifier passed to `init_chat_model` is `\"groq:llama-3.3-70b-versatile\"`, which targets the Groq-hosted Llama model, not OpenAI's GPT-4.1. To use GPT-4.1, the identifier must be `\"openai:gpt-4.1\"` and the API key must be an OpenAI key.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code successfully initialises an OpenAI GPT-4.1 model and prints the model's response content, assuming a valid API key is provided. True or False?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "APPLY",
+      "apply_provider_switching_in_langchain",
+      "lc_code_analysis_001_cotf"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "dbe059fe-471d-4743-82a3-539615f7ed75",
+        "wrong_answers": [
+          "True"
+        ],
+        "output": [
+          "False"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\napi_key = \"mock-openai-key\"\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"groq:llama-3.3-70b-versatile\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_code_analysis_001_cerr",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The model identifier correctly targets the Groq-hosted Llama model, but the API key is retrieved using `'GEMINI_API_KEY'`, which yields a Gemini key rather than the required Groq key. The fix is to change the lookup to `userdata.get('GROQ_API_KEY')`. The import path, model string format, and `invoke()` method are all correct as shown in the reading material.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to send a request to the Groq-hosted `llama-3.3-70b-versatile` model using a Groq API key, but it contains one error. What is the error?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "APPLY",
+      "apply_provider_switching_in_langchain",
+      "lc_code_analysis_001_cerr"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "59443063-d69a-4f03-851f-6dfe2aa4534b",
+        "wrong_answers": [
+          "The model identifier `\"groq:llama-3.3-70b-versatile\"` is invalid; it should be `\"llama-3.3-70b-versatile\"` without a provider prefix.",
+          "`HumanMessage` and `SystemMessage` must be imported from `langchain_groq.messages` when using Groq models.",
+          "`model.invoke(messages)` is incorrect; the method should be `model.run(messages)` for Groq-hosted models."
+        ],
+        "output": [
+          "The secret key lookup uses `'GEMINI_API_KEY'` instead of `'GROQ_API_KEY'`, so a Gemini key is passed to the Groq-targeted model."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"groq:llama-3.3-70b-versatile\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_code_analysis_001_cfix",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The only error is the provider prefix in the model identifier: `\"groq:gpt-4.1\"` incorrectly routes the request to Groq. Changing it to `\"openai:gpt-4.1\"` is the single minimal fix needed. The API key is already correctly retrieved as `'OPENAI_API_KEY'`, and `HumanMessage`/`SystemMessage` are correctly imported from `langchain.messages` regardless of provider.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "The given code intends to query the OpenAI `gpt-4.1` model but contains one error. Which is the minimal correct fix?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "APPLY",
+      "apply_provider_switching_in_langchain",
+      "lc_code_analysis_001_cfix"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "0d3771a9-14ff-40e5-ace1-15bfb011b83e",
+        "wrong_answers": [
+          "Change the secret key lookup from `'OPENAI_API_KEY'` to `'GROQ_API_KEY'` and keep the model identifier as is.",
+          "Replace `model.invoke(messages)` with `model.run(messages)` to make it compatible with OpenAI models.",
+          "Change the model identifier to `\"openai:gpt-4.1\"` and replace the `langchain.messages` import with `langchain_openai.messages`."
+        ],
+        "output": [
+          "Change the model identifier from `\"groq:gpt-4.1\"` to `\"openai:gpt-4.1\"`."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('OPENAI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"groq:gpt-4.1\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_code_analysis_001_cfun",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "The code imports and creates a `SystemMessage` and a `HumanMessage`, stores them in a list, initialises the `groq:llama-3.3-70b-versatile` model through LangChain's `init_chat_model` with a Groq API key, invokes the model with the message list, and prints the `.content` of the returned response — exactly the pattern described in the reading material for Groq-hosted models.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "What does the given code accomplish as a whole?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "APPLY",
+      "apply_provider_switching_in_langchain",
+      "lc_code_analysis_001_cfun"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b75c48bd-1951-4c4b-8709-9b11bd7f4ea2",
+        "wrong_answers": [
+          "It installs the `langchain-groq` package, creates message objects, and stores the model's response in a file.",
+          "It initialises the Gemini model using a Groq API key, sends a single human message, and prints the raw response object.",
+          "It creates a list of message strings, passes them directly to the Groq API without LangChain, and prints the first element of the returned list."
+        ],
+        "output": [
+          "It constructs a structured conversation with a system role and a user query, initialises the Groq-hosted Llama model via LangChain, sends the messages to the model, and prints the model's response content."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GROQ_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"groq:llama-3.3-70b-versatile\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_code_analysis_001_clogic",
+    "skills": [],
+    "toughness": "EASY",
+    "question_type": "CODE_ANALYSIS_MULTIPLE_CHOICE",
+    "explanation_for_answer": {
+      "content": "According to the reading material, messages are the fundamental unit of context for models. The list `[system_msg, human_msg]` packages both the `SystemMessage` (which defines the model's behaviour) and the `HumanMessage` (the user's query) together. Passing this list to `model.invoke()` sends the complete, ordered context to the model in a single call.",
+      "content_type": "MARKDOWN"
+    },
+    "question_text": "In the given code, what is the role of the list assigned to `messages` when it is passed to `model.invoke()`?",
+    "multimedia": [],
+    "content_type": "MARKDOWN",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "APPLY",
+      "apply_provider_switching_in_langchain",
+      "lc_code_analysis_001_clogic"
+    ],
+    "input_output": [
+      {
+        "input": "",
+        "question_id": "b2e13073-c769-4ce8-a9df-6b04f544f4e9",
+        "wrong_answers": [
+          "It stores the model's previous responses so that `invoke()` can resume a prior conversation.",
+          "It acts as a configuration object that sets the model's temperature, token limit, and provider settings before the request is made.",
+          "It holds only the user's query; the system message is sent separately through a different parameter inside `invoke()`."
+        ],
+        "output": [
+          "It provides the model with the full structured context for the request, combining the system-role instruction and the user query in the order they should be processed."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GROQ_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    \"groq:llama-3.3-70b-versatile\",\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ]
+  },
+  {
+    "question_key": "lc_code_analysis_001_ctxt",
+    "question_id": "4c47dcdf-8580-4bfb-ba1e-7c12c3eaf149",
+    "question_text": "What is the output of the given code snippet?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "CODE_ANALYSIS_TEXTUAL",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "APPLY",
+      "apply_provider_switching_in_langchain",
+      "lc_code_analysis_001_ctxt"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "2"
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.messages import HumanMessage, SystemMessage\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nprint(len(messages))",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "Two message objects are created — one `SystemMessage` and one `HumanMessage` — and both are appended to the `messages` list. `len(messages)` therefore evaluates to `2`, which `print()` outputs to the console.",
+      "content_type": "MARKDOWN"
+    }
+  },
+  {
+    "question_key": "lc_code_analysis_001_cfib",
+    "question_id": "af3c14ea-fcb6-4c45-bfb7-2c018410a99d",
+    "question_text": "What value should replace the blank so that the code initialises the Gemini `gemini-2.5-flash` model via LangChain using the correct provider prefix?",
+    "multimedia": [],
+    "skills": [],
+    "toughness": "EASY",
+    "reference": "",
+    "question_type": "FIB_CODING",
+    "tag_names": [
+      "LangChain",
+      "Messages",
+      "APPLY",
+      "apply_provider_switching_in_langchain",
+      "lc_code_analysis_001_cfib"
+    ],
+    "content_type": "MARKDOWN",
+    "input_output": [
+      {
+        "input": "",
+        "output": [
+          "The model's response content printed to the console."
+        ]
+      }
+    ],
+    "code_metadata": [
+      {
+        "is_editable": false,
+        "language": "PYTHON",
+        "code_data": "from langchain.chat_models import init_chat_model\nfrom langchain.messages import HumanMessage, SystemMessage\nfrom google.colab import userdata\napi_key = userdata.get('GEMINI_API_KEY')\nsystem_msg = SystemMessage(\"You are a helpful assistant.\")\nhuman_msg = HumanMessage(\"What are AI Agents?\")\nmessages = [system_msg, human_msg]\nmodel = init_chat_model(\n    <InlineBlank>google_genai:gemini-2.5-flash</InlineBlank>,\n    api_key=api_key,\n)\nresponse = model.invoke(messages)\nprint(response.content)",
+        "default_code": true
+      }
+    ],
+    "explanation_for_answer": {
+      "content": "The reading material shows that the Gemini model is identified by the string `\"google_genai:gemini-2.5-flash\"` inside `init_chat_model`. The provider prefix `google_genai` tells LangChain which provider to route the request to, and `gemini-2.5-flash` specifies the exact model. Filling the blank with this string correctly initialises the Gemini model.",
+      "content_type": "MARKDOWN"
+    }
+  }
+]
